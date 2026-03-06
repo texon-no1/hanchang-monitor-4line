@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RECIPE>
+	<ModelNo>002</ModelNo>
+	<CarType>NX4</CarType>
+	<PartNo>NX4 LHD all</PartNo>
+	<HDType>LHD</HDType>
+	<FilmUse>O</FilmUse>
+	<HudUse>X</HudUse>
+</RECIPE>

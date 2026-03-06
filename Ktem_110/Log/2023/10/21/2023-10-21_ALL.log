@@ -1,0 +1,30 @@
+[2023-10-21 10:56:33,864] [NORMAL] [FormMetroFrame][btnRecipe_Click]
+[2023-10-21 10:56:36,551] [NORMAL] [{0}] ==> {1}현재 사용 모델 변경현재 사용중인 모델을 변경하시겠습니까 ==> [006 ME1 940M3 GO100 RHD]?
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-10-21 10:56:37,363] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-10-21 10:56:37,363] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-21 10:56:37,363] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-21 10:56:37,363] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-21 10:56:38,113] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-10-21 10:56:38,113] [NORMAL] [OK] {0}==>{1}CSystemSaveConfig
+[2023-10-21 10:56:38,613] [NORMAL] 현재 사용중인 모델을 변경하였습니다 005 ME1 940M3 GO000 LHD ==> 006 ME1 940M3 GO100 RHD
+[2023-10-21 10:56:38,613] [NORMAL] [OK] {0}==>{1}FormRecipeManagerbtnRecipeSelect_Click
+[2023-10-21 12:52:20,265] [NORMAL] [FormMetroFrame][btnTeaching_Click]

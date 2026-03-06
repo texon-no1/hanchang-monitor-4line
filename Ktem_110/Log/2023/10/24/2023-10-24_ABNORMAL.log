@@ -1,0 +1,19 @@
+[2023-10-24 09:37:41,691] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeaching'
+[2023-10-24 09:37:41,691] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeaching'
+[2023-10-24 12:06:32,613] [ABNORMAL] Image Size Empty
+[2023-10-24 14:59:27,769] [ABNORMAL] Image Size Empty
+[2023-10-24 14:59:34,336] [ABNORMAL] Image Size Empty
+[2023-10-24 15:00:31,859] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:31,859] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:31,890] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:31,905] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:31,921] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:31,937] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:45,819] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:45,819] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:45,834] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:45,850] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:45,866] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-24 15:00:45,881] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list

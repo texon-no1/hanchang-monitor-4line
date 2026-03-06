@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<PropertyDelete xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>DeletImage</NAME>
+  <ImageFolderPath>C:\Users\1\3. 슬리터검사비전\실행폴더\Image</ImageFolderPath>
+  <DrivePath>D</DrivePath>
+  <DriveVolum>80</DriveVolum>
+  <DeleteImageDay>7</DeleteImageDay>
+  <UseDeleteImage>false</UseDeleteImage>
+  <UseDeleteLog>false</UseDeleteLog>
+  <DeleteLogDay>90</DeleteLogDay>
+</PropertyDelete>

@@ -1,0 +1,14 @@
+[2023-03-25 13:38:44,710] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 13:38:49,398] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 14:11:51,466] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0001
+[2023-03-25 14:11:57,007] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-03-25 14:47:41,905] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 14:47:43,376] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-03-25 16:43:09,336] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 16:43:15,827] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-03-25 16:48:40,175] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 17:15:32,536] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 17:15:37,351] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-03-25 17:17:58,331] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 17:19:28,017] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-25 17:19:34,715] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000

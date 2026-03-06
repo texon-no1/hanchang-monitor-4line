@@ -1,0 +1,216 @@
+[2024-07-17 13:53:34,207] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:34,337] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:35,361] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 13:53:35,363] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 13:53:39,356] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:39,356] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:39,465] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:39,574] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:44,358] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:44,358] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:44,469] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:44,579] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:49,372] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:49,372] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:49,484] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:49,595] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:54,374] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:54,374] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:54,484] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:54,591] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:59,375] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:59,375] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:53:59,484] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:53:59,592] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:04,390] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:04,390] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:04,501] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:04,608] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:09,393] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:09,393] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:09,502] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:09,609] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:14,398] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:14,398] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:14,509] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:14,620] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:19,403] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:19,403] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:19,514] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:19,623] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:24,405] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:24,405] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:24,515] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:24,624] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:29,410] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:29,410] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:29,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:29,629] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:34,424] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:34,424] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:34,534] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:34,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:39,428] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:39,428] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:39,537] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:39,649] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:44,433] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:44,433] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:44,545] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:44,654] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:49,446] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:49,446] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:49,557] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:49,664] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:54,454] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:54,454] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:54,564] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:54,672] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:59,460] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:59,460] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:54:59,570] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:54:59,677] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:55:04,472] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:55:04,472] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:55:04,583] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:55:04,688] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:55:09,479] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:55:09,479] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:55:09,592] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:55:09,702] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:55:14,495] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:55:14,495] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 13:55:14,606] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 13:55:14,717] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:23:46,327] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:23:46,452] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:23:48,145] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:23:48,151] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:23:51,523] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:23:51,523] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:23:51,632] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:23:51,742] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:41,401] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:41,532] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:43,335] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:43:43,336] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:43:46,601] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:43:46,601] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:43:46,711] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:46,821] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:51,611] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:43:51,611] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:43:51,726] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:51,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:56,625] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:43:56,625] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:43:56,732] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:43:56,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:01,639] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:44:01,639] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:44:01,749] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:01,855] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:06,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:44:06,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:44:06,764] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:06,871] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:49,675] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:49,835] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:51,156] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:44:51,157] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:44:54,902] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:44:54,902] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:44:55,010] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:44:55,120] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:45:27,696] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:45:27,847] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:45:29,199] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:45:29,200] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:45:32,896] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:45:32,896] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:45:33,006] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:45:33,116] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:30,239] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:30,367] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:31,709] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:46:31,710] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:46:35,420] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:35,420] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:35,531] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:35,636] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:40,424] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:40,424] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:40,536] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:40,640] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:45,425] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:45,425] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:45,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:45,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:50,437] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:50,437] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:50,546] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:50,654] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:55,447] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:55,447] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:46:55,557] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:46:55,664] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:47:00,450] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:47:00,450] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:47:00,557] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:47:00,664] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:47:05,465] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:47:05,465] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:47:05,583] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:47:05,696] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:14,877] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:15,113] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:16,576] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:48:16,577] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:48:35,047] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:35,222] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:36,578] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:48:36,580] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:48:56,300] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:56,534] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:48:57,964] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:48:57,965] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:49:01,585] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:49:01,586] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:49:01,694] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:01,802] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:06,600] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:49:06,600] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:49:06,711] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:06,823] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:19,393] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:19,581] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:21,038] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:49:21,040] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:49:43,807] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:43,992] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:45,399] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:49:45,401] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:49:49,053] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:49:49,054] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:49:49,172] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:49:49,285] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:56:27,202] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:56:27,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:56:29,389] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:56:29,391] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:56:32,385] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:56:32,385] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:56:32,495] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:56:32,605] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:57:03,572] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:57:03,734] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:57:05,400] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-17 17:57:05,401] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-17 17:57:08,875] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:57:08,875] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:57:08,984] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:57:09,092] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:57:13,883] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:57:13,883] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-17 17:57:13,992] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-17 17:57:14,100] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR

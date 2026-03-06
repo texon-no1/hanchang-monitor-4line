@@ -1,0 +1,100 @@
+[2023-08-19 12:03:53,706] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 12:12:48,772] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 12:15:31,099] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 12:17:47,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 12:38:02,955] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 13:29:27,125] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 13:35:24,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 13:56:54,030] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 14:00:08,209] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 14:02:09,443] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 14:04:03,981] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 14:05:42,454] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 14:06:10,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-19 14:31:56,017] [ABNORMAL] Cam{0} - Disconnted0
+[2023-08-19 14:31:56,017] [ABNORMAL] Cam{0} - Disconnted1
+[2023-08-19 14:31:56,641] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:31:56,641] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:01,656] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:01,656] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:06,656] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:06,656] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:11,666] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:11,666] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:16,667] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:16,667] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:21,667] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:21,667] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:26,668] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:26,668] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:31,674] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:31,674] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:36,675] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:36,675] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:41,678] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:41,678] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:46,694] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:46,694] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:51,696] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:51,696] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:56,703] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:32:56,703] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:01,704] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:01,704] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:06,704] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:06,704] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:11,720] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:11,720] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:16,721] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:16,721] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:21,721] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:21,721] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:27,115] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:27,115] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:36,897] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:36,897] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:41,908] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:41,908] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:46,912] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:46,912] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:51,913] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:51,913] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:56,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:33:56,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:01,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:01,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:06,915] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:06,915] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:11,920] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:11,920] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:16,920] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:16,920] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:32,900] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:32,900] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:39,885] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:39,885] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:44,887] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:44,887] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:49,888] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:49,888] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:55,532] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:34:55,532] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:37:03,947] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:37:10,671] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-08-19 14:37:34,498] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameOnGrabEnd삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormMetroFrame'
+[2023-08-19 14:37:34,498] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameOnGrabEnd삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormMetroFrame'

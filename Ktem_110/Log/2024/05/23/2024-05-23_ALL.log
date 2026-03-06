@@ -1,0 +1,182 @@
+[2024-05-23 21:27:13,114] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2024-05-23 21:27:13,116] [NORMAL] VERSION : 2.0.1 - 2024.04.23
+[2024-05-23 21:27:13,126] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2024-05-23 21:27:13,127] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2024-05-23 21:27:13,127] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2024-05-23 21:27:13,383] [NORMAL] Initialize the Config
+[2024-05-23 21:27:13,384] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2024-05-23 21:27:13,388] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2024-05-23 21:27:13,388] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2024-05-23 21:27:13,410] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2024-05-23 21:27:13,491] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2024-05-23 21:27:13,492] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2024-05-23 21:27:13,492] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2024-05-23 21:27:13,492] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2024-05-23 21:27:13,493] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2024-05-23 21:27:13,494] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2024-05-23 21:27:13,494] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2024-05-23 21:27:13,494] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2024-05-23 21:27:13,494] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2024-05-23 21:27:13,501] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2024-05-23 21:27:13,501] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2024-05-23 21:27:13,502] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2024-05-23 21:27:13,502] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2024-05-23 21:27:13,548] [DEVICE] Light Fail: 'COM3' 포트가 없습니다.
+[2024-05-23 21:27:14,072] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:14,209] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:14,251] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2024-05-23 21:27:14,287] [NORMAL] Device Connected Thread Start
+[2024-05-23 21:27:14,287] [NORMAL] Vision Inspection
+[2024-05-23 21:27:14,288] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2024-05-23 21:27:14,292] [NORMAL] Save Image Thread Start
+[2024-05-23 21:27:16,060] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2024-05-23 21:27:16,066] [NORMAL] Initialize The Init Camera
+[2024-05-23 21:27:16,070] [ABNORMAL] Cam{0} - Disconnted0
+[2024-05-23 21:27:16,072] [ABNORMAL] Cam{0} - Disconnted1
+[2024-05-23 21:27:16,072] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2024-05-23 21:27:16,306] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:19,300] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:19,301] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:19,410] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:19,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:20,345] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:24,311] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:24,311] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:24,377] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:27,880] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2024-05-23 21:27:27,886] [NORMAL] VERSION : 2.0.1 - 2024.04.23
+[2024-05-23 21:27:27,888] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2024-05-23 21:27:27,889] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2024-05-23 21:27:27,889] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2024-05-23 21:27:28,274] [NORMAL] Initialize the Config
+[2024-05-23 21:27:28,274] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2024-05-23 21:27:28,276] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2024-05-23 21:27:28,276] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2024-05-23 21:27:28,286] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2024-05-23 21:27:28,345] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2024-05-23 21:27:28,345] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2024-05-23 21:27:28,347] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2024-05-23 21:27:28,351] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2024-05-23 21:27:28,352] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2024-05-23 21:27:28,352] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2024-05-23 21:27:28,356] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2024-05-23 21:27:28,356] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2024-05-23 21:27:28,356] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2024-05-23 21:27:28,357] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2024-05-23 21:27:28,357] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2024-05-23 21:27:28,389] [DEVICE] Light Fail: 'COM3' 포트가 없습니다.
+[2024-05-23 21:27:28,710] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:28,836] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:28,873] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2024-05-23 21:27:28,876] [NORMAL] Device Connected Thread Start
+[2024-05-23 21:27:28,877] [NORMAL] Vision Inspection
+[2024-05-23 21:27:28,878] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2024-05-23 21:27:28,880] [NORMAL] Save Image Thread Start
+[2024-05-23 21:27:30,066] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2024-05-23 21:27:30,071] [NORMAL] Initialize The Init Camera
+[2024-05-23 21:27:30,073] [ABNORMAL] Cam{0} - Disconnted0
+[2024-05-23 21:27:30,075] [ABNORMAL] Cam{0} - Disconnted1
+[2024-05-23 21:27:30,075] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2024-05-23 21:27:30,934] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:33,892] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:33,892] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:34,004] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:34,111] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:34,980] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:38,896] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:38,896] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:39,008] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:39,010] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:39,116] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:41,038] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2024-05-23 21:27:43,055] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:43,905] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:43,905] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:44,014] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:44,123] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:45,545] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2024-05-23 21:27:47,091] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:48,913] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:48,913] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:49,025] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:49,134] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:51,161] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:53,921] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:53,921] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-05-23 21:27:54,030] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:54,138] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-05-23 21:27:55,229] [DEVICE] MES 연결 실패
+[2024-05-23 21:27:57,680] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2024-05-23 21:27:57,843] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2024-05-23 21:27:57,844] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2024-05-23 21:27:57,844] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2024-05-23 21:27:57,844] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2024-05-23 21:27:57,844] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2024-05-23 21:27:57,844] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2024-05-23 21:27:58,065] [DEVICE] MES 연결 실패

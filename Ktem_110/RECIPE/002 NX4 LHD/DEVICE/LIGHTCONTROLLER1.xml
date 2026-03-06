@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LIGHTCONTROLLER>
+	<PortName>COM9</PortName>
+	<BaudRate>115200</BaudRate>
+	<ChannelCount>4</ChannelCount>
+	<StartOn>True</StartOn>
+	<Values>80,38,221,221</Values>
+</LIGHTCONTROLLER>

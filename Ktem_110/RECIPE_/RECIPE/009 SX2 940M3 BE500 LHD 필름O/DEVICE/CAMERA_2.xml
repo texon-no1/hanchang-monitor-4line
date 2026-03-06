@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<CPropertyCamera xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <TYPE>GIGE</TYPE>
+  <IP>192.168.100.101</IP>
+  <SERIAL_NUMBER>E39515272</SERIAL_NUMBER>
+  <INDEX>2</INDEX>
+  <NAME>CAMERA_2</NAME>
+  <TRIGGER_MODE>OFF</TRIGGER_MODE>
+  <USE_ROTATE>false</USE_ROTATE>
+  <ROTATE>Rotate90Clockwise</ROTATE>
+  <USE_FLIP>false</USE_FLIP>
+  <FLIP>X</FLIP>
+  <EXPOSURETIME_US>10000</EXPOSURETIME_US>
+  <GAIN>15</GAIN>
+  <WIDTH>2592</WIDTH>
+  <HEIGHT>1944</HEIGHT>
+  <PIXELPERMM>0.006</PIXELPERMM>
+</CPropertyCamera>

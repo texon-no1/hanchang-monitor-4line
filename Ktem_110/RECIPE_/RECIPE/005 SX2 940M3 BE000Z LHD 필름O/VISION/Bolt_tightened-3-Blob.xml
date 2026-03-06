@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<CPropertyBlob xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>Bolt_tightened-3-Blob</NAME>
+  <USE_THRESHOLD>false</USE_THRESHOLD>
+  <USE_ADAPTIVE_THRESHOLD>false</USE_ADAPTIVE_THRESHOLD>
+  <BlockSize>25</BlockSize>
+  <Weight>5</Weight>
+  <ADAPTIVE_THRESHOLD_TYPE>GaussianC</ADAPTIVE_THRESHOLD_TYPE>
+  <THRESHOLD_TYPES>Binary</THRESHOLD_TYPES>
+  <BLACK_THRESHOLD>128</BLACK_THRESHOLD>
+  <WHITE_THRESHOLD>128</WHITE_THRESHOLD>
+  <BLACK_MIN_AREA>200</BLACK_MIN_AREA>
+  <BLACK_MAX_AREA>1000000</BLACK_MAX_AREA>
+  <WHITE_MIN_AREA>200</WHITE_MIN_AREA>
+  <WHITE_MAX_AREA>1000000</WHITE_MAX_AREA>
+  <USE_ROI>false</USE_ROI>
+  <USE_BITWISENOT>false</USE_BITWISENOT>
+  <USE_MORP>false</USE_MORP>
+  <MORP_OPEN>0</MORP_OPEN>
+  <MORP_CLOSE>0</MORP_CLOSE>
+  <MORP_DILATE>0</MORP_DILATE>
+  <MORP_ERODE>0</MORP_ERODE>
+  <USE_FILTER>false</USE_FILTER>
+  <USE_MULTI_INSPECTION>false</USE_MULTI_INSPECTION>
+  <FILTER_WIDTH>11</FILTER_WIDTH>
+  <FILTER_HEIGHT>11</FILTER_HEIGHT>
+  <CVROI>
+    <X>0</X>
+    <Y>0</Y>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Top>0</Top>
+    <Left>0</Left>
+    <Location>
+      <X>0</X>
+      <Y>0</Y>
+    </Location>
+    <Size>
+      <Width>0</Width>
+      <Height>0</Height>
+    </Size>
+  </CVROI>
+  <CVROIS />
+  <CV_MASKS />
+</CPropertyBlob>

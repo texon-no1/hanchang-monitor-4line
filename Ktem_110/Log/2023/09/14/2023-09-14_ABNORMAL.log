@@ -1,0 +1,229 @@
+[2023-09-14 15:34:22,850] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-09-14 15:57:19,718] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,734] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,749] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,781] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,812] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,832] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,863] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,894] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,957] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:19,988] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:20,019] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:20,082] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,207] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,222] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,285] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,300] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,363] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,378] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,410] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,410] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,425] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,425] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,425] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,441] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,441] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,472] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,503] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,503] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,597] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,597] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,613] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,628] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,628] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,644] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,644] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,660] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,675] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,691] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,738] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,753] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,753] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,769] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,769] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,769] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,816] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,863] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,863] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,894] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,909] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,909] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,925] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,941] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,941] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,956] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:20,972] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,003] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,019] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,019] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,113] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,113] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,113] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,113] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,128] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,144] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,144] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,238] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,238] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,238] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,238] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,238] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,253] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,300] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,300] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,347] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,487] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,503] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,597] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,644] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,675] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,675] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,753] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,769] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,800] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,862] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,894] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,909] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,909] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,925] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:21,940] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,034] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,097] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,175] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,175] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,237] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,300] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,362] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,456] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,456] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,472] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,487] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,534] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,565] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,565] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,581] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,628] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,628] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,643] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,690] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,690] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,784] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,862] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,862] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,862] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,893] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,925] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,925] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,940] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,971] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:22,971] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,003] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,143] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,143] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,175] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,175] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,206] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,206] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,237] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,237] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,268] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,268] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,300] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,300] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,315] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,315] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,346] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,346] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,346] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,362] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,383] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,419] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,434] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:23,434] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-09-14 15:57:27,946] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:27,962] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:27,993] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,024] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,087] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,118] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,149] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,243] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:28,274] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,755] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,755] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,786] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,818] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,849] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,880] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,911] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,943] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:36,974] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:37,005] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:57:37,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-09-14 15:58:26,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.

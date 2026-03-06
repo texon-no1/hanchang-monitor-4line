@@ -1,0 +1,416 @@
+[2025-01-31 16:08:47,969] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2025-01-31 16:08:47,969] [NORMAL] VERSION : 2.0.3 - 2024.06.24
+[2025-01-31 16:08:47,985] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2025-01-31 16:08:47,985] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2025-01-31 16:08:47,985] [NORMAL] CONFIG [{0}] ==> {1}RecipeSortOption
+[2025-01-31 16:08:47,985] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2025-01-31 16:08:49,090] [NORMAL] Initialize the Config
+[2025-01-31 16:08:49,091] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2025-01-31 16:08:49,096] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2025-01-31 16:08:49,097] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2025-01-31 16:08:49,097] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2025-01-31 16:08:49,097] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2025-01-31 16:08:49,097] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2025-01-31 16:08:49,097] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2025-01-31 16:08:49,097] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2025-01-31 16:08:49,097] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2025-01-31 16:08:49,194] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2025-01-31 16:08:49,194] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2025-01-31 16:08:49,195] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2025-01-31 16:08:49,196] [NORMAL] CONFIG [{0}] ==> {1}UserOK
+[2025-01-31 16:08:49,196] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2025-01-31 16:08:49,206] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2025-01-31 16:08:49,206] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2025-01-31 16:08:49,206] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2025-01-31 16:08:49,206] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2025-01-31 16:08:49,206] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2025-01-31 16:08:49,206] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2025-01-31 16:08:49,288] [DEVICE] Light Fail: 'COM3' 포트가 없습니다.
+[2025-01-31 16:08:50,707] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:08:50,792] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:08:50,996] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:08:51,015] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:08:56,509] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2025-01-31 16:22:34,720] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2025-01-31 16:22:34,720] [NORMAL] VERSION : 2.0.3 - 2024.06.24
+[2025-01-31 16:22:34,728] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2025-01-31 16:22:34,729] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2025-01-31 16:22:34,729] [NORMAL] CONFIG [{0}] ==> {1}RecipeSortOption
+[2025-01-31 16:22:34,729] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2025-01-31 16:22:35,352] [NORMAL] Initialize the Config
+[2025-01-31 16:22:35,353] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2025-01-31 16:22:35,358] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2025-01-31 16:22:35,358] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2025-01-31 16:22:35,558] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2025-01-31 16:22:35,559] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2025-01-31 16:22:35,560] [NORMAL] CONFIG [{0}] ==> {1}UserOK
+[2025-01-31 16:22:35,560] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2025-01-31 16:22:35,563] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2025-01-31 16:22:35,563] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2025-01-31 16:22:35,563] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2025-01-31 16:22:35,563] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2025-01-31 16:22:35,563] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2025-01-31 16:22:35,563] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2025-01-31 16:22:35,624] [DEVICE] Light Fail: 'COM3' 포트가 없습니다.
+[2025-01-31 16:22:36,054] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:36,072] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:36,309] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:36,327] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:36,409] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2025-01-31 16:22:36,451] [NORMAL] Device Connected Thread Start
+[2025-01-31 16:22:36,453] [NORMAL] Vision Inspection
+[2025-01-31 16:22:36,464] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2025-01-31 16:22:36,499] [NORMAL] Save Image Thread Start
+[2025-01-31 16:22:38,463] [DEVICE] MES 연결 실패
+[2025-01-31 16:22:41,556] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:41,627] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:41,719] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:41,728] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:41,729] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:41,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:42,386] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2025-01-31 16:22:42,393] [NORMAL] Initialize The Init Camera
+[2025-01-31 16:22:42,416] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionGrabDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:42,433] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:42,454] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionGrabDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:42,473] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:42,473] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2025-01-31 16:22:42,951] [DEVICE] MES 연결 실패
+[2025-01-31 16:22:46,639] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:46,659] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:46,666] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:46,673] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:46,683] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:46,691] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:46,979] [DEVICE] MES 연결 실패
+[2025-01-31 16:22:51,015] [DEVICE] MES 연결 실패
+[2025-01-31 16:22:51,663] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:51,681] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:51,690] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:51,698] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:51,707] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:51,708] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:55,025] [DEVICE] MES 연결 실패
+[2025-01-31 16:22:56,699] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:56,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:56,717] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:56,725] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:56,736] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:56,741] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:22:59,068] [DEVICE] MES 연결 실패
+[2025-01-31 16:23:01,723] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:01,755] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:01,758] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:01,758] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:01,777] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:01,787] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:03,101] [DEVICE] MES 연결 실패
+[2025-01-31 16:23:06,774] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:06,798] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:06,806] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:06,820] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:06,832] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:06,841] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:07,167] [DEVICE] MES 연결 실패
+[2025-01-31 16:23:11,090] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2025-01-31 16:23:11,197] [DEVICE] MES 연결 실패
+[2025-01-31 16:23:11,811] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:11,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:11,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:11,844] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:11,844] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:11,851] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:12,299] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2025-01-31 16:23:12,481] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionSetTriggerModeDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:12,481] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2025-01-31 16:23:12,501] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:12,522] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionSetTriggerModeDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:23:12,522] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2025-01-31 16:23:12,541] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:43,274] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2025-01-31 16:33:43,274] [NORMAL] VERSION : 2.0.3 - 2024.06.24
+[2025-01-31 16:33:43,281] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2025-01-31 16:33:43,282] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2025-01-31 16:33:43,282] [NORMAL] CONFIG [{0}] ==> {1}RecipeSortOption
+[2025-01-31 16:33:43,282] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2025-01-31 16:33:43,581] [NORMAL] Initialize the Config
+[2025-01-31 16:33:43,582] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2025-01-31 16:33:43,584] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2025-01-31 16:33:43,584] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2025-01-31 16:33:43,682] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2025-01-31 16:33:43,682] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2025-01-31 16:33:43,682] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2025-01-31 16:33:43,682] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2025-01-31 16:33:43,683] [NORMAL] CONFIG [{0}] ==> {1}UserOK
+[2025-01-31 16:33:43,683] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2025-01-31 16:33:43,685] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2025-01-31 16:33:43,685] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2025-01-31 16:33:43,685] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2025-01-31 16:33:43,685] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2025-01-31 16:33:43,685] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2025-01-31 16:33:43,685] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2025-01-31 16:33:43,713] [DEVICE] Light Fail: 'COM3' 포트가 없습니다.
+[2025-01-31 16:33:44,067] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:44,081] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:44,299] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:44,312] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:44,401] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2025-01-31 16:33:44,439] [NORMAL] Device Connected Thread Start
+[2025-01-31 16:33:44,441] [NORMAL] Vision Inspection
+[2025-01-31 16:33:44,446] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2025-01-31 16:33:44,450] [NORMAL] Save Image Thread Start
+[2025-01-31 16:33:46,553] [DEVICE] MES 연결 실패
+[2025-01-31 16:33:48,838] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2025-01-31 16:33:48,841] [NORMAL] Initialize The Init Camera
+[2025-01-31 16:33:48,857] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionGrabDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:48,870] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:48,883] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionGrabDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:48,895] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:48,895] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2025-01-31 16:33:49,460] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:49,467] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:49,473] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:49,480] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:49,489] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:49,496] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:50,591] [DEVICE] MES 연결 실패
+[2025-01-31 16:33:54,491] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:54,497] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:54,500] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:54,500] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:54,515] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:54,515] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:54,617] [DEVICE] MES 연결 실패
+[2025-01-31 16:33:58,009] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2025-01-31 16:33:58,696] [DEVICE] MES 연결 실패
+[2025-01-31 16:33:59,516] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:59,532] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:59,532] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:59,532] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:59,548] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:33:59,552] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:00,730] [DEVICE] PLC Bit Send Fail
+[2025-01-31 16:34:02,209] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2025-01-31 16:34:02,747] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:03,328] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2025-01-31 16:34:04,557] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:04,564] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:04,571] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:04,578] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:04,586] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:04,593] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:06,788] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:06,824] [ABNORMAL] Image Size Empty
+[2025-01-31 16:34:08,028] [ABNORMAL] Image Size Empty
+[2025-01-31 16:34:09,566] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:09,581] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:09,581] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:09,597] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:09,597] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:09,617] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:10,827] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:10,956] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2025-01-31 16:34:12,130] [ABNORMAL] Image Size Empty
+[2025-01-31 16:34:13,212] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2025-01-31 16:34:14,002] [ABNORMAL] Image Size Empty
+[2025-01-31 16:34:14,598] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:14,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:14,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:14,632] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:14,641] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:14,649] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:14,871] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:14,877] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2025-01-31 16:34:15,571] [ABNORMAL] Image Size Empty
+[2025-01-31 16:34:18,897] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:19,640] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:19,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:19,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:19,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:19,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:19,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:22,925] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:24,487] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2025-01-31 16:34:24,487] [NORMAL] VERSION : 2.0.3 - 2024.06.24
+[2025-01-31 16:34:24,497] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2025-01-31 16:34:24,497] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2025-01-31 16:34:24,497] [NORMAL] CONFIG [{0}] ==> {1}RecipeSortOption
+[2025-01-31 16:34:24,497] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2025-01-31 16:34:24,814] [NORMAL] Initialize the Config
+[2025-01-31 16:34:24,814] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2025-01-31 16:34:24,814] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2025-01-31 16:34:24,814] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2025-01-31 16:34:24,893] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2025-01-31 16:34:24,908] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2025-01-31 16:34:24,909] [NORMAL] CONFIG [{0}] ==> {1}UserOK
+[2025-01-31 16:34:24,909] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2025-01-31 16:34:24,911] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2025-01-31 16:34:24,911] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2025-01-31 16:34:24,911] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2025-01-31 16:34:24,911] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2025-01-31 16:34:24,911] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2025-01-31 16:34:24,911] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2025-01-31 16:34:24,925] [DEVICE] Light Fail: 'COM3' 포트가 없습니다.
+[2025-01-31 16:34:25,306] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:25,306] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:25,496] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:25,512] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:25,623] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2025-01-31 16:34:25,639] [NORMAL] Device Connected Thread Start
+[2025-01-31 16:34:25,647] [NORMAL] Vision Inspection
+[2025-01-31 16:34:37,276] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:37,285] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:37,291] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:37,300] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:37,769] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:37,776] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2025-01-31 16:34:37,776] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:37,784] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:37,832] [NORMAL] Save Image Thread Start
+[2025-01-31 16:34:44,030] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:44,038] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:44,046] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:44,053] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:44,061] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:44,067] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:44,075] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:49,521] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:50,056] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:50,065] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:52,245] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:52,252] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:52,259] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:52,268] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:55,255] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:55,264] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:55,271] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:55,279] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:55,286] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:55,293] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:55,301] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:59,395] [DEVICE] MES 연결 실패
+[2025-01-31 16:34:59,400] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2025-01-31 16:34:59,404] [NORMAL] Initialize The Init Camera
+[2025-01-31 16:34:59,420] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionGrabDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:59,434] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:59,447] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionGrabDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:59,460] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:34:59,460] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2025-01-31 16:35:00,289] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:00,295] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectionCheckDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:00,303] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:00,310] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:00,317] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:00,324] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:01,858] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2025-01-31 16:35:03,128] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2025-01-31 16:35:03,301] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionSetTriggerModeDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:03,301] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2025-01-31 16:35:03,313] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:03,325] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionSetTriggerModeDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:03,325] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2025-01-31 16:35:03,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionDisconnectDLL 'MvCameraControl.dll'을(를) 로드할 수 없습니다. 지정된 모듈을 찾을 수 없습니다. (예외가 발생한 HRESULT: 0x8007007E)
+[2025-01-31 16:35:03,422] [DEVICE] MES 연결 실패

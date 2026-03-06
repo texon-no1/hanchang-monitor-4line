@@ -1,0 +1,1489 @@
+[2023-04-04 17:07:57,376] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:07:58,048] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:07:58,204] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:00,003] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 17:08:00,003] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-04 17:08:03,223] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:03,223] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:03,223] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:03,223] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:03,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:03,442] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:08,225] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:08,225] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:08,225] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:08,225] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:08,334] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:08,442] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:09,077] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:21,218] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:21,533] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:21,673] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:23,139] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 17:08:23,139] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-04 17:08:26,712] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:26,712] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:26,722] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:26,722] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:26,815] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:26,925] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:31,727] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:31,727] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:31,742] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:31,742] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:31,827] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:31,931] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:36,735] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:36,735] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:36,735] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:36,735] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:36,846] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:36,955] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:41,740] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:41,740] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:41,747] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:41,747] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:41,849] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:41,968] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:46,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:46,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:46,741] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:46,768] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:46,847] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:46,956] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:51,752] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:51,752] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 17:08:51,767] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:08:51,767] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 17:08:51,861] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:51,969] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 17:08:56,503] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 17:27:17,023] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 17:27:17,038] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 18:24:42,414] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 18:24:42,513] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 18:28:07,288] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 18:32:49,566] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,573] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,590] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,655] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,810] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,810] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,811] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,825] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,837] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,854] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,870] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:32:49,890] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,696] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,713] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,728] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,761] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,805] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,849] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,859] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,913] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,946] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,954] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:46,962] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:47,045] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 18:48:47,064] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,405] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,405] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,408] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,450] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,501] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,574] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,574] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,577] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,580] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,629] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,743] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,743] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,775] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,799] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,817] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,918] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:31,918] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,003] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,003] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,041] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,120] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,135] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,135] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,233] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,336] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,362] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,386] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,386] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,406] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,425] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,446] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,446] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,489] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,504] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,557] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,557] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,557] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,572] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,589] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,617] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,618] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,647] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,688] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,739] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,766] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,939] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,944] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:32,975] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,027] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,197] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,386] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,386] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,625] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,626] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,628] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,675] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,725] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,847] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:33,847] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,030] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,030] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,048] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,293] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,313] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,353] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,741] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,815] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,956] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection메모리가 부족합니다.   위치: System.Drawing.Bitmap.Clone(Rectangle rect, PixelFormat format)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1284
+[2023-04-04 19:02:34,980] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,980] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:34,980] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-04 19:02:35,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,208] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:35,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,380] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,407] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,407] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-04 19:02:35,567] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,568] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,601] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,652] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-04 19:02:35,653] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:35,816] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:35,895] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:35,952] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:35,952] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:35,952] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 432000 bytes
+[2023-04-04 19:02:35,999] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,001] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionFailed to allocate 603396 bytes   위치: OpenCvSharp.NativeMethods.imgcodecs_imread_Windows(String fileName, Int32 flags, IntPtr& returnValue)
+   위치: OpenCvSharp.Cv2.ImRead(String fileName, ImreadModes flags)
+   위치: KtemVisionSystem.CSeqVision.RunMatching(Mat ImageCVSource, List`1 ParamList, Int32 TeachingNo, List`1& calculRoi) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1398
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1274
+[2023-04-04 19:02:36,032] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,032] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 432000 bytes
+[2023-04-04 19:02:36,059] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,183] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,311] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,339] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,366] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 432000 bytes
+[2023-04-04 19:02:36,366] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,405] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,446] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,551] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,588] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,588] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,588] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,644] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,644] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,646] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,781] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunFailed to allocate 1728000 bytes
+[2023-04-04 19:02:36,781] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,782] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:36,792] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:36,830] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 432000 bytes
+[2023-04-04 19:02:36,922] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionFailed to allocate 5038848 bytes   위치: OpenCvSharp.NativeMethods.core_Mat_clone(IntPtr self, IntPtr& returnValue)
+   위치: OpenCvSharp.Mat.Clone()
+   위치: KtemVisionSystem.CSeqVision.RunMatching(Mat ImageCVSource, List`1 ParamList, Int32 TeachingNo, List`1& calculRoi) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1399
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1295
+[2023-04-04 19:02:37,008] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:37,008] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:37,010] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 432000 bytes
+[2023-04-04 19:02:37,038] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-04 19:02:37,038] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:37,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:02:37,106] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunFailed to allocate 1728000 bytes
+[2023-04-04 19:02:37,159] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionFailed to allocate 603396 bytes   위치: OpenCvSharp.NativeMethods.imgcodecs_imread_Windows(String fileName, Int32 flags, IntPtr& returnValue)
+   위치: OpenCvSharp.Cv2.ImRead(String fileName, ImreadModes flags)
+   위치: KtemVisionSystem.CSeqVision.RunMatching(Mat ImageCVSource, List`1 ParamList, Int32 TeachingNo, List`1& calculRoi) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1398
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1295
+[2023-04-04 19:02:37,214] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:40,873] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:40,873] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:40,886] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateFailed to allocate 809472 bytes
+[2023-04-04 19:02:40,922] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:03:57,087] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 19:03:57,087] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 19:03:59,589] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 19:04:02,088] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 19:30:52,653] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:30:59,264] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:31:12,455] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:31:13,457] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:31:27,504] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 19:31:27,569] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 19:32:22,125] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,141] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,168] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,194] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,222] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,252] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,280] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,337] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,391] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:32:22,433] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:33:25,329] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,370] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,421] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,447] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,498] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,524] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,550] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,577] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:33:25,605] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:54:13,654] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,668] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,691] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,735] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,760] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,785] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,810] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,834] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,881] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,904] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 19:54:13,946] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 694
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1333
+[2023-04-04 19:55:58,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,240] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,544] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,589] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,589] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,681] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,681] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,681] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,681] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,681] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,682] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,685] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 19:55:58,700] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-04 20:02:41,255] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-04 21:57:22,916] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 21:57:23,281] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 21:57:23,408] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 21:57:25,012] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 21:57:25,017] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-04 21:57:28,443] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 21:57:28,443] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 21:57:28,443] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 21:57:28,443] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 21:57:28,554] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 21:57:28,664] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 21:57:33,453] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 21:57:33,453] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 21:57:33,468] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 21:57:33,468] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 21:57:33,562] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 21:57:33,671] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:04,005] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:04,356] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:04,489] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:05,833] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 22:01:05,835] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-04 22:01:09,536] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:09,536] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:09,555] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:09,557] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:09,647] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:09,755] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:14,547] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:14,547] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:14,552] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:14,552] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:14,658] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:14,765] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:19,556] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:19,556] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:19,569] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:19,570] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:19,668] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:19,776] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:28,764] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:28,764] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:29,423] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:29,423] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:29,832] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:29,833] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:33,773] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:33,773] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:33,780] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:33,780] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:33,885] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:33,993] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:38,788] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:38,788] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:38,794] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:38,801] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:38,898] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:39,007] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:43,794] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:43,794] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:43,801] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:43,801] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:43,907] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:44,016] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:48,809] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:48,809] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:48,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:48,828] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:48,920] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:49,029] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:53,815] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:53,815] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:53,822] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:53,823] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:53,926] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:54,034] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:58,830] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:58,830] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:01:58,846] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:01:58,846] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:01:58,942] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:01:59,046] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:03,837] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:03,837] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:03,843] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:03,844] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:03,945] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:04,052] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:08,852] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:08,852] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:08,858] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:08,859] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:08,962] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:09,070] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:13,868] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:13,868] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:13,884] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:13,885] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:13,978] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:14,086] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:18,883] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:18,883] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:18,903] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:18,903] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:18,995] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:19,100] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:23,887] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:23,887] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:23,894] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:23,895] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:23,999] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:24,108] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:28,892] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:28,892] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:28,899] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:28,900] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:29,000] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:29,112] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:33,894] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:33,894] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:33,901] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:33,901] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:34,007] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:34,114] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:38,904] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:38,904] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:38,910] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:38,910] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:39,014] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:39,125] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:43,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:43,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:02:43,929] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:02:43,929] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:02:44,024] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:02:44,131] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:31,486] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:03:31,842] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:31,994] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:33,297] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 22:03:33,298] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-04 22:03:37,039] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:37,039] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:37,047] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:03:37,047] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:03:37,148] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:37,257] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:42,051] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:42,051] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:42,062] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:03:42,063] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:03:42,164] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:42,274] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:47,062] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:47,062] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:47,069] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:03:47,069] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:03:47,172] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:47,281] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:52,075] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:52,075] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:52,080] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:03:52,080] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:03:52,185] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:52,295] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:57,083] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:57,083] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:03:57,093] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:03:57,093] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:03:57,192] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:03:57,301] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:02,093] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:02,093] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:02,099] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:02,099] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:02,204] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:02,311] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:07,105] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:07,105] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:07,111] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:07,111] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:07,214] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:07,322] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:12,119] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:12,119] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:12,125] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:12,125] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:12,229] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:12,336] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:13,465] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:26,118] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:26,443] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:26,579] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:27,881] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-04 22:04:27,882] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-04 22:04:31,627] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:31,627] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:31,637] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:31,637] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:31,733] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:31,843] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:36,631] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:36,631] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:36,649] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:36,650] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:36,745] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:36,854] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:41,632] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:41,632] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:41,639] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:41,640] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:41,741] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:41,851] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:46,646] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:46,646] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:46,662] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:46,663] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:46,757] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:46,867] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:51,649] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:51,649] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:51,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:51,665] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:51,760] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:51,868] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:56,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:56,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:04:56,670] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:04:56,672] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:04:56,766] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:04:56,874] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:01,655] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:01,655] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:01,659] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:01,660] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:01,764] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:01,872] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:06,671] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:06,671] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:06,677] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:06,677] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:06,782] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:06,890] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:11,685] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:11,685] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:11,698] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:11,698] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:11,797] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:11,906] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:14,879] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,029] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,164] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,280] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,437] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,574] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,690] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,818] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:15,937] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,193] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,493] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,638] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,694] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:16,694] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:16,699] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:16,699] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:16,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,805] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:16,882] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:16,916] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:16,993] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:17,099] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:17,217] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:17,337] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:17,462] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:17,646] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-04 22:05:21,704] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:21,704] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:21,710] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:21,710] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:21,815] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:21,922] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:26,709] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:26,709] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:26,717] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:26,717] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:26,816] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:26,925] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:31,714] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:31,714] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:31,719] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:31,720] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:31,823] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:31,931] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:36,722] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:36,722] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:36,728] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:36,728] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:36,833] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:36,941] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:41,728] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:41,728] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:41,746] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:41,747] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:41,842] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:41,949] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:46,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:46,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:46,752] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:46,752] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:46,850] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:46,960] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:51,753] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:51,753] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:51,759] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:51,760] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:51,865] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:51,976] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:56,765] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:56,765] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:05:56,772] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:05:56,772] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:05:56,878] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:05:56,987] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:01,780] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:01,780] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:01,787] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:01,788] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:01,892] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:01,999] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:06,791] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:06,791] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:06,807] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:06,807] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:06,903] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:07,011] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:11,794] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:11,794] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:11,801] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:11,801] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:11,905] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:12,015] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:16,808] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:16,808] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:16,814] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:16,815] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:16,916] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:17,025] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:21,812] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:21,812] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:21,826] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:21,826] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:21,921] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:22,028] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:26,825] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:26,825] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:26,832] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:26,832] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:26,936] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:27,048] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:31,837] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:31,837] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:31,844] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:31,844] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:31,947] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:32,055] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:36,846] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:36,846] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:36,853] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:36,853] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:36,958] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:37,068] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:41,853] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:41,853] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:41,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:41,860] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:41,962] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:42,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:46,858] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:46,858] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:46,865] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:46,865] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:46,970] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:47,076] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:51,868] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:51,868] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:51,876] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:51,876] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:51,983] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:52,086] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:56,878] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:56,878] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:06:56,892] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:06:56,893] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:06:56,990] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:06:57,098] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:01,893] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:01,893] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:01,907] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:01,907] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:02,006] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:02,111] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:06,897] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:06,897] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:06,903] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:06,904] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:07,005] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:07,114] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:11,910] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:11,910] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:11,917] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:11,917] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:12,019] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:12,126] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:16,918] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:16,918] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:16,927] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:16,927] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:17,027] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:17,135] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:21,928] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:21,928] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:21,946] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:21,946] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:22,038] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:22,147] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:26,941] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:26,941] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:26,959] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:26,960] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:27,052] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:27,161] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:31,953] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:31,953] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:31,960] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:31,960] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:32,065] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:32,177] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:36,963] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:36,963] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:36,980] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:36,980] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:37,074] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:37,183] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:41,964] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:41,964] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:41,970] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:41,971] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:42,077] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:42,185] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:46,971] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:46,971] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:46,978] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:46,979] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:47,079] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:47,188] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:51,986] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:51,986] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:51,993] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:51,993] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:52,096] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:52,206] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:56,987] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:56,987] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:07:56,994] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:07:56,994] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:07:57,094] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:07:57,203] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:02,002] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:02,002] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:02,009] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:02,010] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:02,112] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:02,222] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:07,012] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:07,012] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:07,029] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:07,029] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:07,125] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:07,234] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:12,013] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:12,013] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:12,020] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:12,021] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:12,123] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:12,231] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:17,019] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:17,019] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:17,027] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:17,027] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:17,127] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:17,235] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:22,023] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:22,023] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:22,039] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:22,040] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:22,133] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:22,240] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:27,028] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:27,028] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:27,035] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:27,035] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:27,142] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:27,248] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:32,037] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:32,037] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:32,044] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:32,044] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:32,151] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:32,256] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:37,045] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:37,045] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:37,063] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:37,063] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:37,157] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:37,263] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:42,060] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:42,060] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:42,072] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:42,073] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:42,171] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:42,280] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:47,061] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:47,061] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:47,068] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:47,068] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:47,171] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:47,281] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:52,069] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:52,069] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:52,075] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:52,075] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:52,179] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:52,290] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:57,069] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:57,069] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:08:57,075] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:08:57,075] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:08:57,181] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:08:57,288] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:02,073] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:02,073] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:02,080] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:02,080] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:02,184] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:02,293] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:07,081] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:07,081] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:07,096] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:07,096] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:07,193] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:07,303] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:12,092] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:12,092] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:12,105] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:12,106] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:12,201] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:12,309] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:17,096] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:17,096] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:17,111] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:17,111] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:17,208] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:17,317] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:22,112] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:22,112] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:22,120] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:22,120] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:22,223] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:22,331] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:27,125] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:27,125] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:27,132] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:27,132] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:27,233] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:27,340] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:32,137] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:32,137] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:32,144] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:32,144] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:32,249] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:32,355] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:37,152] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:37,152] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:37,168] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:37,169] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:37,265] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:37,371] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:42,167] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:42,167] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:42,181] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:42,182] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:42,280] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:42,387] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:47,170] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:47,170] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:47,186] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:47,189] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:47,282] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:47,389] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:52,178] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:52,178] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:52,195] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:52,196] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:52,290] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:52,399] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:57,190] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:57,190] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:09:57,196] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:09:57,197] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:09:57,301] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:09:57,411] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:02,193] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:02,193] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:02,200] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:02,200] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:02,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:02,414] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:07,204] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:07,204] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:07,212] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:07,212] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:07,316] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:07,426] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:12,215] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:12,215] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:12,222] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:12,222] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:12,324] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:12,433] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:17,227] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:17,227] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:17,243] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:17,244] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:17,338] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:17,447] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:22,241] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:22,241] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:22,256] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:22,256] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:22,354] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:22,463] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:27,256] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:27,256] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:27,264] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:27,264] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:27,368] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:27,479] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:32,267] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:32,267] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:32,276] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:32,276] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:32,374] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:32,483] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:37,283] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:37,283] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:37,300] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:37,300] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:37,394] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:37,501] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:42,288] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:42,288] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:42,294] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:42,294] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:42,398] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:42,507] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:47,296] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:47,296] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:47,314] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:47,314] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:47,413] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:47,516] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:52,304] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:52,304] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:52,311] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:52,311] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:52,417] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:52,524] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:57,316] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:57,316] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:10:57,325] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:10:57,325] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:10:57,427] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:10:57,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:02,323] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:02,323] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:02,330] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:02,330] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:02,434] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:02,541] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:07,328] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:07,328] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:07,337] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:07,337] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:07,439] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:07,551] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:12,344] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:12,344] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:12,351] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:12,351] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:12,453] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:12,562] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:17,355] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:17,355] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:17,362] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:17,362] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:17,465] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:17,574] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:22,358] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:22,358] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:22,366] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:22,366] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:22,468] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:22,578] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:27,368] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:27,368] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:27,383] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:27,383] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:27,479] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:27,587] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:32,382] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:32,382] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:32,397] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:32,397] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:32,491] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:32,599] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:37,395] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:37,395] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:37,402] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:37,402] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:37,505] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:37,613] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:42,410] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:42,410] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:42,428] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:42,429] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:42,523] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:42,630] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:47,425] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:47,425] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:47,433] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:47,433] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:47,534] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:47,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:52,428] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:52,428] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:52,435] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:52,435] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:52,537] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:52,648] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:57,439] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:57,439] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:11:57,457] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:11:57,458] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:11:57,552] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:11:57,659] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:02,441] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:02,441] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:02,448] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:02,448] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:02,550] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:02,660] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:07,443] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:07,443] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:07,454] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:07,454] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:07,553] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:07,662] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:12,458] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:12,458] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:12,475] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:12,475] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:12,569] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:12,677] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:17,464] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:17,464] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:17,471] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:17,472] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:17,575] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:17,683] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:22,480] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:22,480] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:22,488] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:22,488] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:22,592] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:22,702] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:27,482] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:27,482] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:27,496] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:27,497] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:27,592] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:27,703] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:32,489] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:32,489] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:32,508] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:32,509] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:32,601] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:32,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:37,500] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:37,500] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:37,508] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:37,509] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:37,612] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:37,722] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:42,516] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:42,516] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:42,531] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:42,532] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:42,627] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:42,732] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:47,523] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:47,523] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:47,534] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:47,534] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:47,632] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:47,742] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:52,533] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:52,533] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:52,539] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:52,539] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:52,645] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:52,750] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:57,534] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:57,534] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:12:57,541] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:12:57,541] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:12:57,645] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:12:57,755] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:02,540] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:02,540] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:02,547] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:02,548] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:02,651] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:02,758] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:07,548] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:07,548] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:07,556] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:07,556] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:07,658] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:07,769] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:12,562] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:12,562] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:12,570] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:12,570] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:12,672] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:12,781] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:17,576] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:17,576] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:17,584] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:17,584] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:17,687] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:17,796] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:22,589] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:22,589] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:22,598] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:22,598] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:22,699] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:22,806] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:27,598] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:27,598] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:27,606] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:27,607] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:27,710] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:27,816] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:32,610] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:32,610] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:32,618] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:32,619] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:32,720] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:32,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:37,625] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:37,625] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:37,639] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:37,639] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:37,735] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:37,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:42,628] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:42,628] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:42,635] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:42,636] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:42,740] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:42,849] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:47,632] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:47,632] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:47,638] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:47,638] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:47,742] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:47,852] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:52,635] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:52,635] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:13:52,649] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:13:52,650] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:13:52,748] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:13:52,856] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:29,396] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:29,411] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:29,416] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:29,417] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:29,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:29,629] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:34,422] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:34,422] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:34,436] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:34,436] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:34,534] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:34,641] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:39,424] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:39,424] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:39,439] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:39,439] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:39,536] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:39,644] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:44,436] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:44,436] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:44,443] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:44,444] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:44,544] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:44,653] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:49,448] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:49,448] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:49,464] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:49,465] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:49,557] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:49,668] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:54,450] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:54,450] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:54,464] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:54,465] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:54,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:54,667] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:59,464] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:59,464] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:14:59,470] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:14:59,470] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:14:59,575] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:14:59,685] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:04,469] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:04,469] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:04,474] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:04,474] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:04,580] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:04,688] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:09,479] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:09,479] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:09,495] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:09,495] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:09,590] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:09,697] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:14,483] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:14,483] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:14,488] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:14,489] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:14,591] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:14,700] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:19,490] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:19,490] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:19,502] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:19,503] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:19,601] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:19,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:24,491] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:24,491] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:24,508] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:24,509] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:24,604] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:24,711] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:29,494] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:29,494] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:29,502] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:29,502] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:29,607] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:29,713] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:34,498] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:34,498] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:34,516] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:34,516] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:34,610] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:34,718] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:39,501] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:39,501] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:39,517] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:39,518] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:39,611] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:39,719] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:44,508] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:44,508] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:44,515] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:44,515] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:44,618] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:44,727] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:49,514] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:49,514] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:49,522] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:49,522] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:49,625] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:49,734] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:54,529] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:54,529] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:54,546] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:54,547] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:54,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:54,767] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:59,536] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:59,536] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:15:59,552] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:15:59,553] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:15:59,645] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:15:59,753] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:04,545] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:04,545] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:04,553] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:04,554] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:04,657] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:04,767] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:09,548] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:09,548] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:09,567] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:09,567] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:09,659] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:09,765] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:14,562] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:14,562] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:14,568] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:14,568] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:14,673] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:14,779] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:19,576] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:19,576] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:19,591] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:19,592] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:19,686] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:19,795] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:24,577] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:24,577] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:24,585] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:24,585] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:24,688] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:24,796] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:29,584] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:29,584] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:29,593] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:29,593] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:29,693] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:29,804] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:34,594] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:34,594] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:34,612] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:34,613] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:34,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:34,820] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:39,599] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:39,599] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:39,607] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:39,607] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:39,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:39,816] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:44,607] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:44,607] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:44,625] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:44,626] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:44,717] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:44,826] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:49,613] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:49,613] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:49,630] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:49,630] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:49,727] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:49,832] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:54,614] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:54,614] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:54,631] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:54,632] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:54,726] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:54,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:59,622] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:59,622] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:16:59,639] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:16:59,640] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:16:59,732] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:16:59,838] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:04,635] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:04,635] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:04,652] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:04,653] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:04,749] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:04,858] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:09,644] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:09,644] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:09,660] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:09,660] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:09,755] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:09,863] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:14,652] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:14,652] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:14,671] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:14,671] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:14,765] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:14,872] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:19,664] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:19,664] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:19,681] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:19,682] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:19,776] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:19,884] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:24,676] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:24,676] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:24,692] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:24,693] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:24,788] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:24,896] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:29,683] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:29,683] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:29,701] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:29,702] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:29,794] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:29,902] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:34,694] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:34,694] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:34,710] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:34,711] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:34,803] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:34,914] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:39,705] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:39,705] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:39,713] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:39,713] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:39,816] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:39,924] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:44,718] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:44,718] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:44,726] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:44,726] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:44,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:44,937] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:49,731] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:49,731] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:49,743] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:49,743] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:49,843] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:49,952] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:54,744] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:54,744] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:54,757] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:54,758] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:54,854] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:54,962] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:59,754] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:59,754] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:17:59,760] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:17:59,760] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:17:59,863] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:17:59,972] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:18:04,755] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:18:04,755] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-04 22:18:04,770] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-04 22:18:04,771] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-04 22:18:04,864] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-04 22:18:04,974] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR

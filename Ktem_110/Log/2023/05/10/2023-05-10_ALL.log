@@ -1,0 +1,6 @@
+[2023-05-10 16:05:12,906] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-05-10 16:05:12,906] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-05-10 16:05:12,906] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-05-10 16:05:12,922] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-05-10 16:05:13,656] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-05-10 16:05:13,687] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000

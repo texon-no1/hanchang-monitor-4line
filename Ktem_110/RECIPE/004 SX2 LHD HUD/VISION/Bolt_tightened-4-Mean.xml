@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<CPropertyMean xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>Bolt_tightened-4-Mean</NAME>
+  <WIDTH>100</WIDTH>
+  <HEIGHT>120</HEIGHT>
+  <MEAN_MAX>240</MEAN_MAX>
+  <MEAN_MIN>100</MEAN_MIN>
+  <OFFSETY>30</OFFSETY>
+  <CVROI>
+    <X>0</X>
+    <Y>0</Y>
+    <Width>0</Width>
+    <Height>0</Height>
+    <Top>0</Top>
+    <Left>0</Left>
+    <Location>
+      <X>0</X>
+      <Y>0</Y>
+    </Location>
+    <Size>
+      <Width>0</Width>
+      <Height>0</Height>
+    </Size>
+  </CVROI>
+  <THRESHOLD>128</THRESHOLD>
+  <THRESHOLD_TYPES>Binary</THRESHOLD_TYPES>
+  <MEAN_TYPES>Mean</MEAN_TYPES>
+  <USE_THRESHOLD>true</USE_THRESHOLD>
+  <USE_BITWISENOT>false</USE_BITWISENOT>
+  <USE_ROI>false</USE_ROI>
+</CPropertyMean>

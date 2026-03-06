@@ -1,0 +1,183 @@
+[2023-05-30 09:39:06,234] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-30 09:39:06,281] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-30 11:44:57,646] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-30 11:44:57,756] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-30 11:46:54,674] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-30 11:46:54,815] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-30 11:48:54,941] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:54,941] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:54,972] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:54,988] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,004] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,019] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,035] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,051] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,082] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,097] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,113] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,113] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,129] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,144] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,160] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,175] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,207] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,222] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,238] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:48:55,254] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,194] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,194] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,210] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,225] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,241] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,256] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,288] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,303] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,319] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,335] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,350] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,366] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,366] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,381] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,413] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,428] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,444] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,460] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,475] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,491] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,522] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,522] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,538] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,553] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,569] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,584] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,600] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,616] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,631] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,647] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:14,663] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 11:50:26,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,519] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:26,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:50:50,670] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 11:56:44,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 14:16:32,163] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormTeachingRunMatching개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2023-05-30 14:28:56,079] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Ktem_80\Program_1.3.0\4. Sequence\CSeqVision.cs:줄 1428
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Ktem_80\Program_1.3.0\4. Sequence\CSeqVision.cs:줄 2003
+[2023-05-30 14:29:09,167] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunInspPin(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Ktem_80\Program_1.3.0\4. Sequence\CSeqVision.cs:줄 1428
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Ktem_80\Program_1.3.0\4. Sequence\CSeqVision.cs:줄 2003
+[2023-05-30 14:39:03,210] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,210] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,241] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,257] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,273] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,288] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,304] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,319] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,335] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,366] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,413] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,444] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,460] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,476] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,491] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,523] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,538] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,538] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,554] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,569] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,585] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,601] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,616] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,632] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,648] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,663] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:03,679] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-05-30 14:39:52,210] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,272] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,303] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,350] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,428] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,475] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,522] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,569] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,616] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,663] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,756] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,803] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,850] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,897] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,944] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:52,975] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:53,022] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:53,069] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:53,100] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:39:53,147] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,091] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,091] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,122] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,138] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,169] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,200] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 14:41:28,247] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,340] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,371] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,371] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-05-30 15:00:55,371] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.

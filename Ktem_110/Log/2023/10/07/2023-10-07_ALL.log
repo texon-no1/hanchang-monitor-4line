@@ -1,0 +1,10 @@
+[2023-10-07 07:48:20,457] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-10-07 07:48:22,207] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-10-07 07:48:22,363] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-07 07:48:23,519] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-07 07:48:23,534] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-07 07:48:24,706] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-07 07:48:25,175] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-10-07 07:48:25,502] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-07 07:48:25,627] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.

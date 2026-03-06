@@ -1,0 +1,1721 @@
+[2023-04-05 08:34:06,540] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 08:34:06,541] [NORMAL] VERSION : 1.0.2 - 2023/04/04
+[2023-04-05 08:34:06,550] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 08:34:06,550] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 08:34:06,550] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 08:34:06,550] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 08:34:06,796] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 08:34:06,797] [NORMAL] Initialize the Config
+[2023-04-05 08:34:06,797] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 08:34:10,169] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-05 08:34:12,629] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-05 08:34:12,630] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 08:34:12,631] [NORMAL] Device Connected Thread Start
+[2023-04-05 08:34:12,631] [NORMAL] Vision Inspection
+[2023-04-05 08:34:12,632] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 08:34:12,632] [NORMAL] Save Image Thread Start
+[2023-04-05 08:34:12,634] [NORMAL] Delete Image Thread Start
+[2023-04-05 08:34:13,579] [NORMAL] Start S/W
+[2023-04-05 08:34:13,580] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 08:34:14,693] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 08:34:14,795] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 08:34:14,800] [NORMAL] Initialize The Init Camera
+[2023-04-05 08:34:14,812] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 08:34:15,166] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:34:15,170] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:34:24,207] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 08:34:24,613] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 08:34:35,680] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 08:35:29,562] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 08:35:38,759] [NORMAL] Check Start 검사요구 On
+[2023-04-05 08:35:38,760] [NORMAL] [Sequence] STEP READY BOLT
+[2023-04-05 08:35:39,264] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-04-05 08:35:39,328] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:35:39,330] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-04-05 08:35:39,338] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-04-05 08:35:39,544] [NORMAL] Inspection Tack Time : 192
+[2023-04-05 08:35:39,568] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-04-05 08:35:39,696] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-04-05 08:35:44,020] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-04-05 08:35:44,523] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-04-05 08:35:44,611] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:35:44,612] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-04-05 08:35:44,618] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-04-05 08:35:44,728] [NORMAL] Inspection Tack Time : 103
+[2023-04-05 08:35:44,763] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-04-05 08:35:44,913] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-04-05 08:35:49,344] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-04-05 08:35:49,847] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-04-05 08:35:49,945] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:35:49,947] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-04-05 08:35:49,953] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-04-05 08:35:50,021] [NORMAL] Inspection Tack Time : 57
+[2023-04-05 08:35:50,046] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-04-05 08:35:50,152] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-04-05 08:35:52,089] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-04-05 08:35:52,591] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-04-05 08:35:52,691] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:35:52,693] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-04-05 08:35:52,699] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-04-05 08:35:53,279] [NORMAL] Inspection Tack Time : 573
+[2023-04-05 08:35:53,299] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-04-05 08:35:53,471] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-04-05 08:35:58,993] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-04-05 08:35:59,496] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-04-05 08:35:59,598] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:35:59,599] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-04-05 08:35:59,604] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-04-05 08:36:00,037] [NORMAL] Inspection Tack Time : 424
+[2023-04-05 08:36:00,088] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-04-05 08:36:00,196] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-04-05 08:36:08,759] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-04-05 08:36:09,263] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-04-05 08:36:09,508] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:36:09,510] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-04-05 08:36:09,516] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-04-05 08:36:09,604] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,605] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,617] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,628] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,639] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,650] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,661] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,672] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,683] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,695] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,706] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:36:09,741] [NORMAL] Inspection Tack Time : 209
+[2023-04-05 08:36:09,773] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-04-05 08:36:09,778] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-04-05 08:36:09,900] [NORMAL] [Sequence] STEP INSP CMT
+[2023-04-05 08:36:09,947] [NORMAL] [Sequence] STEP END
+[2023-04-05 08:36:32,887] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 08:36:35,917] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-04-05 08:36:41,584] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 08:36:41,813] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 08:36:56,366] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-04-05 08:37:15,610] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 08:37:35,240] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-04-05 08:37:35,245] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-04-05 08:37:35,250] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-04-05 08:37:35,251] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-04-05 08:37:35,255] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-04-05 08:37:35,259] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-04-05 08:37:37,942] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-04-05 08:37:44,128] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:37:44,217] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:37:44,227] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:28,967] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:29,043] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:29,049] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:29,575] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:29,642] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:29,647] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:29,790] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:29,944] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:29,949] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:29,975] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:30,158] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:30,245] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:30,254] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:30,355] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:30,547] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:30,553] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:30,579] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:30,774] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:30,850] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:30,855] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:31,151] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:31,160] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:36,259] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:38:36,347] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:38:36,356] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:38:52,753] [NORMAL] [{0}] ==> {1}MASTER TEACHING해당 이미지로 마스터 각도를 저장하시겠습니까?
+[2023-04-05 08:39:51,147] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-04-05 08:40:07,744] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 08:40:10,215] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 08:40:28,636] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-04-05 08:40:28,929] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-04-05 08:40:28,944] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:41:18,395] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-04-05 08:41:20,631] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,631] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,644] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,655] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,666] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,677] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,688] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,699] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:20,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,685] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,685] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,696] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,707] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,718] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,729] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,762] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,773] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:21,784] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 08:41:51,634] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 08:42:21,001] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 08:42:21,090] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 08:42:26,396] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-04-05 08:42:26,400] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-04-05 08:42:26,405] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-04-05 08:42:26,405] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-04-05 08:42:26,408] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-04-05 08:42:26,410] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-04-05 08:42:28,187] [NORMAL] Check Start 검사요구 On
+[2023-04-05 08:42:28,187] [NORMAL] [Sequence] STEP READY BOLT
+[2023-04-05 08:42:28,690] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-04-05 08:42:29,006] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:42:29,008] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-04-05 08:42:29,014] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-04-05 08:42:29,176] [NORMAL] Inspection Tack Time : 161
+[2023-04-05 08:42:29,220] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-04-05 08:42:29,332] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-04-05 08:42:30,362] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0001
+[2023-04-05 08:42:33,678] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-04-05 08:42:34,180] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-04-05 08:42:34,241] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:42:34,243] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-04-05 08:42:34,248] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-04-05 08:42:34,345] [NORMAL] Inspection Tack Time : 96
+[2023-04-05 08:42:34,384] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-04-05 08:42:34,505] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-04-05 08:42:38,951] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-04-05 08:42:39,455] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-04-05 08:42:39,523] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:42:39,525] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-04-05 08:42:39,531] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-04-05 08:42:39,599] [NORMAL] Inspection Tack Time : 67
+[2023-04-05 08:42:39,636] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-04-05 08:42:39,755] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-04-05 08:42:41,790] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-04-05 08:42:42,293] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-04-05 08:42:42,376] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 08:42:42,377] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-04-05 08:42:42,383] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-04-05 08:42:42,977] [NORMAL] Inspection Tack Time : 592
+[2023-04-05 08:42:43,020] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-04-05 08:42:43,123] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-04-05 08:42:48,672] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-04-05 08:42:49,176] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-04-05 08:42:49,250] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:42:49,252] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-04-05 08:42:49,257] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-04-05 08:42:49,550] [NORMAL] Inspection Tack Time : 292
+[2023-04-05 08:42:49,604] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-04-05 08:42:49,758] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-04-05 08:42:58,241] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-04-05 08:42:58,744] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-04-05 08:42:58,814] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 08:42:58,816] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-04-05 08:42:58,822] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-04-05 08:42:58,941] [NORMAL] Inspection Tack Time : 99
+[2023-04-05 08:42:58,976] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-04-05 08:42:58,978] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-04-05 08:42:59,135] [NORMAL] [Sequence] STEP INSP CMT
+[2023-04-05 08:42:59,172] [NORMAL] [Sequence] STEP END
+[2023-04-05 10:35:51,427] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:35:52,643] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-05 10:35:53,901] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 10:35:55,023] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 10:35:55,041] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 10:35:56,220] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 10:35:56,223] [DEVICE] Disconnected : Light 1
+[2023-04-05 10:35:56,225] [NORMAL] [Faile] Not Open DIO
+[2023-04-05 10:35:57,231] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-04-05 10:35:57,255] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-04-05 10:38:27,789] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 10:38:27,799] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 10:38:27,800] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 10:38:27,800] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 10:38:27,800] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 10:38:27,798] [NORMAL] VERSION : 1.0.2 - 2023/04/04
+[2023-04-05 10:38:30,471] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 10:38:30,472] [NORMAL] Initialize the Config
+[2023-04-05 10:38:30,472] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 10:38:34,170] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-05 10:38:36,947] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-05 10:38:36,947] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 10:38:36,981] [NORMAL] Device Connected Thread Start
+[2023-04-05 10:38:36,982] [NORMAL] Vision Inspection
+[2023-04-05 10:38:36,994] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 10:38:37,001] [NORMAL] Save Image Thread Start
+[2023-04-05 10:38:37,001] [NORMAL] Delete Image Thread Start
+[2023-04-05 10:38:41,605] [NORMAL] Start S/W
+[2023-04-05 10:38:41,607] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 10:38:45,144] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 10:38:45,247] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 10:38:45,252] [NORMAL] Initialize The Init Camera
+[2023-04-05 10:38:45,266] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 10:38:45,696] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:38:45,699] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:38:52,379] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:38:53,443] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-04-05 10:38:56,563] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-04-05 10:39:27,667] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 10:39:37,527] [NORMAL] Check Start 검사요구 On
+[2023-04-05 10:39:37,528] [NORMAL] [Sequence] STEP READY BOLT
+[2023-04-05 10:39:38,031] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-04-05 10:39:38,249] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:39:38,277] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-04-05 10:39:38,285] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-04-05 10:39:38,576] [NORMAL] Inspection Tack Time : 276
+[2023-04-05 10:39:38,601] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-04-05 10:39:38,740] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-04-05 10:39:43,095] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-04-05 10:39:43,597] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-04-05 10:39:43,954] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:39:43,955] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-04-05 10:39:43,962] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-04-05 10:39:44,100] [NORMAL] Inspection Tack Time : 126
+[2023-04-05 10:39:44,118] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-04-05 10:39:44,263] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-04-05 10:39:48,619] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-04-05 10:39:49,122] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-04-05 10:39:49,183] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:39:49,184] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-04-05 10:39:49,190] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-04-05 10:39:49,949] [NORMAL] Inspection Tack Time : 751
+[2023-04-05 10:39:49,974] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-04-05 10:39:50,090] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-04-05 10:39:52,095] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-04-05 10:39:52,597] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-04-05 10:39:52,683] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:39:52,685] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-04-05 10:39:52,691] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-04-05 10:39:53,290] [NORMAL] Inspection Tack Time : 590
+[2023-04-05 10:39:53,310] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-04-05 10:39:53,462] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-04-05 10:39:58,999] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-04-05 10:39:59,502] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-04-05 10:39:59,574] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:39:59,575] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-04-05 10:39:59,581] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-04-05 10:39:59,856] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:39:59,998] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,098] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,099] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,099] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,155] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,155] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,248] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,290] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,290] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,304] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,364] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,364] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,516] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,708] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,711] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,774] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:00,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,035] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,039] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,097] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,128] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,128] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,245] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,274] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,319] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,319] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,345] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,349] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,372] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,393] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,476] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,537] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,641] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,641] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,699] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,765] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,807] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:01,830] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,000] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,000] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,000] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,000] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,002] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,040] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,119] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,188] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,209] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,275] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,328] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,393] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,407] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,407] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,409] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,465] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,634] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,689] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,691] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,691] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,723] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,756] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,892] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,957] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:02,964] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,008] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,078] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,099] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,147] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,176] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,176] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,225] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,228] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,252] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,259] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,297] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,298] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,320] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,335] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,425] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,533] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,562] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,595] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,595] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,633] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,633] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,635] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,671] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,745] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,834] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,834] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,834] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,834] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,837] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,998] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:03,998] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,074] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,117] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,136] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,140] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,214] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,225] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,357] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,373] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,374] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,410] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,433] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,486] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,526] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,541] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,610] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,638] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,638] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,639] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,697] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,794] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,871] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,890] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,890] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,926] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,978] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,979] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:04,992] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,088] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,112] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,167] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,181] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,259] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,486] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,531] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,531] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,531] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,625] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,653] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,718] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,718] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,828] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,843] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,971] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,971] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:05,987] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,044] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,084] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,084] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,094] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,179] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,225] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,272] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,346] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,440] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,440] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,440] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,495] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,495] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,535] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,571] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,571] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,697] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,741] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,746] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,746] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,763] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,805] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,805] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,849] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:06,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:40:07,208] [NORMAL] Inspection Tack Time : 7527
+[2023-04-05 10:40:07,232] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-04-05 10:40:07,404] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-04-05 10:40:15,893] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-04-05 10:40:16,398] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-04-05 10:40:16,467] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:40:16,498] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-04-05 10:40:16,506] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-04-05 10:40:16,669] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,684] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,719] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,744] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,786] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,840] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,865] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,916] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:16,943] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:40:17,007] [NORMAL] Inspection Tack Time : 480
+[2023-04-05 10:40:17,035] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-04-05 10:40:17,046] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-04-05 10:40:17,177] [NORMAL] [Sequence] STEP INSP CMT
+[2023-04-05 10:40:17,220] [NORMAL] [Sequence] STEP END
+[2023-04-05 10:40:45,375] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:40:48,284] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 10:41:07,617] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-04-05 10:41:40,278] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-04-05 10:41:50,932] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-04-05 10:41:53,278] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,469] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,469] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,531] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,531] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,576] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,577] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,645] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,788] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,794] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,817] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:53,817] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,069] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,179] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,282] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,282] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,317] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,323] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,334] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,346] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,346] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,472] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,496] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,559] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,603] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,714] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,767] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,863] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,921] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,921] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:54,969] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,033] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,055] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,055] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,071] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,115] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,141] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,141] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,265] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,389] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,423] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,423] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,424] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,427] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,469] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,642] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,642] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,643] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,663] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,827] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,885] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,944] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,981] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,995] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:55,998] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,002] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,035] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,082] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,195] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,266] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,266] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,268] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,296] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,298] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,378] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,379] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,420] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,555] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,555] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,578] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,773] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,799] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,824] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,870] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,896] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:56,982] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,023] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,025] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,057] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,059] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,078] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,162] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,219] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,353] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,353] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,376] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,512] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,595] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,598] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-05 10:41:57,804] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,837] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,901] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-05 10:41:57,901] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:57,974] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,018] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,018] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,217] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,217] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-05 10:41:58,218] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,218] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,317] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,320] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-04-05 10:41:58,323] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,475] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,619] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,619] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,651] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,651] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,682] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,791] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,885] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:58,885] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,008] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,109] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,235] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,263] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,264] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,337] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,338] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,428] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,428] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,484] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,695] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,698] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,804] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,947] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,947] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,977] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:41:59,977] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,092] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,202] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,267] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,349] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,352] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,476] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,565] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,607] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,607] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,652] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,881] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,881] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,881] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:00,882] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,033] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,033] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,110] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,110] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,111] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,175] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,220] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,406] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,406] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,548] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,555] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,677] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,677] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,824] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,824] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,894] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:01,895] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,030] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,073] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,073] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,103] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,127] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,144] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,144] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,275] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,297] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,329] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,353] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,383] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,415] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,433] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,459] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:02,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-05 10:42:14,082] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-04-05 10:42:20,165] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-04-05 10:42:39,755] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-04-05 10:42:41,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,486] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,511] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,536] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,562] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,586] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,610] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,636] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,661] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,691] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:42:41,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:43:00,013] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 10:43:01,413] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:43:01,474] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 10:43:44,283] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:43:45,770] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-05 10:43:46,984] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 10:43:47,145] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 10:43:47,158] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 10:43:47,414] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 10:43:47,419] [DEVICE] Disconnected : Light 1
+[2023-04-05 10:43:47,424] [NORMAL] [Faile] Not Open DIO
+[2023-04-05 10:45:07,760] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 10:45:07,769] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 10:45:07,770] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 10:45:07,763] [NORMAL] VERSION : 1.0.2 - 2023/04/04
+[2023-04-05 10:45:07,770] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 10:45:07,770] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 10:45:08,069] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 10:45:08,070] [NORMAL] Initialize the Config
+[2023-04-05 10:45:08,070] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 10:45:10,942] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-05 10:45:13,421] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-05 10:45:13,421] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 10:45:13,423] [NORMAL] Device Connected Thread Start
+[2023-04-05 10:45:13,423] [NORMAL] Vision Inspection
+[2023-04-05 10:45:13,426] [NORMAL] Save Image Thread Start
+[2023-04-05 10:45:13,426] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 10:45:13,427] [NORMAL] Delete Image Thread Start
+[2023-04-05 10:45:14,464] [NORMAL] Start S/W
+[2023-04-05 10:45:14,465] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 10:45:15,572] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 10:45:15,681] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 10:45:15,685] [NORMAL] Initialize The Init Camera
+[2023-04-05 10:45:15,698] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 10:45:16,068] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:45:16,068] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:45:17,307] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:45:17,339] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 10:45:36,990] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 10:45:43,930] [NORMAL] Check Start 검사요구 On
+[2023-04-05 10:45:43,931] [NORMAL] [Sequence] STEP READY BOLT
+[2023-04-05 10:45:44,435] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-04-05 10:45:44,512] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:45:44,513] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-04-05 10:45:44,521] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-04-05 10:45:44,736] [NORMAL] Inspection Tack Time : 202
+[2023-04-05 10:45:44,755] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-04-05 10:45:44,927] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-04-05 10:45:49,273] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-04-05 10:45:49,777] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-04-05 10:45:49,848] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:45:49,849] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-04-05 10:45:49,854] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-04-05 10:45:49,975] [NORMAL] Inspection Tack Time : 114
+[2023-04-05 10:45:50,011] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-04-05 10:45:50,119] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-04-05 10:45:54,563] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-04-05 10:45:55,067] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-04-05 10:45:55,130] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:45:55,131] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-04-05 10:45:55,137] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-04-05 10:45:55,206] [NORMAL] Inspection Tack Time : 56
+[2023-04-05 10:45:55,222] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-04-05 10:45:55,358] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-04-05 10:45:57,297] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-04-05 10:45:57,799] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-04-05 10:45:57,875] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:45:57,877] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-04-05 10:45:57,882] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-04-05 10:45:58,472] [NORMAL] Inspection Tack Time : 580
+[2023-04-05 10:45:58,502] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-04-05 10:45:58,607] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-04-05 10:46:04,170] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-04-05 10:46:04,674] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-04-05 10:46:04,783] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:46:04,784] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-04-05 10:46:04,789] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-04-05 10:46:05,201] [NORMAL] Inspection Tack Time : 400
+[2023-04-05 10:46:05,228] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-04-05 10:46:05,343] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-04-05 10:46:13,932] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-04-05 10:46:14,435] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-04-05 10:46:14,691] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:46:14,693] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-04-05 10:46:14,698] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-04-05 10:46:14,781] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,781] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,792] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,803] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,825] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,836] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,848] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,859] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,870] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,881] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:14,911] [NORMAL] Inspection Tack Time : 203
+[2023-04-05 10:46:14,942] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-04-05 10:46:14,945] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-04-05 10:46:15,070] [NORMAL] [Sequence] STEP INSP CMT
+[2023-04-05 10:46:15,117] [NORMAL] [Sequence] STEP END
+[2023-04-05 10:46:21,647] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:46:24,469] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-04-05 10:46:30,157] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 10:46:45,856] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-04-05 10:46:47,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:48,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:48,942] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:49,143] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:49,361] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:49,542] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:49,977] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:50,205] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-04-05 10:46:55,343] [NORMAL] [{0}] ==> {1}MASTER TEACHING해당 이미지로 마스터 각도를 저장하시겠습니까?
+[2023-04-05 10:47:25,736] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-04-05 10:47:45,314] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-04-05 10:47:47,764] [NORMAL] [{0}] ==> {1}MASTER TEACHING해당 이미지로 마스터 각도를 저장하시겠습니까?
+[2023-04-05 10:48:21,222] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-04-05 10:48:30,183] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-05 10:48:31,553] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-05 10:48:31,578] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 10:48:44,476] [NORMAL] 공정바코드 : lh1;1234;pro;20230314
+[2023-04-05 10:48:51,097] [NORMAL] Check Start 검사요구 On
+[2023-04-05 10:48:51,097] [NORMAL] [Sequence] STEP READY BOLT
+[2023-04-05 10:48:51,599] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-04-05 10:48:51,661] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:48:51,661] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-04-05 10:48:51,666] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-04-05 10:48:51,823] [NORMAL] Inspection Tack Time : 155
+[2023-04-05 10:48:51,860] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-04-05 10:48:52,005] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-04-05 10:48:56,239] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-04-05 10:48:56,742] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-04-05 10:48:56,835] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:48:56,837] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-04-05 10:48:56,843] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-04-05 10:48:56,956] [NORMAL] Inspection Tack Time : 111
+[2023-04-05 10:48:56,995] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-04-05 10:48:57,141] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-04-05 10:49:01,576] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-04-05 10:49:02,078] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-04-05 10:49:02,171] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:49:02,172] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-04-05 10:49:02,177] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-04-05 10:49:02,247] [NORMAL] Inspection Tack Time : 69
+[2023-04-05 10:49:02,270] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-04-05 10:49:02,398] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-04-05 10:49:04,430] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-04-05 10:49:04,933] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-04-05 10:49:05,024] [NORMAL] Grab Success : 1-Cam
+[2023-04-05 10:49:05,024] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-04-05 10:49:05,029] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-04-05 10:49:05,537] [NORMAL] Inspection Tack Time : 507
+[2023-04-05 10:49:05,559] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-04-05 10:49:05,721] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-04-05 10:49:11,271] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-04-05 10:49:11,773] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-04-05 10:49:11,839] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:49:11,841] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-04-05 10:49:11,846] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-04-05 10:49:12,133] [NORMAL] Inspection Tack Time : 286
+[2023-04-05 10:49:12,198] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-04-05 10:49:12,318] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-04-05 10:49:20,894] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-04-05 10:49:21,397] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-04-05 10:49:21,748] [NORMAL] Grab Success : 2-Cam
+[2023-04-05 10:49:21,751] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-04-05 10:49:21,759] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-04-05 10:49:21,930] [NORMAL] Inspection Tack Time : 171
+[2023-04-05 10:49:21,939] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.
+[2023-04-05 10:49:22,004] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-04-05 10:49:22,007] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-04-05 10:49:22,157] [NORMAL] [Sequence] STEP INSP CMT
+[2023-04-05 10:49:22,202] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CExcelCreate같은 이름을 가진 파일 또는 디렉터리가 이미 있어서 "C:\MES\MZB590\202304\05\NX4 PE\940M3N9510\lh1;1234;pro;20230314_104543\lh1;1234;pro;20230314_20230405104543_NG.csv"을(를) 만들 수 없습니다.
+[2023-04-05 10:49:22,203] [NORMAL] [Sequence] STEP END
+[2023-04-05 11:44:16,961] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 11:44:16,963] [NORMAL] VERSION : 1.0.2 - 2023/04/04
+[2023-04-05 11:44:16,968] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 11:44:16,969] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 11:44:16,969] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 11:44:16,969] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 11:44:17,178] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 11:44:17,178] [NORMAL] Initialize the Config
+[2023-04-05 11:44:17,179] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 11:44:17,329] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:44:17,628] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:17,762] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:17,763] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 11:44:17,768] [NORMAL] Device Connected Thread Start
+[2023-04-05 11:44:17,793] [NORMAL] Vision Inspection
+[2023-04-05 11:44:17,795] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 11:44:17,798] [NORMAL] Save Image Thread Start
+[2023-04-05 11:44:17,799] [NORMAL] Delete Image Thread Start
+[2023-04-05 11:44:18,596] [NORMAL] Start S/W
+[2023-04-05 11:44:18,598] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 11:44:19,625] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 11:44:19,698] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 11:44:19,703] [NORMAL] Initialize The Init Camera
+[2023-04-05 11:44:19,705] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 11:44:19,707] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 11:44:19,707] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 11:44:22,794] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:44:22,794] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:44:22,794] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:44:22,794] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:44:22,794] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:44:22,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:23,013] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:27,811] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:44:27,811] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:44:27,811] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:44:27,811] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:44:27,811] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:44:27,932] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:28,042] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:32,822] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:44:32,822] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:44:32,822] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:44:32,822] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:44:32,840] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:44:32,934] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:44:33,043] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:41,600] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 11:45:41,600] [NORMAL] VERSION : 1.0.2 - 2023/04/04
+[2023-04-05 11:45:41,616] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 11:45:41,616] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 11:45:41,616] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 11:45:41,616] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 11:45:41,989] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 11:45:41,990] [NORMAL] Initialize the Config
+[2023-04-05 11:45:41,990] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 11:45:42,092] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:45:42,408] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:42,545] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:42,545] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 11:45:42,588] [NORMAL] Device Connected Thread Start
+[2023-04-05 11:45:42,588] [NORMAL] Vision Inspection
+[2023-04-05 11:45:42,588] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 11:45:42,619] [NORMAL] Delete Image Thread Start
+[2023-04-05 11:45:42,619] [NORMAL] Save Image Thread Start
+[2023-04-05 11:45:43,307] [NORMAL] Start S/W
+[2023-04-05 11:45:43,307] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 11:45:43,994] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 11:45:44,065] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 11:45:44,065] [NORMAL] Initialize The Init Camera
+[2023-04-05 11:45:44,065] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 11:45:44,065] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 11:45:44,065] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 11:45:47,600] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:45:47,600] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:45:47,615] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:45:47,615] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:45:47,615] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:45:47,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:47,819] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:52,617] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:45:52,617] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:45:52,617] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:45:52,617] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:45:52,617] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:45:52,725] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:52,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:57,619] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:45:57,619] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:45:57,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:45:57,619] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:45:57,619] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:45:57,728] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:45:57,835] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:02,632] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:02,632] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:02,632] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:46:02,632] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:02,632] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:46:02,741] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:02,848] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:07,635] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:07,635] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:07,651] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:46:07,651] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:07,651] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:46:07,744] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:07,854] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:12,642] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:12,642] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:12,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:46:12,642] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:12,642] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:46:12,752] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:12,861] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:17,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:17,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:46:17,653] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:46:17,653] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:17,653] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:46:17,763] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:17,872] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:57,984] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 11:46:57,986] [NORMAL] VERSION : 1.0.2 - 2023/04/04
+[2023-04-05 11:46:57,990] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 11:46:57,991] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 11:46:57,991] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 11:46:57,991] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 11:46:58,129] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 11:46:58,130] [NORMAL] Initialize the Config
+[2023-04-05 11:46:58,130] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 11:46:58,219] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:46:58,496] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:58,824] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:46:58,825] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 11:46:58,851] [NORMAL] Device Connected Thread Start
+[2023-04-05 11:46:58,852] [NORMAL] Vision Inspection
+[2023-04-05 11:46:58,854] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 11:46:58,856] [NORMAL] Delete Image Thread Start
+[2023-04-05 11:46:58,857] [NORMAL] Save Image Thread Start
+[2023-04-05 11:46:59,592] [NORMAL] Start S/W
+[2023-04-05 11:46:59,593] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 11:47:00,276] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 11:47:00,327] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 11:47:00,331] [NORMAL] Initialize The Init Camera
+[2023-04-05 11:47:00,333] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 11:47:00,335] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 11:47:00,335] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 11:47:03,860] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:03,860] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:03,872] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:47:03,873] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:03,873] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:47:03,973] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:04,076] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:08,869] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:08,869] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:08,874] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:47:08,874] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:08,875] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:47:08,976] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:09,084] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:13,872] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:13,872] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:13,877] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:47:13,877] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:13,877] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:47:13,981] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:14,092] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:18,880] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:18,880] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:18,898] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:47:18,899] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:18,899] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:47:19,008] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:19,116] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:23,887] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:23,887] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:23,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:47:23,904] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:23,905] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:47:23,996] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:24,103] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:28,900] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:28,900] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 11:47:28,916] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 11:47:28,916] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:28,917] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 11:47:29,009] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 11:47:29,116] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:02,908] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 15:51:02,908] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 15:51:02,915] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 15:51:02,915] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 15:51:02,915] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 15:51:02,915] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 15:51:03,143] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 15:51:03,144] [NORMAL] Initialize the Config
+[2023-04-05 15:51:03,144] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 15:51:03,279] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:03,983] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:04,119] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:04,119] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 15:51:04,149] [NORMAL] Device Connected Thread Start
+[2023-04-05 15:51:04,149] [NORMAL] Vision Inspection
+[2023-04-05 15:51:04,153] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 15:51:04,156] [NORMAL] Delete Image Thread Start
+[2023-04-05 15:51:04,157] [NORMAL] Save Image Thread Start
+[2023-04-05 15:51:04,986] [NORMAL] Start S/W
+[2023-04-05 15:51:04,999] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 15:51:05,717] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 15:51:05,754] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 15:51:05,754] [NORMAL] Initialize The Init Camera
+[2023-04-05 15:51:05,770] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 15:51:05,770] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 15:51:05,770] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 15:51:09,151] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:09,151] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:09,183] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:09,183] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:09,183] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:09,262] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:09,369] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:14,171] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:14,171] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:14,171] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:14,171] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:14,171] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:14,280] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:14,390] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:19,176] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:19,176] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:19,192] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:19,192] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:19,192] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:19,285] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:19,395] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:24,182] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:24,182] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:24,182] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:24,182] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:24,182] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:24,303] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:24,412] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:29,190] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:29,190] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:29,209] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:29,209] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:29,209] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:29,303] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:29,412] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:34,194] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:34,194] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:34,199] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:34,199] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:34,199] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:34,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:34,413] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:39,206] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:39,206] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:39,221] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:39,221] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:39,221] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:39,312] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:39,422] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:44,219] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:44,219] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:44,219] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:44,219] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:44,219] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:44,328] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:44,437] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:49,226] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:49,226] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:49,226] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:49,226] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:49,226] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:49,335] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:49,444] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:54,236] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:54,236] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:51:54,251] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:51:54,251] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:54,252] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:51:54,341] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:51:59,465] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 15:51:59,465] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 15:51:59,465] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 15:51:59,465] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 15:51:59,465] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 15:51:59,465] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 15:51:59,746] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 15:51:59,746] [NORMAL] Initialize the Config
+[2023-04-05 15:51:59,746] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 15:51:59,851] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:00,237] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:00,378] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:00,378] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 15:52:00,410] [NORMAL] Device Connected Thread Start
+[2023-04-05 15:52:00,411] [NORMAL] Vision Inspection
+[2023-04-05 15:52:00,412] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 15:52:00,442] [NORMAL] Delete Image Thread Start
+[2023-04-05 15:52:00,442] [NORMAL] Save Image Thread Start
+[2023-04-05 15:52:01,187] [NORMAL] Start S/W
+[2023-04-05 15:52:01,195] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 15:52:01,855] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 15:52:01,890] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 15:52:01,890] [NORMAL] Initialize The Init Camera
+[2023-04-05 15:52:01,906] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 15:52:01,906] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 15:52:01,906] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 15:52:05,420] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:05,420] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:05,435] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:05,435] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:05,435] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:05,529] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:05,639] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:10,426] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:10,426] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:10,441] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:10,441] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:10,441] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:10,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:10,641] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:15,431] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:15,431] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:15,447] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:15,447] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:15,447] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:15,541] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:15,650] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:20,434] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:20,434] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:20,450] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:20,450] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:20,450] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:20,543] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:20,654] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:25,442] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:25,442] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:25,458] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:25,458] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:25,458] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:25,552] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:25,661] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:30,455] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:30,455] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:30,470] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:30,470] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:30,470] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:30,564] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:30,673] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:35,459] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:35,459] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:35,475] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:35,475] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:35,475] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:35,568] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:35,676] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:40,469] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:40,469] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:40,489] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:40,489] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:40,489] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:40,582] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:40,692] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:45,472] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:45,472] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:45,472] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:45,472] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:45,487] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:45,581] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:45,690] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:50,475] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:50,475] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:50,491] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:50,491] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:50,491] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:50,585] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:50,694] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:55,478] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:55,478] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:52:55,478] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:52:55,478] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:55,478] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:52:55,588] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:52:55,696] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:00,479] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:53:00,479] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:53:00,495] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:53:00,495] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:00,495] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:53:00,588] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:00,698] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:05,491] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:53:05,491] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:53:05,507] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:53:05,507] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:05,507] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:53:05,601] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:05,707] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:10,034] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-05 15:53:10,500] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:53:10,500] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 15:53:10,500] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:53:10,500] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:10,500] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 15:53:10,609] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:10,715] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 15:53:11,102] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 15:53:11,102] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 15:53:11,102] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 15:53:11,102] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 15:53:11,102] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 15:53:11,102] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 15:53:11,133] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 15:53:11,133] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:11,133] [NORMAL] [Faile] Not Open DIO
+[2023-04-05 16:04:01,362] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 16:04:01,362] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 16:04:01,362] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 16:04:01,378] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 16:04:01,378] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 16:04:01,378] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 16:04:01,769] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 16:04:01,774] [NORMAL] Initialize the Config
+[2023-04-05 16:04:01,774] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 16:04:01,888] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:02,217] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:02,346] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:02,346] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 16:04:02,385] [NORMAL] Device Connected Thread Start
+[2023-04-05 16:04:02,385] [NORMAL] Vision Inspection
+[2023-04-05 16:04:02,385] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 16:04:02,385] [NORMAL] Save Image Thread Start
+[2023-04-05 16:04:02,385] [NORMAL] Delete Image Thread Start
+[2023-04-05 16:04:03,003] [NORMAL] Start S/W
+[2023-04-05 16:04:03,004] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 16:04:03,655] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 16:04:03,697] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 16:04:03,697] [NORMAL] Initialize The Init Camera
+[2023-04-05 16:04:03,697] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 16:04:03,713] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 16:04:03,713] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 16:04:07,394] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:07,394] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:07,402] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:04:07,402] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:07,402] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:07,510] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:07,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:12,401] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:12,401] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:12,401] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:04:12,401] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:12,401] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:12,524] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:12,633] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:17,416] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:17,416] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:17,432] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:04:17,432] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:17,432] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:17,526] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:17,635] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:22,420] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:22,420] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:22,420] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:04:22,420] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:22,436] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:22,530] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:22,636] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:27,421] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:27,421] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:27,437] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:04:27,437] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:27,437] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:27,530] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:27,640] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:49,826] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 16:04:49,826] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 16:04:49,842] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 16:04:49,842] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 16:04:49,842] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 16:04:49,842] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 16:04:50,195] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 16:04:50,195] [NORMAL] Initialize the Config
+[2023-04-05 16:04:50,196] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 16:04:50,323] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:50,630] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:50,764] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:50,764] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 16:04:50,795] [NORMAL] Device Connected Thread Start
+[2023-04-05 16:04:50,795] [NORMAL] Vision Inspection
+[2023-04-05 16:04:50,795] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 16:04:50,826] [NORMAL] Delete Image Thread Start
+[2023-04-05 16:04:50,826] [NORMAL] Save Image Thread Start
+[2023-04-05 16:04:51,491] [NORMAL] Start S/W
+[2023-04-05 16:04:51,503] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 16:04:52,158] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 16:04:52,194] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 16:04:52,210] [NORMAL] Initialize The Init Camera
+[2023-04-05 16:04:52,210] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 16:04:52,210] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 16:04:52,210] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 16:04:55,797] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:55,797] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:04:55,813] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:04:55,813] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:55,813] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:04:55,906] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:04:56,016] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:00,819] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:00,819] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:00,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:00,834] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:00,834] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:00,928] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:01,037] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:05,819] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:05,819] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:05,819] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:05,819] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:05,819] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:05,929] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:06,036] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:10,830] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:10,830] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:10,846] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:10,846] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:10,846] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:10,940] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:11,053] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:15,832] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:15,832] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:15,847] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:15,847] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:15,847] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:15,941] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:16,050] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:20,841] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:20,841] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:20,857] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:20,857] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:20,857] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:20,951] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:21,060] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:25,845] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:25,845] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:25,845] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:25,845] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:25,861] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:25,968] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:26,078] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:30,859] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:30,859] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 16:05:30,875] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:30,875] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:30,875] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 16:05:30,969] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:31,078] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 16:05:32,546] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-05 16:05:33,487] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 16:05:33,487] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 16:05:33,487] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 16:05:33,487] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 16:05:33,487] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 16:05:33,487] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 16:05:33,530] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 16:05:33,530] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:33,530] [NORMAL] [Faile] Not Open DIO
+[2023-04-05 20:57:20,784] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 20:57:20,785] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 20:57:20,786] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 20:57:20,786] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 20:57:20,786] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 20:57:20,786] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 20:57:20,967] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 20:57:20,968] [NORMAL] Initialize the Config
+[2023-04-05 20:57:20,968] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 20:57:21,064] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:21,361] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:21,486] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:21,486] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 20:57:21,517] [NORMAL] Device Connected Thread Start
+[2023-04-05 20:57:21,517] [NORMAL] Vision Inspection
+[2023-04-05 20:57:21,517] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 20:57:21,517] [NORMAL] Delete Image Thread Start
+[2023-04-05 20:57:21,517] [NORMAL] Save Image Thread Start
+[2023-04-05 20:57:22,236] [NORMAL] Start S/W
+[2023-04-05 20:57:22,237] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 20:57:23,136] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 20:57:23,194] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 20:57:23,194] [NORMAL] Initialize The Init Camera
+[2023-04-05 20:57:23,210] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 20:57:23,210] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 20:57:23,210] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 20:57:26,545] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:26,545] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:26,545] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:26,545] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:26,545] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:26,647] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:26,755] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-04-05 20:57:26,761] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:30,754] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-04-05 20:57:30,754] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-04-05 20:57:31,547] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:31,547] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:31,547] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:31,547] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:31,547] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:31,656] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:31,765] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:36,560] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:36,560] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:36,560] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:36,560] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:36,575] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:36,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:36,775] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:41,561] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:41,561] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:41,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:41,561] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:41,561] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:41,670] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:41,781] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:46,575] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:46,575] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:46,575] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:46,575] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:46,591] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:46,684] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:46,794] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:51,577] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:51,577] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:51,590] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:51,590] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:51,590] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:51,683] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:51,793] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:56,582] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:56,582] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:57:56,598] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:57:56,598] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:56,598] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:57:56,691] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:57:56,801] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:01,589] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:01,589] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:01,604] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:01,604] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:01,604] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:01,698] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:01,807] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:06,592] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:06,592] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:06,607] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:06,607] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:06,607] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:06,701] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:06,811] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:11,608] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:11,608] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:11,623] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:11,623] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:11,623] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:11,717] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:11,826] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:16,615] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:16,615] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:16,615] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:16,615] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:16,615] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:16,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:16,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:21,620] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:21,620] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:21,620] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:21,620] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:21,635] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:21,729] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:21,838] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:26,626] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:26,626] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:26,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:26,642] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:26,642] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:26,736] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:26,845] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:31,634] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:31,634] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:31,647] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:31,647] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:31,648] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:31,761] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:31,871] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:36,642] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:36,642] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:36,642] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:36,642] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:36,642] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:36,751] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:36,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:41,644] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:41,644] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:41,660] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:41,660] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:41,660] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:41,754] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:41,863] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:46,648] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:46,648] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:46,663] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:46,663] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:46,663] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:46,757] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:46,866] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:51,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:51,653] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:51,653] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:51,653] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:51,653] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:51,762] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:51,871] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:56,666] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:56,666] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 20:58:56,682] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:58:56,682] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:56,682] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 20:58:56,775] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:56,885] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 20:58:59,865] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-05 20:59:00,751] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 20:59:00,751] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 20:59:00,751] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 20:59:00,751] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 20:59:00,751] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 20:59:00,751] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 20:59:00,782] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 20:59:00,782] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:59:00,782] [NORMAL] [Faile] Not Open DIO
+[2023-04-05 21:56:43,276] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 21:56:43,276] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 21:56:43,283] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 21:56:43,283] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 21:56:43,283] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 21:56:43,283] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 21:56:43,525] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 21:56:43,526] [NORMAL] Initialize the Config
+[2023-04-05 21:56:43,526] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 22:07:28,286] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 22:07:28,286] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 22:07:28,292] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 22:07:28,293] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-05 22:07:28,293] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-05 22:07:28,293] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-05 22:07:28,525] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-05 22:07:28,525] [NORMAL] Initialize the Config
+[2023-04-05 22:07:28,525] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-05 22:08:15,622] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 22:08:16,538] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 22:08:16,661] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 22:08:16,663] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-05 22:08:16,736] [NORMAL] Device Connected Thread Start
+[2023-04-05 22:08:16,737] [NORMAL] Vision Inspection
+[2023-04-05 22:08:16,738] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-05 22:08:16,740] [NORMAL] Delete Image Thread Start
+[2023-04-05 22:08:16,740] [NORMAL] Save Image Thread Start
+[2023-04-05 22:08:17,487] [NORMAL] Start S/W
+[2023-04-05 22:08:17,488] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-05 22:08:18,250] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-05 22:08:18,299] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-05 22:08:18,303] [NORMAL] Initialize The Init Camera
+[2023-04-05 22:08:18,305] [ABNORMAL] Cam{0} - Disconnted0
+[2023-04-05 22:08:18,307] [ABNORMAL] Cam{0} - Disconnted1
+[2023-04-05 22:08:18,307] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-05 22:08:21,486] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-05 22:08:21,740] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 22:08:21,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-04-05 22:08:21,764] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 22:08:21,764] [DEVICE] Disconnected : Light 1
+[2023-04-05 22:08:21,765] [ABNORMAL] Comport does not exist. --> COM9
+[2023-04-05 22:08:21,850] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 22:08:21,958] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-04-05 22:08:22,491] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 22:08:22,491] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 22:08:22,494] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 22:08:22,494] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 22:08:22,494] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-05 22:08:22,494] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-05 22:08:22,524] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-05 22:08:22,525] [DEVICE] Disconnected : Light 1
+[2023-04-05 22:08:22,528] [NORMAL] [Faile] Not Open DIO
+[2023-04-05 22:12:45,521] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-05 22:12:45,521] [NORMAL] VERSION : 1.0.2 - 2023.04.04
+[2023-04-05 22:12:45,528] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-05 22:12:45,529] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe

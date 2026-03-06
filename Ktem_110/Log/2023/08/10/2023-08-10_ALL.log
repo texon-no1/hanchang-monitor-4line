@@ -1,0 +1,159 @@
+[2023-08-10 12:54:54,266] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-10 12:54:54,266] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-10 12:54:54,273] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-10 12:54:54,273] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-10 12:54:54,274] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-10 12:54:54,274] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-10 12:54:54,468] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-10 12:54:54,469] [NORMAL] Initialize the Config
+[2023-08-10 12:54:54,469] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-10 12:54:54,474] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-10 12:54:54,474] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-10 12:54:54,474] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-10 12:54:54,475] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-10 12:54:54,475] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-10 12:54:54,475] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-10 12:54:54,475] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-10 12:54:54,475] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-10 12:54:54,559] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-10 12:54:54,559] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-10 12:54:54,559] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-10 12:54:54,559] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-10 12:54:54,559] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-10 12:54:54,559] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-10 12:54:54,560] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-10 12:54:54,560] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-10 12:54:54,560] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-10 12:54:54,941] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-10 12:54:54,941] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-10 12:54:54,941] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-10 12:54:54,941] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-10 12:54:54,941] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-10 12:54:54,941] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-10 12:54:55,043] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-10 12:54:55,278] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-10 12:54:55,316] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-10 12:54:55,316] [DEVICE] MES 연결 완료
+[2023-08-10 12:54:55,319] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-10 12:54:55,321] [NORMAL] Vision Inspection
+[2023-08-10 12:54:55,322] [NORMAL] Save Image Thread Start
+[2023-08-10 12:54:57,018] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-10 12:54:57,023] [NORMAL] Initialize The Init Camera
+[2023-08-10 12:54:57,028] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-10 12:54:59,125] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-10 12:55:01,730] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-10 12:55:01,779] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-10 12:55:01,779] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-10 12:55:01,780] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-10 12:55:01,780] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-10 12:55:01,780] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-10 12:55:01,780] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-10 12:59:28,778] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-10 12:59:28,779] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-10 12:59:28,786] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-10 12:59:28,786] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-10 12:59:28,786] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-10 12:59:28,786] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-10 12:59:28,932] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-10 12:59:28,932] [NORMAL] Initialize the Config
+[2023-08-10 12:59:28,932] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-10 12:59:28,936] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-10 12:59:28,936] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-10 12:59:28,936] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-10 12:59:28,937] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-10 12:59:28,937] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-10 12:59:28,937] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-10 12:59:28,937] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-10 12:59:28,937] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-10 12:59:29,019] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-10 12:59:29,019] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-10 12:59:29,019] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-10 12:59:29,019] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-10 12:59:29,020] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-10 12:59:29,020] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-10 12:59:29,020] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-10 12:59:29,020] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-10 12:59:29,020] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-10 12:59:29,045] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-10 12:59:29,048] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-10 12:59:29,049] [NORMAL] Vision Inspection
+[2023-08-10 12:59:29,050] [NORMAL] Save Image Thread Start
+[2023-08-10 13:02:05,184] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-10 13:02:05,186] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-10 13:02:05,192] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-10 13:02:05,192] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-10 13:02:05,192] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-10 13:02:05,192] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-10 13:02:05,351] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-10 13:02:05,352] [NORMAL] Initialize the Config
+[2023-08-10 13:02:05,352] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-10 13:02:05,356] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-10 13:02:05,356] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-10 13:02:05,357] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-10 13:02:05,357] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-10 13:02:05,357] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-10 13:02:05,357] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-10 13:02:05,357] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-10 13:02:05,357] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-10 13:02:05,388] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-10 13:02:05,388] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-10 13:02:05,388] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-10 13:02:05,388] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-10 13:02:05,388] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-10 13:02:05,388] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-10 13:02:05,389] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-10 13:02:05,389] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-10 13:02:05,389] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-10 13:02:05,405] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-10 13:02:05,408] [NORMAL] Vision Inspection
+[2023-08-10 13:02:05,408] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-10 13:02:05,413] [NORMAL] Save Image Thread Start
+[2023-08-10 13:02:07,160] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-10 13:02:07,183] [NORMAL] Initialize The Init Camera
+[2023-08-10 13:02:07,199] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-10 13:02:09,822] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-10 13:02:10,882] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-10 13:04:20,415] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-10 13:04:20,416] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-10 13:04:20,423] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-10 13:04:20,423] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-10 13:04:20,423] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-10 13:04:20,423] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-10 13:04:20,579] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-10 13:04:20,579] [NORMAL] Initialize the Config
+[2023-08-10 13:04:20,579] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-10 13:04:20,583] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-10 13:04:20,583] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-10 13:04:20,584] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-10 13:04:20,584] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-10 13:04:20,584] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-10 13:04:20,584] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-10 13:04:20,584] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-10 13:04:20,584] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-10 13:04:20,614] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-10 13:04:20,614] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-10 13:04:20,631] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-10 13:04:20,634] [NORMAL] Vision Inspection
+[2023-08-10 13:04:20,634] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-10 13:04:20,640] [NORMAL] Save Image Thread Start
+[2023-08-10 13:04:22,297] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-10 13:04:22,362] [NORMAL] Initialize The Init Camera
+[2023-08-10 13:04:22,377] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-10 13:04:23,279] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-10 13:04:31,814] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-10 13:04:36,057] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-10 13:04:38,385] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-10 13:04:40,990] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-08-10 13:04:49,302] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-10 13:04:53,704] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-08-10 13:05:01,853] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-10 13:05:02,967] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료

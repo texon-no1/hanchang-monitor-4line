@@ -1,0 +1,1544 @@
+[2023-03-14 08:13:03,475] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 08:13:03,484] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 08:13:03,476] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 08:13:03,485] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 08:13:03,485] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 08:13:03,485] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 08:13:04,442] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 08:13:04,443] [NORMAL] Initialize the Config
+[2023-03-14 08:13:04,443] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 08:13:07,143] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 08:13:08,389] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 08:13:08,390] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 08:13:08,455] [NORMAL] Device Connected Thread Start
+[2023-03-14 08:13:08,455] [NORMAL] Vision Inspection
+[2023-03-14 08:13:08,471] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 08:13:08,487] [NORMAL] Save Image Thread Start
+[2023-03-14 08:13:08,487] [NORMAL] Delete Image Thread Start
+[2023-03-14 08:13:08,908] [NORMAL] Start S/W
+[2023-03-14 08:13:08,908] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 08:13:12,033] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 08:13:12,111] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 08:13:12,111] [NORMAL] Initialize The Init Camera
+[2023-03-14 08:13:13,517] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 08:13:13,689] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 08:13:13,689] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 08:40:31,140] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 08:40:38,701] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 08:40:40,107] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 08:40:41,278] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 08:40:41,294] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 08:40:42,497] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 08:40:42,513] [DEVICE] Disconnected : Light 1
+[2023-03-14 08:40:42,513] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 08:40:43,278] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 08:40:43,419] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 08:45:03,155] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 08:45:03,156] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 08:45:03,165] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 08:45:03,165] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 08:45:03,166] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 08:45:03,166] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 08:45:03,805] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 08:45:03,805] [NORMAL] Initialize the Config
+[2023-03-14 08:45:03,805] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 08:45:06,101] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 08:45:07,367] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 08:45:07,367] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 08:45:07,398] [NORMAL] Device Connected Thread Start
+[2023-03-14 08:45:07,429] [NORMAL] Vision Inspection
+[2023-03-14 08:45:07,429] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 08:45:07,429] [NORMAL] Save Image Thread Start
+[2023-03-14 08:45:07,429] [NORMAL] Delete Image Thread Start
+[2023-03-14 08:45:07,851] [NORMAL] Start S/W
+[2023-03-14 08:45:07,851] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 08:45:10,647] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 08:45:10,725] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 08:45:10,725] [NORMAL] Initialize The Init Camera
+[2023-03-14 08:45:12,084] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 08:45:12,256] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 08:45:12,272] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 08:45:55,340] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 08:53:54,602] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 08:53:54,743] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:53:54,805] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:53:54,837] [NORMAL] Inspection Tack Time : 165
+[2023-03-14 08:54:03,600] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 08:54:16,035] [NORMAL] [OK] {0}==>{1}FormSetting_PLCInitIO
+[2023-03-14 08:56:12,629] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 08:56:14,124] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 08:56:15,602] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 08:56:16,727] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 08:56:16,743] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 08:56:17,899] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 08:56:17,914] [DEVICE] Disconnected : Light 1
+[2023-03-14 08:56:17,914] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 08:56:27,018] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-14 08:56:27,025] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-14 08:57:39,841] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 08:57:39,850] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 08:57:39,850] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 08:57:39,841] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 08:57:39,850] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 08:57:39,850] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 08:57:40,368] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 08:57:40,369] [NORMAL] Initialize the Config
+[2023-03-14 08:57:40,369] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 08:57:42,519] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 08:57:43,830] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 08:57:43,831] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 08:57:43,893] [NORMAL] Device Connected Thread Start
+[2023-03-14 08:57:43,893] [NORMAL] Vision Inspection
+[2023-03-14 08:57:43,899] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 08:57:43,904] [NORMAL] Save Image Thread Start
+[2023-03-14 08:57:43,904] [NORMAL] Delete Image Thread Start
+[2023-03-14 08:57:44,330] [NORMAL] Start S/W
+[2023-03-14 08:57:44,331] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 08:57:47,184] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 08:57:47,262] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 08:57:47,262] [NORMAL] Initialize The Init Camera
+[2023-03-14 08:57:48,700] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 08:57:48,871] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 08:57:48,871] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 08:57:59,994] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 08:58:12,944] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 08:58:13,100] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:58:13,163] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:58:13,194] [NORMAL] Inspection Tack Time : 176
+[2023-03-14 08:58:18,271] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 08:58:18,349] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:58:18,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:00:06,773] [NORMAL] Inspection Tack Time : 108458
+[2023-03-14 09:00:10,757] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:01:30,537] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:01:31,910] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:01:33,082] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:01:33,097] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:01:34,300] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:01:34,316] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:01:34,316] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:01:35,075] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:01:35,244] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:01:40,712] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:01:40,712] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:01:40,712] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:01:40,712] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:01:40,712] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:01:40,712] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:01:41,274] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:01:41,290] [NORMAL] Initialize the Config
+[2023-03-14 09:01:41,290] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:01:43,372] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:01:44,684] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:01:44,684] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:01:44,731] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:01:44,762] [NORMAL] Vision Inspection
+[2023-03-14 09:01:44,762] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:01:44,762] [NORMAL] Save Image Thread Start
+[2023-03-14 09:01:44,762] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:01:45,184] [NORMAL] Start S/W
+[2023-03-14 09:01:45,184] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:01:47,949] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:01:48,043] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:01:48,043] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:01:49,449] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:01:49,621] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:01:49,636] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:02:01,180] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:02:13,271] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:02:13,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:02:13,427] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:02:27,616] [NORMAL] Inspection Tack Time : 14277
+[2023-03-14 09:02:32,646] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:02:32,755] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:02:32,802] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:08,841] [NORMAL] Inspection Tack Time : 216040
+[2023-03-14 09:06:13,723] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:06:13,879] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:13,941] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:23,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:23,841] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:23,873] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 856
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:06:29,113] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:06:29,207] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:29,254] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:31,875] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:31,906] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:31,921] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 856
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:06:38,376] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:06:38,423] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,501] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,532] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,548] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,564] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,579] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:38,595] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:38,610] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 841
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:07:50,844] [NORMAL] Can't Close the Program, because Current Mode is Auto
+[2023-03-14 09:07:52,797] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:07:53,921] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:07:55,046] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:07:56,218] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:07:56,233] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:07:56,515] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:07:56,530] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:07:56,530] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:07:57,381] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:10:11,433] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:10:11,434] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:10:11,444] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:10:11,444] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:10:11,444] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:10:11,444] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:10:11,999] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:10:12,000] [NORMAL] Initialize the Config
+[2023-03-14 09:10:12,000] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:10:14,050] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:10:15,358] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:10:15,359] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:10:15,418] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:10:15,419] [NORMAL] Vision Inspection
+[2023-03-14 09:10:15,424] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:10:15,429] [NORMAL] Save Image Thread Start
+[2023-03-14 09:10:15,429] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:10:15,855] [NORMAL] Start S/W
+[2023-03-14 09:10:15,855] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:10:18,772] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:10:18,850] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:10:18,866] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:10:20,225] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:10:20,365] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:10:20,381] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:10:21,021] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 09:10:28,910] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 09:10:49,062] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:11:01,121] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:11:19,055] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:11:28,896] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:11:39,237] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:11:42,002] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 09:11:45,127] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:12:02,219] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:12:02,329] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:02,376] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:02,391] [NORMAL] Inspection Tack Time : 137
+[2023-03-14 09:12:07,484] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:12:07,562] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:07,609] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:07,609] [NORMAL] Inspection Tack Time : 90
+[2023-03-14 09:12:12,795] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:12:12,873] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:12,920] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:12,920] [NORMAL] Inspection Tack Time : 90
+[2023-03-14 09:12:18,200] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:12:18,341] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:18,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:18,387] [NORMAL] Inspection Tack Time : 120
+[2023-03-14 09:12:25,073] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:12:25,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,261] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,292] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,323] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,339] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,370] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:12:25,370] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:12:25,401] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 841
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:13:09,819] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:13:09,819] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:13:09,835] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:13:09,835] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:13:09,835] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:13:09,835] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:13:10,366] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:13:10,366] [NORMAL] Initialize the Config
+[2023-03-14 09:13:10,366] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:13:12,570] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:13:12,633] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:13:12,633] [NORMAL] Vision Inspection
+[2023-03-14 09:13:12,648] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:13:12,664] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:13:12,664] [NORMAL] Save Image Thread Start
+[2023-03-14 09:13:13,070] [NORMAL] Start S/W
+[2023-03-14 09:13:13,070] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:13:15,726] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:13:15,804] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:13:15,820] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:13:15,820] [ABNORMAL] Cam{0} - Disconnted0
+[2023-03-14 09:13:15,820] [ABNORMAL] Cam{0} - Disconnted1
+[2023-03-14 09:13:17,288] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:13:17,647] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:13:17,647] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:13:19,834] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:13:21,037] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-03-14 09:13:21,037] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:13:21,037] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:13:21,037] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-03-14 09:13:21,037] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:13:21,037] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:13:21,053] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:13:21,053] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:14:20,017] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:14:20,017] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:14:20,028] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:14:20,028] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:14:20,028] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:14:20,028] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:14:20,596] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:14:20,597] [NORMAL] Initialize the Config
+[2023-03-14 09:14:20,598] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:14:21,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-03-14 09:14:22,280] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-03-14 09:14:22,280] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:14:22,327] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:14:22,328] [NORMAL] Vision Inspection
+[2023-03-14 09:14:22,333] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:14:22,339] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:14:22,344] [NORMAL] Save Image Thread Start
+[2023-03-14 09:14:22,784] [NORMAL] Start S/W
+[2023-03-14 09:14:22,785] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:14:25,554] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:14:25,632] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:14:25,637] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:14:25,640] [ABNORMAL] Cam{0} - Disconnted0
+[2023-03-14 09:14:25,642] [ABNORMAL] Cam{0} - Disconnted1
+[2023-03-14 09:14:27,088] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:14:27,330] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:14:27,330] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:14:27,536] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-03-14 09:14:28,374] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:14:32,333] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:14:33,306] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:14:53,840] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 09:16:16,974] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:16:52,294] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:16:52,810] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:16:54,403] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:16:54,543] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:16:54,590] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:16:54,622] [NORMAL] Inspection Tack Time : 166
+[2023-03-14 09:17:00,339] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:17:00,417] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:00,464] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:00,464] [NORMAL] Inspection Tack Time : 90
+[2023-03-14 09:17:05,353] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:17:05,447] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:05,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:05,478] [NORMAL] Inspection Tack Time : 94
+[2023-03-14 09:17:10,993] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:17:11,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:11,133] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:11,133] [NORMAL] Inspection Tack Time : 85
+[2023-03-14 09:17:17,585] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:17:17,647] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,679] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,726] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,741] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,757] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:22,370] [NORMAL] Inspection Tack Time : 4712
+[2023-03-14 09:17:45,247] [NORMAL] Can't Close the Program, because Current Mode is Auto
+[2023-03-14 09:17:47,638] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:17:49,916] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:17:51,385] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:17:52,525] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:17:52,540] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:17:53,712] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:17:53,743] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:17:53,743] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:17:54,540] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:17:54,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:19:35,324] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:19:35,324] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:19:35,324] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:19:35,324] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:19:35,324] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:19:35,324] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:19:35,855] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:19:35,855] [NORMAL] Initialize the Config
+[2023-03-14 09:19:35,855] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:19:37,979] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:19:39,323] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:19:39,338] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:19:39,385] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:19:39,385] [NORMAL] Vision Inspection
+[2023-03-14 09:19:39,385] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:19:39,385] [NORMAL] Save Image Thread Start
+[2023-03-14 09:19:39,385] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:19:39,823] [NORMAL] Start S/W
+[2023-03-14 09:19:39,823] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:19:42,806] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:19:42,884] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:19:42,900] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:19:44,242] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:19:44,406] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:19:44,414] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:20:51,996] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 09:20:56,632] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 09:21:42,415] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:21:43,915] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:21:45,009] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:21:45,024] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:21:46,133] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:21:46,149] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:21:46,149] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:21:47,120] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:21:47,135] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:22:21,594] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:22:21,596] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:22:21,603] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:22:21,603] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:22:21,604] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:22:21,604] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:22:22,122] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:22:22,123] [NORMAL] Initialize the Config
+[2023-03-14 09:22:22,123] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:22:24,451] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:22:25,725] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:22:25,726] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:22:25,791] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:22:25,792] [NORMAL] Vision Inspection
+[2023-03-14 09:22:25,797] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:22:25,801] [NORMAL] Save Image Thread Start
+[2023-03-14 09:22:25,802] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:22:26,202] [NORMAL] Start S/W
+[2023-03-14 09:22:26,203] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:22:29,072] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:22:29,134] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:22:29,150] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:22:30,478] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:22:30,634] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:22:30,634] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:22:50,642] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:23:03,404] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:23:03,576] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:03,623] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:03,654] [NORMAL] Inspection Tack Time : 170
+[2023-03-14 09:23:08,716] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:23:08,778] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:08,809] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:08,825] [NORMAL] Inspection Tack Time : 74
+[2023-03-14 09:23:13,730] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:23:13,839] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:13,871] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:13,886] [NORMAL] Inspection Tack Time : 91
+[2023-03-14 09:23:19,369] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:23:19,479] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:19,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:19,525] [NORMAL] Inspection Tack Time : 89
+[2023-03-14 09:23:26,258] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:23:26,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,446] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,461] [NORMAL] Inspection Tack Time : 163
+[2023-03-14 09:24:40,960] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:24:42,273] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 09:24:47,350] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 09:25:18,909] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:25:20,329] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:25:21,508] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:25:21,524] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:25:22,648] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:25:22,664] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:25:22,664] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:25:23,461] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:25:23,695] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:25:27,521] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:25:27,530] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:25:27,521] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:25:27,530] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:25:27,530] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:25:27,530] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:25:28,001] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:25:28,002] [NORMAL] Initialize the Config
+[2023-03-14 09:25:28,002] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:26:05,636] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:26:15,997] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:26:15,998] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:26:16,031] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:26:16,032] [NORMAL] Vision Inspection
+[2023-03-14 09:26:16,043] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:26:16,048] [NORMAL] Save Image Thread Start
+[2023-03-14 09:26:16,049] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:26:16,458] [NORMAL] Start S/W
+[2023-03-14 09:26:16,458] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:26:19,300] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:26:19,373] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:26:19,378] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:26:20,743] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:26:20,916] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:26:20,927] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:26:29,321] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 09:26:34,103] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:26:46,194] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:26:46,350] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:46,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:46,428] [NORMAL] Inspection Tack Time : 145
+[2023-03-14 09:26:51,458] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:26:51,536] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:51,583] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:51,599] [NORMAL] Inspection Tack Time : 104
+[2023-03-14 09:26:56,379] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:26:56,457] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:56,504] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:56,504] [NORMAL] Inspection Tack Time : 96
+[2023-03-14 09:27:01,784] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:27:01,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:01,893] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:01,893] [NORMAL] Inspection Tack Time : 86
+[2023-03-14 09:27:08,657] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:27:08,720] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,766] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,829] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:40,558] [NORMAL] Inspection Tack Time : 144
+[2023-03-14 09:28:49,152] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:28:51,339] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 09:28:52,526] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:28:52,729] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:28:52,744] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 09:28:53,994] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 09:28:54,010] [DEVICE] Disconnected : Light 1
+[2023-03-14 09:28:54,010] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 09:28:54,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:51:19,613] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 09:51:19,623] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 09:51:19,623] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 09:51:19,613] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 09:51:19,623] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 09:51:19,623] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 09:51:20,171] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 09:51:20,172] [NORMAL] Initialize the Config
+[2023-03-14 09:51:20,173] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 09:51:22,202] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 09:51:23,495] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 09:51:23,496] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 09:51:23,557] [NORMAL] Device Connected Thread Start
+[2023-03-14 09:51:23,558] [NORMAL] Vision Inspection
+[2023-03-14 09:51:23,562] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 09:51:23,568] [NORMAL] Save Image Thread Start
+[2023-03-14 09:51:23,569] [NORMAL] Delete Image Thread Start
+[2023-03-14 09:51:23,976] [NORMAL] Start S/W
+[2023-03-14 09:51:23,976] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 09:51:26,729] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 09:51:26,807] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 09:51:26,807] [NORMAL] Initialize The Init Camera
+[2023-03-14 09:51:28,182] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 09:51:28,338] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:51:28,354] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:51:35,649] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:51:48,037] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:51:48,208] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:48,271] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:48,287] [NORMAL] Inspection Tack Time : 173
+[2023-03-14 09:51:53,676] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:51:53,738] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:53,785] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:53,785] [NORMAL] Inspection Tack Time : 80
+[2023-03-14 09:51:58,690] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:51:58,769] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:58,815] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:58,815] [NORMAL] Inspection Tack Time : 92
+[2023-03-14 09:52:04,330] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:52:04,423] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:04,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:04,470] [NORMAL] Inspection Tack Time : 81
+[2023-03-14 09:52:11,016] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:52:11,062] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,109] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,141] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,172] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:20,289] [NORMAL] Inspection Tack Time : 142
+[2023-03-14 09:52:47,018] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:52:47,127] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:47,174] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:18,301] [NORMAL] Inspection Tack Time : 0
+[2023-03-14 09:53:23,356] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:53:23,450] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:23,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:33,205] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection개체 참조가 개체의 인스턴스로 설정되지 않았습니다.   위치: KtemVisionSystem.InspResultArgs..ctor(Bitmap imageResult, Int32 Index, Double TackTime, RESULT result)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:53:38,173] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:53:38,297] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:38,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:00,008] [NORMAL] Inspection Tack Time : 0
+[2023-03-14 09:54:05,270] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:54:05,348] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:05,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:05,395] [NORMAL] Inspection Tack Time : 98
+[2023-03-14 09:54:08,019] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 09:54:11,878] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:54:11,956] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,003] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,018] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,034] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,065] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,237] [NORMAL] Inspection Tack Time : 175
+[2023-03-14 09:54:17,923] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:54:19,485] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 09:54:30,795] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:54:43,870] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:54:59,179] [NORMAL] [{0}] ==> {1}Save현재까지 설정된 값을 저장하시겠습니까?
+[2023-03-14 09:55:07,365] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-03-14 09:55:11,708] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 09:55:28,876] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:55:40,585] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:55:40,678] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:55:40,756] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:16,936] [NORMAL] Inspection Tack Time : 128
+[2023-03-14 09:56:22,245] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:56:22,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:22,448] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:26,985] [NORMAL] Inspection Tack Time : 4645
+[2023-03-14 09:56:31,778] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:56:31,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:31,903] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:31,950] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:56:37,199] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:56:37,261] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:37,308] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:37,324] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:56:44,072] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:56:44,166] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,275] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,291] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,322] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,338] [NORMAL] Inspection Tack Time : 214
+[2023-03-14 09:57:47,678] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:57:47,803] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:47,865] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:47,912] [NORMAL] Inspection Tack Time : 154
+[2023-03-14 09:57:52,973] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:57:53,051] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:53,114] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:53,129] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:57:57,951] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:57:57,990] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:58,040] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:03,934] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:58:09,245] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:58:09,354] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:09,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:20,666] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:58:27,227] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:58:27,320] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,367] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,445] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,461] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,461] [NORMAL] Inspection Tack Time : 172
+[2023-03-14 09:58:40,943] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:58:41,449] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 09:58:53,456] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:58:53,596] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:53,659] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:03,124] [NORMAL] Inspection Tack Time : 9627
+[2023-03-14 09:59:08,108] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:59:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:08,233] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:10,433] [NORMAL] Inspection Tack Time : 2289
+[2023-03-14 09:59:15,385] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:59:15,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:15,557] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:15,604] [NORMAL] Inspection Tack Time : 144
+[2023-03-14 09:59:21,025] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 09:59:21,087] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:21,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:21,212] [NORMAL] Inspection Tack Time : 162
+[2023-03-14 09:59:27,648] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 09:59:27,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,773] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,835] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,882] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:28,039] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:28,070] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:28,070] [NORMAL] Inspection Tack Time : 396
+[2023-03-14 10:11:47,351] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 10:11:49,022] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 10:11:50,834] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 10:11:52,022] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 10:11:52,037] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 10:11:53,260] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 10:11:53,276] [DEVICE] Disconnected : Light 1
+[2023-03-14 10:11:53,276] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 10:11:53,963] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 10:11:54,198] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 10:16:22,146] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 10:16:22,146] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-14 10:16:22,155] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 10:16:22,155] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 10:16:22,156] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 10:16:22,156] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 10:16:22,740] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 10:16:22,742] [NORMAL] Initialize the Config
+[2023-03-14 10:16:22,742] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 10:16:24,812] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 10:16:26,104] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 10:16:26,105] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 10:16:26,171] [NORMAL] Device Connected Thread Start
+[2023-03-14 10:16:26,172] [NORMAL] Vision Inspection
+[2023-03-14 10:16:26,172] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 10:16:26,181] [NORMAL] Delete Image Thread Start
+[2023-03-14 10:16:26,189] [NORMAL] Save Image Thread Start
+[2023-03-14 10:16:26,616] [NORMAL] Start S/W
+[2023-03-14 10:16:26,617] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 10:16:29,354] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 10:16:29,433] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 10:16:29,433] [NORMAL] Initialize The Init Camera
+[2023-03-14 10:16:30,807] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 10:16:30,979] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:16:30,979] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 10:18:37,168] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 10:18:49,978] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:18:50,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:50,196] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:50,243] [NORMAL] Inspection Tack Time : 187
+[2023-03-14 10:18:55,289] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:18:55,383] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:55,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:55,476] [NORMAL] Inspection Tack Time : 142
+[2023-03-14 10:19:00,397] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:19:00,460] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:00,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:00,569] [NORMAL] Inspection Tack Time : 136
+[2023-03-14 10:19:05,873] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:19:05,916] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:05,964] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:06,041] [NORMAL] Inspection Tack Time : 156
+[2023-03-14 10:19:12,527] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 10:19:12,637] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,684] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,730] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,730] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,762] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,777] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,793] [NORMAL] Inspection Tack Time : 181
+[2023-03-14 10:19:36,906] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:19:37,031] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:37,078] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:37,094] [NORMAL] Inspection Tack Time : 125
+[2023-03-14 10:19:42,124] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:19:42,202] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:42,249] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:42,280] [NORMAL] Inspection Tack Time : 127
+[2023-03-14 10:19:47,435] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:19:47,513] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:47,560] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:47,622] [NORMAL] Inspection Tack Time : 142
+[2023-03-14 10:19:53,074] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 10:19:53,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:53,199] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:53,277] [NORMAL] Inspection Tack Time : 167
+[2023-03-14 10:19:59,760] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 10:19:59,791] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,838] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,885] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,901] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,916] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,916] [NORMAL] Inspection Tack Time : 143
+[2023-03-14 14:30:32,298] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 14:30:32,307] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 14:30:32,299] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 14:30:32,308] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 14:30:32,308] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 14:30:32,308] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 14:30:33,664] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 14:30:33,665] [NORMAL] Initialize the Config
+[2023-03-14 14:30:33,665] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 14:30:36,821] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 14:30:38,219] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 14:30:38,220] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 14:30:38,261] [NORMAL] Device Connected Thread Start
+[2023-03-14 14:30:38,276] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 14:30:38,317] [NORMAL] Vision Inspection
+[2023-03-14 14:30:38,336] [NORMAL] Save Image Thread Start
+[2023-03-14 14:30:38,337] [NORMAL] Delete Image Thread Start
+[2023-03-14 14:30:39,472] [NORMAL] Start S/W
+[2023-03-14 14:30:39,473] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 14:30:42,791] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 14:30:42,880] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 14:30:42,886] [NORMAL] Initialize The Init Camera
+[2023-03-14 14:30:44,300] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 14:30:44,509] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 14:30:44,523] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 14:30:52,237] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 14:30:53,781] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 14:30:53,910] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 14:30:53,922] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 14:30:55,087] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 14:30:55,093] [DEVICE] Disconnected : Light 1
+[2023-03-14 14:30:55,094] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 14:30:56,031] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:32:45,295] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 14:32:45,295] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 14:32:45,305] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 14:32:45,305] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 14:32:45,305] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 14:32:45,305] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 14:32:46,137] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 14:32:46,138] [NORMAL] Initialize the Config
+[2023-03-14 14:32:46,139] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 14:32:48,090] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 14:32:49,306] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 14:32:49,307] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 14:32:49,363] [NORMAL] Device Connected Thread Start
+[2023-03-14 14:32:49,385] [NORMAL] Vision Inspection
+[2023-03-14 14:32:49,390] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 14:32:49,395] [NORMAL] Save Image Thread Start
+[2023-03-14 14:32:49,396] [NORMAL] Delete Image Thread Start
+[2023-03-14 14:32:49,846] [NORMAL] Start S/W
+[2023-03-14 14:32:49,846] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 14:32:52,754] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 14:32:52,835] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 14:32:52,843] [NORMAL] Initialize The Init Camera
+[2023-03-14 14:32:54,180] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 14:32:54,364] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 14:32:54,372] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 14:35:21,135] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:22,154] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:23,187] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:24,262] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:25,275] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:26,290] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:27,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:28,319] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:29,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:30,347] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:31,366] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:32,379] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:33,395] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:34,452] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:35,475] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:36,492] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:37,508] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:38,554] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:39,570] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:40,648] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:41,694] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:42,757] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:43,788] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:44,803] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:45,850] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:46,854] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:47,868] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:48,899] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:49,945] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:50,961] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:51,992] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:53,054] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:54,068] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:55,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:56,155] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:57,158] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:58,174] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:59,216] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:00,227] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:01,242] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:02,289] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:03,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:01,452] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 14:37:13,998] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-03-14 14:37:13,998] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-03-14 14:37:13,998] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-03-14 14:37:13,998] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-03-14 14:37:14,779] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-03-14 14:37:16,435] [DEVICE] Disconnected : Light 1
+[2023-03-14 14:37:19,731] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 14:37:19,731] [DEVICE] Disconnected : Light 1
+[2023-03-14 14:37:50,977] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:52,000] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:53,015] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:54,047] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:55,061] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:56,076] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:57,091] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:58,106] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:59,121] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:00,136] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:01,156] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:02,171] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:03,185] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:04,203] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:05,219] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:06,256] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:07,313] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:08,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:09,353] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:10,369] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:11,418] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:12,432] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:13,448] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:14,484] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:15,499] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:16,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:17,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:18,549] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:19,577] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:20,594] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:21,638] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:22,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:23,674] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:24,713] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:25,727] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:25,859] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived스레드 종료 또는 응용 프로그램 요청 때문에 I/O 작업이 취소되었습니다.
+
+[2023-03-14 14:38:26,875] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:27,897] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:28,913] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:29,930] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:30,963] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:31,977] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:33,004] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:34,026] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:35,040] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:36,056] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:37,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:38,108] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:39,125] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:40,141] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:41,162] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:42,177] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:43,200] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:44,220] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:45,240] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:46,254] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:47,274] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:48,288] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:49,326] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:50,356] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:51,396] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:52,413] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:53,434] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:54,470] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:55,486] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:56,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:57,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:58,583] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:59,598] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:00,634] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:01,692] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:02,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:03,777] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:04,815] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:05,838] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:06,851] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:07,887] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:08,900] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:09,917] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:10,931] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:11,946] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:12,961] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:14,032] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:15,060] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:16,098] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:17,113] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:18,150] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:19,164] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:20,194] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:21,214] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:22,248] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:23,309] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:24,351] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:25,406] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:26,427] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:27,467] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:28,485] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:29,503] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:30,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:31,533] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:32,570] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:33,589] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:34,605] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:35,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:36,643] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:37,682] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:28,601] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:29,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:30,637] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:31,653] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:32,682] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:33,703] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:34,722] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:35,736] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:36,768] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:37,783] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:38,799] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:39,823] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:40,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:41,881] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:42,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:43,949] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:44,974] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:45,993] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:47,012] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:48,028] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:49,054] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:50,092] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:51,108] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:52,123] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:53,144] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:54,161] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:55,201] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:56,218] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:57,239] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:58,259] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:59,279] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:00,316] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:01,327] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:02,389] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:03,435] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:04,451] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:05,460] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:06,507] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:07,538] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:08,569] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:08,928] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-03-14 14:41:08,928] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-03-14 14:41:08,928] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-03-14 14:41:08,928] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-03-14 14:41:09,663] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:09,756] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-03-14 14:41:10,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:11,740] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:12,756] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:13,818] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:14,833] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:15,880] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:16,942] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:17,957] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:19,020] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:19,488] [NORMAL] [{0}] ==> {1}SAVEDO YOU WANT TO SAVE THE PARAMETER LIGHTCONTROLLER
+[2023-03-14 14:41:20,051] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:21,082] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:22,113] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:23,144] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:24,159] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:25,190] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:25,877] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 14:41:26,237] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:27,252] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:27,690] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 14:41:28,314] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:28,861] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 14:41:28,861] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 14:41:29,361] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:30,002] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 14:41:30,064] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived스레드 종료 또는 응용 프로그램 요청 때문에 I/O 작업이 취소되었습니다.
+
+[2023-03-14 14:41:30,080] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived포트가 닫혀 있습니다.
+[2023-03-14 14:41:30,095] [DEVICE] Disconnected : Light 1
+[2023-03-14 14:41:30,095] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 14:41:30,845] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:41:30,970] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:42:08,617] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 14:42:08,617] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 14:42:08,633] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 14:42:08,633] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 14:42:08,633] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 14:42:08,633] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 14:42:09,398] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 14:42:09,398] [NORMAL] Initialize the Config
+[2023-03-14 14:42:09,398] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 14:42:16,449] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 14:42:17,745] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 14:42:17,745] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 14:42:17,776] [NORMAL] Device Connected Thread Start
+[2023-03-14 14:42:17,776] [NORMAL] Vision Inspection
+[2023-03-14 14:42:17,776] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 14:42:17,776] [NORMAL] Save Image Thread Start
+[2023-03-14 14:42:17,776] [NORMAL] Delete Image Thread Start
+[2023-03-14 14:42:18,229] [NORMAL] Start S/W
+[2023-03-14 14:42:18,229] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 14:42:21,151] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 14:42:21,213] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 14:42:21,229] [NORMAL] Initialize The Init Camera
+[2023-03-14 14:42:22,635] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 14:42:22,791] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 14:42:22,806] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 14:49:07,563] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 14:50:19,539] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 14:50:21,063] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 14:50:22,138] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 14:50:22,149] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 14:50:23,245] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 14:50:23,251] [DEVICE] Disconnected : Light 1
+[2023-03-14 14:50:23,253] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 14:50:24,149] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:50:24,242] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:51:08,060] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 14:51:08,061] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 14:51:08,070] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 14:51:08,071] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 14:51:08,071] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 14:51:08,071] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 14:51:08,741] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 14:51:08,744] [NORMAL] Initialize the Config
+[2023-03-14 14:51:08,744] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 14:51:11,017] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 14:51:12,244] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 14:51:12,246] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 14:51:12,274] [NORMAL] Device Connected Thread Start
+[2023-03-14 14:51:12,290] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 14:51:12,320] [NORMAL] Vision Inspection
+[2023-03-14 14:51:12,327] [NORMAL] Delete Image Thread Start
+[2023-03-14 14:51:12,328] [NORMAL] Save Image Thread Start
+[2023-03-14 14:51:12,778] [NORMAL] Start S/W
+[2023-03-14 14:51:12,778] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 14:51:15,816] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 14:51:15,914] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 14:51:15,921] [NORMAL] Initialize The Init Camera
+[2023-03-14 14:51:17,332] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 14:51:17,519] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 14:51:17,526] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 14:52:01,074] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 14:58:57,049] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 15:01:27,211] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 15:03:14,780] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 15:03:16,468] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 15:03:17,587] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 15:03:17,598] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 15:03:18,732] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 15:03:18,736] [DEVICE] Disconnected : Light 1
+[2023-03-14 15:03:18,737] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 15:03:19,544] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 15:03:19,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 15:03:45,736] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 15:03:45,736] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 15:03:45,746] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 15:03:45,746] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 15:03:45,747] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 15:03:45,747] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 15:03:46,603] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 15:03:46,604] [NORMAL] Initialize the Config
+[2023-03-14 15:03:46,604] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 15:03:48,641] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 15:03:49,862] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 15:03:49,863] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 15:03:49,894] [NORMAL] Device Connected Thread Start
+[2023-03-14 15:03:49,903] [NORMAL] Vision Inspection
+[2023-03-14 15:03:49,908] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 15:03:49,914] [NORMAL] Save Image Thread Start
+[2023-03-14 15:03:49,916] [NORMAL] Delete Image Thread Start
+[2023-03-14 15:03:50,386] [NORMAL] Start S/W
+[2023-03-14 15:03:50,386] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 15:03:53,367] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 15:03:53,440] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 15:03:53,445] [NORMAL] Initialize The Init Camera
+[2023-03-14 15:03:54,830] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 15:03:55,013] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 15:03:55,025] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 15:05:51,219] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 15:06:12,114] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 15:06:23,436] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 15:09:57,273] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 15:10:25,311] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 15:35:15,154] [DEVICE] PLC Write Bit Fail
+[2023-03-14 16:26:38,937] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 16:26:40,906] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 16:26:42,624] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 16:26:43,749] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 16:26:43,764] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 16:26:44,920] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 16:26:44,936] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:26:44,936] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 16:26:45,936] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:26:45,998] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:32:26,932] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 16:32:26,947] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 16:32:26,947] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 16:32:26,932] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 16:32:26,947] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 16:32:26,947] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 16:32:27,588] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 16:32:27,588] [NORMAL] Initialize the Config
+[2023-03-14 16:32:27,588] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 16:32:31,808] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 16:32:33,167] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 16:32:33,167] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 16:32:33,229] [NORMAL] Device Connected Thread Start
+[2023-03-14 16:32:33,229] [NORMAL] Vision Inspection
+[2023-03-14 16:32:33,229] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 16:32:33,229] [NORMAL] Save Image Thread Start
+[2023-03-14 16:32:33,229] [NORMAL] Delete Image Thread Start
+[2023-03-14 16:32:33,714] [NORMAL] Start S/W
+[2023-03-14 16:32:33,714] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 16:32:36,432] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 16:32:36,479] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 16:32:36,494] [NORMAL] Initialize The Init Camera
+[2023-03-14 16:32:37,744] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 16:32:37,791] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 16:32:37,806] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:33:09,243] [DEVICE] PLC Read Bit Fail : 원격 프로시저를 호출하지 못했습니다. (예외가 발생한 HRESULT: 0x800706BE)
+[2023-03-14 16:33:09,243] [DEVICE] PLC Read Word Fail : 원격 프로시저를 호출하지 못했습니다. (예외가 발생한 HRESULT: 0x800706BE)
+[2023-03-14 16:36:27,468] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 16:36:27,468] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 16:36:27,477] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 16:36:27,477] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 16:36:27,478] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 16:36:27,478] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 16:36:28,115] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 16:36:28,116] [NORMAL] Initialize the Config
+[2023-03-14 16:36:28,117] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 16:36:30,911] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 16:36:32,145] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 16:36:32,145] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 16:36:32,177] [NORMAL] Device Connected Thread Start
+[2023-03-14 16:36:32,208] [NORMAL] Vision Inspection
+[2023-03-14 16:36:32,208] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 16:36:32,208] [NORMAL] Save Image Thread Start
+[2023-03-14 16:36:32,208] [NORMAL] Delete Image Thread Start
+[2023-03-14 16:36:32,708] [NORMAL] Start S/W
+[2023-03-14 16:36:32,708] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 16:36:35,629] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 16:36:35,707] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 16:36:35,707] [NORMAL] Initialize The Init Camera
+[2023-03-14 16:36:37,035] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 16:36:37,207] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 16:36:37,222] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:36:38,378] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 16:36:45,549] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-03-14 16:36:45,549] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-03-14 16:36:45,549] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-03-14 16:36:45,549] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-03-14 16:36:46,298] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-03-14 16:36:52,906] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:36:53,922] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:36:53,922] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:36:55,062] [NORMAL] [{0}] ==> {1}SAVEDO YOU WANT TO SAVE THE PARAMETER LIGHTCONTROLLER
+[2023-03-14 16:37:01,826] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:02,279] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:02,295] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:02,341] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:15,057] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:15,651] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:15,651] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:17,088] [NORMAL] [{0}] ==> {1}SAVEDO YOU WANT TO SAVE THE PARAMETER LIGHTCONTROLLER
+[2023-03-14 16:37:20,962] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:21,478] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:21,478] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:37,224] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-03-14 16:37:38,255] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:39,270] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:40,301] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:41,379] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:42,395] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:44,050] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-14 16:37:45,644] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 16:37:46,878] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 16:37:46,893] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-14 16:37:48,065] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-14 16:37:48,081] [DEVICE] Disconnected : Light 1
+[2023-03-14 16:37:48,081] [NORMAL] [Faile] Not Open DIO
+[2023-03-14 16:37:48,784] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:37:49,018] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:40:24,286] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-14 16:40:24,295] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-14 16:40:24,295] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-14 16:40:24,296] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-14 16:40:24,296] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-14 16:40:24,288] [NORMAL] VERSION : 1.0.1 - 2023/03/14
+[2023-03-14 16:40:25,136] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-14 16:40:25,137] [NORMAL] Initialize the Config
+[2023-03-14 16:40:25,137] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-14 16:40:27,212] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-14 16:40:28,417] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-14 16:40:28,418] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-14 16:40:28,449] [NORMAL] Device Connected Thread Start
+[2023-03-14 16:40:28,450] [NORMAL] Vision Inspection
+[2023-03-14 16:40:28,482] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-14 16:40:28,488] [NORMAL] Save Image Thread Start
+[2023-03-14 16:40:28,489] [NORMAL] Delete Image Thread Start
+[2023-03-14 16:40:28,941] [NORMAL] Start S/W
+[2023-03-14 16:40:28,941] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-14 16:40:31,950] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-14 16:40:32,032] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-14 16:40:32,037] [NORMAL] Initialize The Init Camera
+[2023-03-14 16:40:33,396] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-14 16:40:33,587] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:40:33,597] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 16:43:46,115] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 16:46:26,327] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 16:49:46,871] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 16:50:15,622] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 16:51:48,988] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:51:49,157] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:49,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:49,315] [NORMAL] Inspection Tack Time : 277
+[2023-03-14 16:51:54,327] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:51:54,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:54,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:54,482] [NORMAL] Inspection Tack Time : 139
+[2023-03-14 16:51:59,432] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:51:59,472] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:59,522] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:59,587] [NORMAL] Inspection Tack Time : 146
+[2023-03-14 16:52:05,137] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:52:05,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:05,230] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:05,314] [NORMAL] Inspection Tack Time : 167
+[2023-03-14 16:52:11,783] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 16:52:11,850] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,899] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,936] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,954] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,973] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,996] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:12,036] [NORMAL] Inspection Tack Time : 178
+[2023-03-14 16:52:25,349] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 16:52:34,360] [NORMAL] [OK] {0}==>{1}FormSetting_PLCInitIO
+[2023-03-14 16:54:51,266] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 16:54:52,379] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 16:54:59,274] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-14 16:55:32,730] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 16:55:49,154] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:55:49,223] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:49,280] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:49,303] [NORMAL] Inspection Tack Time : 138
+[2023-03-14 16:55:54,259] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:55:54,297] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:54,345] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:54,384] [NORMAL] Inspection Tack Time : 117
+[2023-03-14 16:55:59,364] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:55:59,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:59,447] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:59,518] [NORMAL] Inspection Tack Time : 146
+[2023-03-14 16:56:05,070] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:56:05,135] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:05,183] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:05,258] [NORMAL] Inspection Tack Time : 155
+[2023-03-14 16:56:11,679] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 16:56:11,734] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,778] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,800] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,829] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,844] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,849] [NORMAL] Inspection Tack Time : 153
+[2023-03-14 16:58:12,871] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 16:58:42,445] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 16:58:57,126] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:59:20,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:20,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:20,221] [NORMAL] Inspection Tack Time : 22359
+[2023-03-14 16:59:25,226] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:59:25,266] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:25,313] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:25,353] [NORMAL] Inspection Tack Time : 116
+[2023-03-14 16:59:30,332] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:59:30,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:30,440] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:30,501] [NORMAL] Inspection Tack Time : 156
+[2023-03-14 16:59:36,037] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 16:59:36,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:36,131] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:36,214] [NORMAL] Inspection Tack Time : 170
+[2023-03-14 16:59:42,695] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 16:59:42,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,775] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,828] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,844] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:00:02,135] [NORMAL] Inspection Tack Time : 19427
+[2023-03-14 17:11:31,920] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:11:32,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:32,106] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:32,128] [NORMAL] Inspection Tack Time : 175
+[2023-03-14 17:11:37,116] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:11:37,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:37,206] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:37,245] [NORMAL] Inspection Tack Time : 122
+[2023-03-14 17:11:42,221] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:11:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:42,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:42,363] [NORMAL] Inspection Tack Time : 135
+[2023-03-14 17:11:47,590] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:11:47,638] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:47,701] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:47,775] [NORMAL] Inspection Tack Time : 173
+[2023-03-14 17:11:54,195] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 17:11:54,230] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,271] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,299] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,347] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:58,753] [NORMAL] Inspection Tack Time : 4515
+[2023-03-14 17:12:32,641] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:12:32,700] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:32,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:32,780] [NORMAL] Inspection Tack Time : 125
+[2023-03-14 17:12:37,847] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:12:37,883] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:37,927] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:37,964] [NORMAL] Inspection Tack Time : 110
+[2023-03-14 17:12:42,950] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:12:42,992] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:43,039] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:43,097] [NORMAL] Inspection Tack Time : 140
+[2023-03-14 17:12:48,657] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:12:48,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:48,771] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:48,844] [NORMAL] Inspection Tack Time : 153
+[2023-03-14 17:12:55,288] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 17:12:55,323] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,373] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,427] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,443] [NORMAL] Inspection Tack Time : 148
+[2023-03-14 17:13:46,926] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:13:47,001] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:47,093] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:47,119] [NORMAL] Inspection Tack Time : 155
+[2023-03-14 17:13:52,141] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:13:52,181] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:52,247] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:52,286] [NORMAL] Inspection Tack Time : 138
+[2023-03-14 17:13:57,245] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:13:57,282] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:57,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:57,398] [NORMAL] Inspection Tack Time : 145
+[2023-03-14 17:14:02,664] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:14:02,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:02,788] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:02,869] [NORMAL] Inspection Tack Time : 193
+[2023-03-14 17:14:09,271] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 17:14:09,308] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,358] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,380] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,426] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,429] [NORMAL] Inspection Tack Time : 147
+[2023-03-14 17:14:36,485] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:14:36,538] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:36,651] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:36,678] [NORMAL] Inspection Tack Time : 181
+[2023-03-14 17:14:41,647] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:14:41,685] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:41,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:41,774] [NORMAL] Inspection Tack Time : 119
+[2023-03-14 17:14:46,752] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:14:46,792] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:46,842] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:46,902] [NORMAL] Inspection Tack Time : 142
+[2023-03-14 17:14:52,458] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:14:52,530] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:52,582] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:52,656] [NORMAL] Inspection Tack Time : 165
+[2023-03-14 17:14:59,064] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 17:14:59,104] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,146] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,169] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,208] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,227] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,229] [NORMAL] Inspection Tack Time : 155
+[2023-03-14 17:17:44,219] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:17:44,294] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:44,360] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:44,382] [NORMAL] Inspection Tack Time : 131
+[2023-03-14 17:17:49,331] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:17:49,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:49,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:49,452] [NORMAL] Inspection Tack Time : 112
+[2023-03-14 17:17:54,436] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:17:54,474] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:54,521] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:54,583] [NORMAL] Inspection Tack Time : 139
+[2023-03-14 17:17:59,805] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:17:59,848] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:59,906] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:59,980] [NORMAL] Inspection Tack Time : 166
+[2023-03-14 17:18:06,410] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 17:18:06,444] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,486] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,512] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,532] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,549] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,565] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,567] [NORMAL] Inspection Tack Time : 148
+[2023-03-14 17:22:12,011] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:22:12,069] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:12,123] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:12,143] [NORMAL] Inspection Tack Time : 122
+[2023-03-14 17:22:17,421] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:22:17,461] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:17,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:17,543] [NORMAL] Inspection Tack Time : 112
+[2023-03-14 17:22:22,526] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:22:22,563] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:22,608] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:22,668] [NORMAL] Inspection Tack Time : 135
+[2023-03-14 17:22:28,230] [NORMAL] Grab Success : 1-Cam
+[2023-03-14 17:22:28,301] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:28,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:28,423] [NORMAL] Inspection Tack Time : 157
+[2023-03-14 17:22:35,138] [NORMAL] Grab Success : 2-Cam
+[2023-03-14 17:22:35,172] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,253] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,286] [NORMAL] Inspection Tack Time : 139
+[2023-03-14 18:54:49,019] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 18:54:53,559] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation
+[2023-03-14 18:55:04,556] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-14 18:55:53,186] [NORMAL] [OK] {0}==>{1}FormMainSystemOnClickOperation

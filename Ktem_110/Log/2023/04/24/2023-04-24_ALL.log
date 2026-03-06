@@ -1,0 +1,194 @@
+[2023-04-24 09:19:55,084] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-24 09:19:55,092] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-24 09:19:55,092] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-24 09:19:55,093] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-24 09:19:55,093] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-24 09:19:55,095] [NORMAL] VERSION : 1.0.3 - 2023.04.05
+[2023-04-24 09:19:55,415] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-24 09:19:55,415] [NORMAL] Initialize the Config
+[2023-04-24 09:19:55,416] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}Recipe
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-04-24 09:19:55,427] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-04-24 09:19:55,427] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-04-24 09:19:58,883] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-24 09:20:01,357] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-24 09:20:01,358] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-24 09:20:01,360] [NORMAL] Device Connected Thread Start
+[2023-04-24 09:20:01,360] [NORMAL] Vision Inspection
+[2023-04-24 09:20:01,360] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-24 09:20:01,360] [NORMAL] Save Image Thread Start
+[2023-04-24 09:20:01,360] [NORMAL] Delete Image Thread Start
+[2023-04-24 09:20:03,247] [NORMAL] Start S/W
+[2023-04-24 09:20:03,249] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-24 09:20:05,774] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-24 09:20:05,964] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-24 09:20:05,968] [NORMAL] Initialize The Init Camera
+[2023-04-24 09:20:05,980] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-24 09:20:06,533] [NORMAL] Grab Success : 2-Cam
+[2023-04-24 09:20:06,533] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 09:20:07,269] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-24 09:20:08,397] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-24 09:20:09,523] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-24 09:20:09,534] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-24 09:20:10,671] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-24 09:20:10,674] [DEVICE] Disconnected : Light 1
+[2023-04-24 09:20:10,675] [NORMAL] [Faile] Not Open DIO
+[2023-04-24 09:20:11,467] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-24 09:20:11,624] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-24 09:21:23,160] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-24 09:21:23,184] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-24 09:21:23,184] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-24 09:21:23,184] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-24 09:21:23,184] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-24 09:21:23,217] [NORMAL] VERSION : 1.0.3 - 2023.04.05
+[2023-04-24 09:21:23,560] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-24 09:21:23,560] [NORMAL] Initialize the Config
+[2023-04-24 09:21:23,560] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-24 09:21:23,565] [NORMAL] CONFIG [{0}] ==> {1}Recipe
+[2023-04-24 09:21:23,565] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-04-24 09:21:23,565] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-04-24 09:21:23,565] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-04-24 09:21:23,565] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-04-24 09:21:23,566] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-04-24 09:21:23,566] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-04-24 09:21:23,566] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-04-24 09:21:26,419] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-24 09:21:28,886] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-24 09:21:28,887] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-24 09:21:28,888] [NORMAL] Device Connected Thread Start
+[2023-04-24 09:21:28,888] [NORMAL] Vision Inspection
+[2023-04-24 09:21:28,888] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-24 09:21:28,888] [NORMAL] Save Image Thread Start
+[2023-04-24 09:21:28,888] [NORMAL] Delete Image Thread Start
+[2023-04-24 09:21:31,242] [NORMAL] Start S/W
+[2023-04-24 09:21:31,245] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-24 09:21:33,989] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-24 09:21:34,232] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-24 09:21:34,236] [NORMAL] Initialize The Init Camera
+[2023-04-24 09:21:34,247] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-24 09:21:34,989] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 09:21:34,989] [NORMAL] Grab Success : 2-Cam
+[2023-04-24 09:24:29,694] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-04-24 09:24:34,703] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-24 09:24:41,641] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-04-24 10:20:24,994] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-04-24 10:20:24,994] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-04-24 10:20:40,129] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-24 10:20:41,084] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-24 10:20:42,208] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-24 10:20:42,219] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-24 10:20:43,356] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-24 10:20:43,359] [DEVICE] Disconnected : Light 1
+[2023-04-24 10:20:43,360] [NORMAL] [Faile] Not Open DIO
+[2023-04-24 10:20:44,153] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-24 10:20:44,309] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-24 10:21:38,353] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-24 10:21:38,362] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-24 10:21:38,354] [NORMAL] VERSION : 1.0.3 - 2023.04.05
+[2023-04-24 10:21:38,362] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-24 10:21:38,362] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-24 10:21:38,362] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-24 10:21:38,515] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-24 10:21:38,516] [NORMAL] Initialize the Config
+[2023-04-24 10:21:38,516] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}Recipe
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-04-24 10:21:38,522] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-04-24 10:21:38,522] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-04-24 10:21:41,294] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-24 10:21:43,741] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-24 10:21:43,741] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-24 10:21:43,742] [NORMAL] Device Connected Thread Start
+[2023-04-24 10:21:43,742] [NORMAL] Vision Inspection
+[2023-04-24 10:21:43,743] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-24 10:21:43,743] [NORMAL] Delete Image Thread Start
+[2023-04-24 10:21:43,744] [NORMAL] Save Image Thread Start
+[2023-04-24 10:21:44,615] [NORMAL] Start S/W
+[2023-04-24 10:21:44,616] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-24 10:21:45,476] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-24 10:21:45,565] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-24 10:21:45,570] [NORMAL] Initialize The Init Camera
+[2023-04-24 10:21:45,582] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-24 10:21:45,912] [NORMAL] Grab Success : 2-Cam
+[2023-04-24 10:21:45,912] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 10:21:47,047] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-04-24 10:21:51,469] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-04-24 10:21:59,886] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-04-24 10:21:59,886] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-04-24 10:22:05,760] [NORMAL] [{0}] ==> {1}현재 사용 모델 변경현재 사용중인 모델을 변경하시겠습니까 ==> [019 SX2 940M3 BE000Z LHD 필름O TEST]?
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-04-24 10:22:08,684] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-04-24 10:22:08,684] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-04-24 10:22:08,690] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-04-24 10:22:08,690] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-04-24 10:22:08,692] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-04-24 10:22:08,694] [NORMAL] [OK] {0}==>{1}CSystemSaveConfig
+[2023-04-24 10:22:08,694] [NORMAL] 현재 사용중인 모델을 변경하였습니다 002 NX4 PE 940M3 N9510 RHD 필름O ==> 019 SX2 940M3 BE000Z LHD 필름O TEST
+[2023-04-24 10:22:08,694] [NORMAL] [OK] {0}==>{1}FormRecipeManagerbtnRecipeSelect_Click
+[2023-04-24 10:22:15,398] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-24 10:23:09,126] [NORMAL] 공정바코드 : MST;940M3BE000Z;SX2;202304240002
+[2023-04-24 10:23:18,096] [NORMAL] Check Start 검사요구 On
+[2023-04-24 10:23:18,097] [NORMAL] [Sequence] STEP READY BOLT
+[2023-04-24 10:23:18,601] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-04-24 10:23:18,679] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 10:23:18,680] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-04-24 10:23:18,687] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-04-24 10:23:18,811] [NORMAL] Inspection Tack Time : 110
+[2023-04-24 10:23:18,834] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-04-24 10:23:18,987] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-04-24 10:23:23,399] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-04-24 10:23:23,901] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-04-24 10:23:24,086] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 10:23:24,087] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-04-24 10:23:24,092] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-04-24 10:23:24,151] [NORMAL] Inspection Tack Time : 52
+[2023-04-24 10:23:24,165] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-04-24 10:23:24,289] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-04-24 10:23:28,358] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-04-24 10:23:28,861] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-04-24 10:23:29,191] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 10:23:29,192] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-04-24 10:23:29,203] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-04-24 10:23:29,253] [NORMAL] Inspection Tack Time : 42
+[2023-04-24 10:23:29,275] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-04-24 10:23:29,403] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-04-24 10:23:33,659] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-04-24 10:23:34,162] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-04-24 10:23:34,296] [NORMAL] Grab Success : 1-Cam
+[2023-04-24 10:23:34,298] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-04-24 10:23:34,303] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-04-24 10:23:34,412] [NORMAL] Inspection Tack Time : 102
+[2023-04-24 10:23:34,449] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-04-24 10:23:34,541] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-04-24 10:23:43,099] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-04-24 10:23:43,602] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-04-24 10:23:43,905] [NORMAL] Grab Success : 2-Cam
+[2023-04-24 10:23:43,907] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-04-24 10:23:43,912] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-04-24 10:23:45,042] [NORMAL] Inspection Tack Time : 1121
+[2023-04-24 10:23:45,073] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-04-24 10:23:45,183] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-04-24 10:23:54,216] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-04-24 10:23:54,719] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-04-24 10:23:55,051] [NORMAL] Grab Success : 2-Cam
+[2023-04-24 10:23:55,052] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-04-24 10:23:55,057] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-04-24 10:23:55,249] [NORMAL] Inspection Tack Time : 184
+[2023-04-24 10:23:55,272] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-04-24 10:23:55,274] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-04-24 10:23:55,444] [NORMAL] [Sequence] STEP INSP CMT
+[2023-04-24 10:23:55,483] [NORMAL] [Sequence] STEP END

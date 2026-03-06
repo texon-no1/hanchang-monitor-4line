@@ -1,0 +1,553 @@
+[2023-06-07 09:29:30,061] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-06-07 09:29:31,397] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 09:29:31,590] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-06-07 09:29:31,610] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 09:29:31,905] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-06-07 09:29:31,915] [DEVICE] Disconnected : Light 1
+[2023-06-07 09:29:32,159] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-06-07 09:33:54,689] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-06-07 09:33:54,699] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-06-07 09:33:54,699] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-06-07 09:33:54,699] [NORMAL] VERSION : 1.4.2 - 2023.06.05
+[2023-06-07 09:33:54,699] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-06-07 09:33:54,699] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-06-07 09:33:54,977] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-06-07 09:33:54,978] [NORMAL] Initialize the Config
+[2023-06-07 09:33:54,978] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-06-07 09:33:54,982] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-06-07 09:33:54,982] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-06-07 09:33:55,017] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-06-07 09:33:55,017] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-06-07 09:33:55,017] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-06-07 09:33:55,017] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-06-07 09:33:55,017] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-06-07 09:33:55,017] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-06-07 09:33:55,017] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-06-07 09:33:58,356] [DEVICE] CAMERA_0 CONNECTED
+[2023-06-07 09:34:00,948] [DEVICE] CAMERA_1 CONNECTED
+[2023-06-07 09:34:00,958] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-06-07 09:34:00,958] [NORMAL] Device Connected Thread Start
+[2023-06-07 09:34:00,958] [NORMAL] Save Image Thread Start
+[2023-06-07 09:34:00,958] [NORMAL] Vision Inspection
+[2023-06-07 09:34:00,958] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-06-07 09:34:00,968] [NORMAL] Delete Image Thread Start
+[2023-06-07 09:34:00,968] [DEVICE] MES 연결 완료
+[2023-06-07 09:34:02,917] [NORMAL] Start S/W
+[2023-06-07 09:34:02,927] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-06-07 09:34:07,824] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-06-07 09:34:07,964] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-06-07 09:34:07,964] [NORMAL] Initialize The Init Camera
+[2023-06-07 09:34:07,974] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-06-07 09:34:08,703] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 09:34:08,703] [NORMAL] Grab Success : 1-Cam
+[2023-06-07 09:34:11,202] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-06-07 09:34:12,611] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 09:34:12,811] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-06-07 09:34:12,821] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 09:34:13,931] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-06-07 09:34:13,941] [DEVICE] Disconnected : Light 1
+[2023-06-07 09:34:14,141] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-06-07 09:34:14,908] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-06-07 09:35:02,495] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-06-07 09:35:02,495] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-06-07 09:35:02,505] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-06-07 09:35:02,505] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-06-07 09:35:02,505] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-06-07 09:35:02,505] [NORMAL] VERSION : 1.4.2 - 2023.06.05
+[2023-06-07 09:35:02,768] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-06-07 09:35:02,769] [NORMAL] Initialize the Config
+[2023-06-07 09:35:02,769] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-06-07 09:35:02,774] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-06-07 09:35:02,775] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-06-07 09:35:02,793] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-06-07 09:35:02,793] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-06-07 09:35:02,793] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-06-07 09:35:02,793] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-06-07 09:35:02,793] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-06-07 09:35:02,793] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-06-07 09:35:02,793] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-06-07 09:35:05,691] [DEVICE] CAMERA_0 CONNECTED
+[2023-06-07 09:35:08,280] [DEVICE] CAMERA_1 CONNECTED
+[2023-06-07 09:35:08,300] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-06-07 09:35:08,300] [NORMAL] Device Connected Thread Start
+[2023-06-07 09:35:08,300] [DEVICE] MES 연결 완료
+[2023-06-07 09:35:08,300] [NORMAL] Vision Inspection
+[2023-06-07 09:35:08,300] [NORMAL] Save Image Thread Start
+[2023-06-07 09:35:08,310] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-06-07 09:35:08,310] [NORMAL] Delete Image Thread Start
+[2023-06-07 09:35:10,196] [NORMAL] Start S/W
+[2023-06-07 09:35:10,196] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-06-07 09:35:15,153] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-06-07 09:35:15,263] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-06-07 09:35:15,263] [NORMAL] Initialize The Init Camera
+[2023-06-07 09:35:15,273] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-06-07 09:35:16,003] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 09:35:16,003] [NORMAL] Grab Success : 1-Cam
+[2023-06-07 09:37:45,472] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-06-07 09:37:48,353] [NORMAL] [{0}] ==> {1}NOTICE비밀번호가 일치하지 않습니다
+[2023-06-07 09:39:22,086] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-07 09:39:22,086] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-06-07 09:39:35,299] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-07 09:39:35,299] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-06-07 11:18:52,206] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-06-07 11:18:52,826] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 11:18:52,836] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-07 11:18:52,953] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:52,963] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:53,233] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:53,233] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:53,550] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:53,570] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:53,983] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:53,993] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:54,193] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:54,206] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:54,506] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:54,526] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:55,076] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-06-07 11:18:55,116] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-06-07 11:18:55,146] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-06-07 11:18:55,146] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-06-07 11:18:55,176] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-06-07 11:18:55,179] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-06-07 11:18:55,250] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:55,290] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:55,455] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:55,455] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:55,465] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:55,465] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:55,773] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:55,783] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:56,093] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:56,103] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:56,411] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:56,421] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:56,724] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:56,744] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:57,044] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:57,054] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:57,356] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:57,386] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:57,676] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:57,696] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:57,996] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:58,016] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:58,309] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:58,319] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:58,623] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:58,633] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:58,931] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-06-07 11:18:58,941] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:58,941] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:59,253] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:59,273] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:59,567] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:59,577] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:18:59,883] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:18:59,903] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:00,207] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:00,217] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:00,530] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:00,540] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:00,830] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:00,830] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:01,141] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:01,151] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:01,453] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:01,463] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:01,773] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:01,783] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:02,092] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:02,122] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:02,406] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:02,436] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:02,726] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:02,726] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:03,046] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:03,076] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:03,366] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:03,396] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:03,685] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:03,685] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:04,004] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:04,014] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:04,324] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:04,334] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:04,643] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:04,643] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:04,956] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:04,966] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:05,276] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:05,286] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:05,586] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:05,606] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:05,899] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:05,929] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:06,219] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:06,249] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:06,540] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:06,570] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:06,843] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:06,853] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:07,163] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:07,173] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:07,482] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:07,482] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:07,512] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:07,532] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:07,806] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:07,806] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:08,126] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:08,136] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:08,446] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:08,446] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:08,759] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:08,769] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:09,079] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:09,099] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:09,389] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:09,409] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:09,703] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:09,723] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:10,063] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:10,092] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:10,336] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:10,366] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:10,658] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:10,698] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:10,968] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:10,978] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:11,288] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:11,298] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:11,599] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:11,619] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:11,995] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:12,025] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:12,245] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:12,275] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:12,573] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:12,613] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:12,893] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:12,923] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:13,213] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:13,213] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:13,531] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:13,551] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:13,850] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:13,860] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:14,170] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:14,180] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:14,490] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:14,500] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:14,810] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:14,820] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:15,124] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:15,134] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:15,444] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:15,454] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:15,764] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:15,764] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:16,079] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:16,109] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:16,399] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:16,429] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:16,719] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:16,739] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:17,029] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:17,059] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:17,343] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:17,353] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:17,663] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:17,663] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:17,982] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:17,992] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:18,296] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:18,306] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:18,616] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:18,616] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:18,936] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:18,966] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:19,250] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:19,280] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:19,570] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:19,590] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:19,889] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:19,919] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:20,203] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:20,233] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:20,516] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:20,516] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:20,836] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:20,846] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:21,146] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:21,156] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:21,459] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:21,469] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:21,779] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:21,809] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:22,099] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:22,129] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:22,423] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:22,453] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:22,743] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:22,753] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:23,063] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:23,073] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:23,382] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:23,408] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:23,696] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:23,706] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:24,016] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:24,026] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:24,266] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 11:19:24,266] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-07 11:19:24,336] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:19:24,336] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:19:35,352] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,352] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,372] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,392] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,412] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,432] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,452] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,472] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,492] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,512] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,532] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,552] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,552] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,572] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,592] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,632] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,656] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,676] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,696] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,716] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,736] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,756] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,756] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,776] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,796] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,816] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,836] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,856] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,876] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,896] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,916] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,936] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,956] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,956] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,976] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:35,996] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,016] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,116] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:36,136] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,530] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,550] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,570] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,590] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,610] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,623] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,643] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,663] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,663] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,683] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,703] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,723] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,743] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,763] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,803] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,823] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,843] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,863] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,863] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,883] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,903] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,923] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,943] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,956] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,976] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:37,996] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,016] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,116] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,136] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,176] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,196] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:19:38,236] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-07 11:20:31,406] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-06-07 11:20:50,049] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 11:20:50,059] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-07 11:20:50,419] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:50,439] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:50,729] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:50,739] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:51,049] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:51,069] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:51,366] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:51,386] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:51,683] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:51,693] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:51,996] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:52,006] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:52,316] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:52,329] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:52,636] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:52,646] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:52,949] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:52,959] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:53,263] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:53,272] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:53,582] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:53,582] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:53,893] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:53,903] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:54,206] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:54,216] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:54,526] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:54,536] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:54,846] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:54,854] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:55,156] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:55,156] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:55,469] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:55,479] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:55,789] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:55,799] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:56,099] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:56,109] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:56,413] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:56,423] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:56,732] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:56,742] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:57,045] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:57,055] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:57,356] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:57,366] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:57,676] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:57,686] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:57,998] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:58,008] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:58,299] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:58,309] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:58,613] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:58,623] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:58,929] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:58,939] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:59,243] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:59,253] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:59,556] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:59,566] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:20:59,876] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:20:59,886] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:00,186] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:00,196] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:00,499] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:00,509] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:00,819] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:00,829] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:01,130] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:01,130] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:01,443] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:01,453] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:01,762] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:01,772] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:02,082] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:02,092] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:02,412] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:02,412] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:02,722] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:02,731] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:03,039] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:03,049] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:03,356] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:03,366] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:03,669] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:03,679] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:03,983] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:03,993] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:04,023] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-07 11:21:04,023] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-07 11:21:04,300] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-07 11:21:04,310] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:16,898] [NORMAL] [Sequence] STEP READY
+[2023-06-07 11:21:20,024] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-06-07 11:21:21,063] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-07 11:21:21,073] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-07 11:21:22,982] [NORMAL] [Sequence] STEP WORK START
+[2023-06-07 11:21:26,643] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-07 11:21:26,960] [NORMAL] Grab Success : 1-Cam
+[2023-06-07 11:21:26,970] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-07 11:21:26,980] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-07 11:21:27,106] [NORMAL] Inspection Tack Time : 101
+[2023-06-07 11:21:27,126] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-07 11:21:27,232] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-07 11:21:28,749] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-07 11:21:28,809] [NORMAL] Grab Success : 1-Cam
+[2023-06-07 11:21:28,819] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-07 11:21:28,834] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-07 11:21:28,946] [NORMAL] Inspection Tack Time : 93
+[2023-06-07 11:21:28,966] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-07 11:21:29,069] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-07 11:21:30,708] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-07 11:21:30,798] [NORMAL] Grab Success : 1-Cam
+[2023-06-07 11:21:30,808] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-07 11:21:30,818] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-07 11:21:31,003] [NORMAL] Inspection Tack Time : 164
+[2023-06-07 11:21:31,033] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-07 11:21:31,145] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-07 11:21:32,691] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-07 11:21:32,949] [NORMAL] Grab Success : 1-Cam
+[2023-06-07 11:21:32,959] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-07 11:21:32,969] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-07 11:21:33,495] [NORMAL] Inspection Tack Time : 506
+[2023-06-07 11:21:33,515] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-07 11:21:33,613] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-07 11:21:35,571] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-07 11:21:35,706] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:35,716] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-07 11:21:35,726] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-07 11:21:35,925] [NORMAL] Inspection Tack Time : 180
+[2023-06-07 11:21:35,984] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-07 11:21:36,098] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-07 11:21:38,511] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-07 11:21:38,597] [NORMAL] Grab Success : 2-Cam
+[2023-06-07 11:21:38,607] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-07 11:21:38,617] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-07 11:21:38,776] [NORMAL] Inspection Tack Time : 139
+[2023-06-07 11:21:38,835] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-07 11:21:38,947] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-07 11:21:38,967] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-07 11:21:42,107] [NORMAL] [Sequence] STEP READY POS
+[2023-06-07 11:21:42,165] [NORMAL] [Sequence] STEP END
+[2023-06-07 11:21:42,175] [NORMAL] [Sequence] STEP READY

@@ -1,0 +1,586 @@
+[2023-10-18 09:51:00,349] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-10-18 09:51:01,146] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-10-18 09:51:01,302] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 09:51:02,427] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 09:51:02,443] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 09:51:03,630] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 09:51:04,036] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-10-18 09:51:04,414] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 09:51:04,523] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 10:58:51,594] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-10-18 10:58:51,609] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-10-18 10:58:51,609] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-10-18 10:58:51,609] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-10-18 10:58:51,594] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-10-18 10:58:52,156] [NORMAL] Initialize the Config
+[2023-10-18 10:58:52,156] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-10-18 10:58:52,172] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-10-18 10:58:52,172] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-10-18 10:58:52,250] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-10-18 10:58:52,265] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-10-18 10:58:52,265] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 10:58:52,281] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 10:58:52,281] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 10:58:54,765] [DEVICE] CAMERA_0 CONNECTED
+[2023-10-18 10:58:55,952] [DEVICE] CAMERA_1 CONNECTED
+[2023-10-18 10:58:55,983] [DEVICE] MES 연결 완료
+[2023-10-18 10:58:55,999] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-10-18 10:58:55,999] [NORMAL] Device Connected Thread Start
+[2023-10-18 10:58:55,999] [NORMAL] Vision Inspection
+[2023-10-18 10:58:55,999] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-10-18 10:58:55,999] [NORMAL] Save Image Thread Start
+[2023-10-18 10:58:56,967] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-10-18 10:58:56,983] [NORMAL] Initialize The Init Camera
+[2023-10-18 10:58:56,983] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-10-18 10:58:57,920] [DEVICE] PLC Bit Send Fail
+[2023-10-18 10:58:58,092] [NORMAL] Grab Success : 1-Cam
+[2023-10-18 10:58:58,092] [NORMAL] Grab Success : 2-Cam
+[2023-10-18 10:59:01,326] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 10:59:01,513] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-18 10:59:03,160] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-10-18 10:59:04,285] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-18 10:59:05,160] [NORMAL] [Sequence] STEP READY
+[2023-10-18 10:59:05,160] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-18 10:59:08,081] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 10:59:08,546] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 10:59:08,546] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 10:59:09,296] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-18 10:59:09,311] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-18 10:59:10,139] [NORMAL] [Sequence] STEP WORK START
+[2023-10-18 10:59:11,389] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-18 10:59:11,951] [NORMAL] 검사 소요 시간 : 0
+[2023-10-18 10:59:12,326] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-18 10:59:12,342] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-18 10:59:13,576] [NORMAL] [Sequence] STEP READY POS
+[2023-10-18 10:59:13,607] [NORMAL] [Sequence] STEP END
+[2023-10-18 10:59:13,623] [NORMAL] [Sequence] STEP READY
+[2023-10-18 10:59:14,560] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-18 10:59:14,670] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-18 10:59:16,747] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 10:59:19,278] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-18 10:59:20,262] [NORMAL] [Sequence] STEP READY
+[2023-10-18 10:59:20,262] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-18 10:59:21,824] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 10:59:22,262] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 10:59:22,262] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 10:59:23,027] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-18 10:59:23,043] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-18 10:59:23,277] [NORMAL] [Sequence] STEP WORK START
+[2023-10-18 10:59:24,527] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-18 10:59:25,073] [NORMAL] 검사 소요 시간 : 0
+[2023-10-18 10:59:25,464] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-18 10:59:25,480] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-18 10:59:26,714] [NORMAL] [Sequence] STEP READY POS
+[2023-10-18 10:59:26,745] [NORMAL] [Sequence] STEP END
+[2023-10-18 10:59:26,760] [NORMAL] [Sequence] STEP READY
+[2023-10-18 10:59:33,931] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-18 10:59:34,040] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-18 10:59:36,118] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-18 10:59:37,102] [NORMAL] [Sequence] STEP READY
+[2023-10-18 10:59:37,102] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-18 10:59:41,476] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-18 10:59:41,585] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-18 10:59:43,663] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 11:01:07,497] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-10-18 11:01:08,278] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-10-18 11:01:08,434] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:01:09,575] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:01:09,590] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:01:09,731] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:01:10,121] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-10-18 11:01:10,699] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 11:01:34,256] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-10-18 11:01:34,272] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-10-18 11:01:34,272] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-10-18 11:01:34,256] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-10-18 11:01:34,272] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-10-18 11:01:34,413] [NORMAL] Initialize the Config
+[2023-10-18 11:01:34,413] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-10-18 11:01:34,428] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-10-18 11:01:34,428] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-10-18 11:01:34,428] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-10-18 11:01:34,444] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:01:34,444] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:01:34,444] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:01:36,646] [DEVICE] CAMERA_0 CONNECTED
+[2023-10-18 11:01:37,834] [DEVICE] CAMERA_1 CONNECTED
+[2023-10-18 11:01:37,849] [DEVICE] MES 연결 완료
+[2023-10-18 11:01:37,880] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-10-18 11:01:37,880] [NORMAL] Device Connected Thread Start
+[2023-10-18 11:01:37,880] [NORMAL] Vision Inspection
+[2023-10-18 11:01:37,880] [NORMAL] Save Image Thread Start
+[2023-10-18 11:01:37,880] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-10-18 11:01:38,787] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-10-18 11:01:38,802] [NORMAL] Initialize The Init Camera
+[2023-10-18 11:01:38,818] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-10-18 11:01:40,795] [NORMAL] Grab Success : 2-Cam
+[2023-10-18 11:01:40,795] [NORMAL] Grab Success : 1-Cam
+[2023-10-18 11:01:42,779] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 11:01:43,544] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-18 11:01:45,262] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-10-18 11:01:46,075] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-18 11:01:46,731] [NORMAL] [Sequence] STEP READY
+[2023-10-18 11:01:46,731] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-18 11:01:47,262] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:01:47,777] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:01:47,777] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:01:48,527] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-18 11:01:48,543] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-18 11:01:48,855] [NORMAL] [Sequence] STEP WORK START
+[2023-10-18 11:01:50,105] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-18 11:01:50,667] [NORMAL] 검사 소요 시간 : 0
+[2023-10-18 11:01:51,042] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-18 11:01:51,058] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-18 11:01:52,292] [NORMAL] [Sequence] STEP READY POS
+[2023-10-18 11:01:52,308] [NORMAL] [Sequence] STEP END
+[2023-10-18 11:01:52,323] [NORMAL] [Sequence] STEP READY
+[2023-10-18 11:01:55,479] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-18 11:01:55,588] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-18 11:01:57,666] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 11:02:52,909] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-10-18 11:02:53,532] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-10-18 11:02:53,667] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:02:54,752] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:02:54,764] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:02:54,944] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:02:55,388] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-10-18 11:02:55,942] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 11:02:58,191] [NORMAL] [{0}] ==> {1}Program Already RunningCheck Job Process
+[2023-10-18 11:03:03,306] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-10-18 11:03:03,315] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-10-18 11:03:03,315] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-10-18 11:03:03,315] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-10-18 11:03:03,308] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-10-18 11:03:03,694] [NORMAL] Initialize the Config
+[2023-10-18 11:03:03,694] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-10-18 11:03:03,697] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-10-18 11:03:03,697] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-10-18 11:03:03,710] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-10-18 11:03:03,915] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-10-18 11:03:03,915] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-10-18 11:03:03,915] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-10-18 11:03:03,916] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-10-18 11:03:03,916] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:03:03,922] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:03:03,923] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:03:06,070] [DEVICE] CAMERA_0 CONNECTED
+[2023-10-18 11:03:07,424] [DEVICE] CAMERA_1 CONNECTED
+[2023-10-18 11:03:07,473] [DEVICE] MES 연결 완료
+[2023-10-18 11:03:07,498] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-10-18 11:03:07,505] [NORMAL] Device Connected Thread Start
+[2023-10-18 11:03:07,506] [NORMAL] Vision Inspection
+[2023-10-18 11:03:07,509] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-10-18 11:03:07,513] [NORMAL] Save Image Thread Start
+[2023-10-18 11:03:13,285] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-10-18 11:03:13,301] [NORMAL] Initialize The Init Camera
+[2023-10-18 11:03:13,301] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-10-18 11:03:14,535] [NORMAL] Grab Success : 2-Cam
+[2023-10-18 11:03:14,535] [NORMAL] Grab Success : 1-Cam
+[2023-10-18 11:03:16,831] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 11:03:17,472] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-18 11:03:19,018] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-10-18 11:03:20,112] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-18 11:03:20,768] [NORMAL] [Sequence] STEP READY
+[2023-10-18 11:03:20,768] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-18 11:03:21,080] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:03:21,580] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:03:21,580] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:03:22,330] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-18 11:03:22,346] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-18 11:03:22,892] [NORMAL] [Sequence] STEP WORK START
+[2023-10-18 11:03:24,142] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-18 11:03:24,704] [NORMAL] 검사 소요 시간 : 0
+[2023-10-18 11:03:25,079] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-18 11:03:25,095] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-18 11:03:26,329] [NORMAL] [Sequence] STEP READY POS
+[2023-10-18 11:03:26,360] [NORMAL] [Sequence] STEP END
+[2023-10-18 11:03:26,376] [NORMAL] [Sequence] STEP READY
+[2023-10-18 11:03:39,186] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:03:39,717] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:03:39,717] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:03:40,467] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-18 11:03:40,483] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-18 11:03:41,295] [NORMAL] [Sequence] STEP WORK START
+[2023-10-18 11:03:42,545] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-18 11:03:43,092] [NORMAL] 검사 소요 시간 : 0
+[2023-10-18 11:03:43,482] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-18 11:03:43,498] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-18 11:03:44,732] [NORMAL] [Sequence] STEP READY POS
+[2023-10-18 11:03:44,747] [NORMAL] [Sequence] STEP END
+[2023-10-18 11:03:44,763] [NORMAL] [Sequence] STEP READY
+[2023-10-18 11:04:00,032] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:04:18,764] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:04:18,764] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:04:18,811] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-10-18 11:04:19,506] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-18 11:04:19,526] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-18 11:04:19,546] [NORMAL] [Sequence] STEP WORK START
+[2023-10-18 11:04:23,526] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-18 11:04:24,072] [NORMAL] 검사 소요 시간 : 0
+[2023-10-18 11:04:24,463] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-18 11:04:24,478] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-18 11:04:25,713] [NORMAL] [Sequence] STEP READY POS
+[2023-10-18 11:04:25,744] [NORMAL] [Sequence] STEP END
+[2023-10-18 11:04:25,759] [NORMAL] [Sequence] STEP READY
+[2023-10-18 11:04:33,648] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-18 11:04:33,758] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-18 11:04:34,242] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-10-18 11:04:34,867] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-10-18 11:04:35,039] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:04:36,179] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:04:36,194] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:04:36,413] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:04:36,882] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-10-18 11:04:37,300] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 11:04:46,782] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-10-18 11:04:46,782] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-10-18 11:04:46,782] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-10-18 11:04:46,782] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-10-18 11:04:46,782] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-10-18 11:04:46,922] [NORMAL] Initialize the Config
+[2023-10-18 11:04:46,922] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-10-18 11:04:46,922] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-10-18 11:04:46,922] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-10-18 11:04:46,922] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-10-18 11:04:46,938] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:04:46,938] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:04:46,954] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:04:46,954] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:04:49,125] [DEVICE] CAMERA_0 CONNECTED
+[2023-10-18 11:04:50,297] [DEVICE] CAMERA_1 CONNECTED
+[2023-10-18 11:04:50,312] [DEVICE] MES 연결 완료
+[2023-10-18 11:04:50,328] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-10-18 11:04:50,328] [NORMAL] Device Connected Thread Start
+[2023-10-18 11:04:50,328] [NORMAL] Vision Inspection
+[2023-10-18 11:04:50,328] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-10-18 11:04:50,328] [NORMAL] Save Image Thread Start
+[2023-10-18 11:04:51,531] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-10-18 11:04:51,546] [NORMAL] Initialize The Init Camera
+[2023-10-18 11:04:51,562] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-10-18 11:04:52,874] [NORMAL] Grab Success : 1-Cam
+[2023-10-18 11:04:52,874] [NORMAL] Grab Success : 2-Cam
+[2023-10-18 11:04:53,765] [NORMAL] [FormMetroFrame][btnRecipe_Click]
+[2023-10-18 11:04:54,842] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 11:04:59,591] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-18 11:05:01,341] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-10-18 11:05:01,841] [NORMAL] [{0}] ==> {1}생산 갯수 초기화생산 갯수를 초기화 하시겠습니까?
+[2023-10-18 11:08:54,357] [NORMAL] [{0}] ==> {1}생산 갯수 초기화생산 갯수를 초기화 하시겠습니까?
+[2023-10-18 11:09:17,429] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-10-18 11:09:18,382] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-10-18 11:09:18,538] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:09:19,694] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:09:19,710] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-18 11:09:20,882] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-10-18 11:09:21,288] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-10-18 11:09:21,678] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 11:09:21,835] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-18 11:39:37,726] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-10-18 11:39:37,741] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-10-18 11:39:37,741] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-10-18 11:39:37,741] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-10-18 11:39:37,741] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-10-18 11:39:37,882] [NORMAL] Initialize the Config
+[2023-10-18 11:39:37,882] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-10-18 11:39:37,882] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-10-18 11:39:37,882] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-10-18 11:39:37,897] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-10-18 11:39:37,913] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-10-18 11:39:37,913] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-10-18 11:39:37,913] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-10-18 11:39:40,006] [DEVICE] CAMERA_0 CONNECTED
+[2023-10-18 11:39:41,178] [DEVICE] CAMERA_1 CONNECTED
+[2023-10-18 11:39:41,194] [DEVICE] MES 연결 완료
+[2023-10-18 11:39:41,209] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-10-18 11:39:41,225] [NORMAL] Device Connected Thread Start
+[2023-10-18 11:39:41,225] [NORMAL] Vision Inspection
+[2023-10-18 11:39:41,225] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-10-18 11:39:41,225] [NORMAL] Save Image Thread Start
+[2023-10-18 11:39:42,459] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-10-18 11:39:42,474] [NORMAL] Initialize The Init Camera
+[2023-10-18 11:39:42,490] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-10-18 11:39:43,755] [NORMAL] Grab Success : 1-Cam
+[2023-10-18 11:39:43,755] [NORMAL] Grab Success : 2-Cam
+[2023-10-18 11:39:45,755] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-18 11:41:36,292] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-10-18 15:35:37,227] [NORMAL] [FormMetroFrame][btnAuto_Click]

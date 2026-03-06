@@ -1,0 +1,47 @@
+[2023-02-28 10:54:15,090] [COMM] SerialPortMgr::Received Msg[{0}]?@ST00/2
+[2023-02-28 10:54:15,090] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:16,200] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:16,200] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:18,080] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:18,080] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:18,764] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:18,764] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:19,519] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:19,534] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:21,314] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:21,314] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:26,239] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:26,239] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:31,291] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:31,291] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:36,308] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:36,308] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:41,329] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:41,329] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:46,347] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:46,347] [COMM] LIGHT Data Range Error
+[2023-02-28 10:54:51,340] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:54:51,340] [COMM] LIGHT Data Range Error
+[2023-02-28 10:55:42,797] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:55:42,797] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:13,465] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:17,331] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:17,621] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:18,773] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:19,181] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:19,181] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:24,118] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:24,118] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:29,129] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:29,129] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:34,208] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:34,208] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:34,753] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0001
+[2023-02-28 10:56:39,239] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:39,239] [COMM] LIGHT Data Range Error
+[2023-02-28 10:56:44,224] [COMM] SerialPortMgr::Received Msg[{0}]@ST00/2
+[2023-02-28 10:56:44,224] [COMM] LIGHT Data Range Error
+[2023-02-28 10:57:00,306] [COMM] SerialPortMgr::Received Msg[{0}]@GT04/0001
+[2023-02-28 10:57:16,615] [COMM] SerialPortMgr::Received Msg[{0}]@GT03/0001
+[2023-02-28 10:57:20,339] [COMM] SerialPortMgr::Received Msg[{0}]@GT04/0001
+[2023-02-28 10:57:31,587] [COMM] SerialPortMgr::Received Msg[{0}]@GT05/0001

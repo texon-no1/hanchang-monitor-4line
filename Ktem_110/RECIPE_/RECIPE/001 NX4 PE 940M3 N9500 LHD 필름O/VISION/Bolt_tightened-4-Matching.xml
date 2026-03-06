@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<CPropertyMatching xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>Bolt_tightened-4-Matching</NAME>
+  <SCORE_MIN>0.6</SCORE_MIN>
+  <MAGNIFIATION>4</MAGNIFIATION>
+  <NumMatch>1</NumMatch>
+  <MatchMode>CCoeffNormed</MatchMode>
+  <Find_Angle>0.01</Find_Angle>
+  <Find_Angle_Max>5</Find_Angle_Max>
+  <Find_Angle_Min>-5</Find_Angle_Min>
+  <TrainROI>
+    <X>1426</X>
+    <Y>570</Y>
+    <Width>501</Width>
+    <Height>815</Height>
+    <Top>570</Top>
+    <Left>1426</Left>
+    <Location>
+      <X>1426</X>
+      <Y>570</Y>
+    </Location>
+    <Size>
+      <Width>501</Width>
+      <Height>815</Height>
+    </Size>
+  </TrainROI>
+  <PATTERN_PATH>20230628_202620.bmp</PATTERN_PATH>
+  <THRESHOLD>128</THRESHOLD>
+  <USE_THRESHOLD>false</USE_THRESHOLD>
+  <THRESHOLD_TYPES>Binary</THRESHOLD_TYPES>
+  <USE_CANNY>false</USE_CANNY>
+  <CANNY_HIGH>60</CANNY_HIGH>
+  <CANNY_LOW>30</CANNY_LOW>
+  <USE_PADDING_COLOR_WHITE>false</USE_PADDING_COLOR_WHITE>
+</CPropertyMatching>

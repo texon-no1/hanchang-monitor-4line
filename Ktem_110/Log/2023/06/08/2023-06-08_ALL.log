@@ -1,0 +1,225 @@
+[2023-06-08 13:37:35,911] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 13:37:35,911] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-06-08 13:37:42,991] [NORMAL] [{0}] ==> {1}현재 사용 모델 변경현재 사용중인 모델을 변경하시겠습니까 ==> [015 SX2 940M3 BF100 RHD 필름O]?
+[2023-06-08 13:37:44,586] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-06-08 13:37:44,586] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-06-08 13:37:44,586] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-06-08 13:37:44,586] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-06-08 13:37:44,586] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-06-08 13:37:44,596] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-06-08 13:37:44,596] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-06-08 13:37:44,596] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-06-08 13:37:44,596] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 13:37:44,596] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 13:37:44,596] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 13:37:44,596] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 13:37:44,606] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 13:37:44,606] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 13:37:44,606] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 13:37:44,606] [NORMAL] [OK] {0}==>{1}CSystemSaveConfig
+[2023-06-08 13:37:44,606] [NORMAL] 현재 사용중인 모델을 변경하였습니다 006 SX2 940M3 BE100-Z RHD 필름O ==> 015 SX2 940M3 BF100 RHD 필름O
+[2023-06-08 13:37:44,606] [NORMAL] [OK] {0}==>{1}FormRecipeManagerbtnRecipeSelect_Click
+[2023-06-08 16:11:36,213] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-06-08 16:11:37,944] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-08 16:11:41,521] [NORMAL] [{0}] ==> {1}NOTICE비밀번호가 일치하지 않습니다
+[2023-06-08 16:11:45,095] [NORMAL] [{0}] ==> {1}NOTICE비밀번호가 일치하지 않습니다
+[2023-06-08 16:11:57,281] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:11:57,281] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-06-08 16:12:11,975] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}CRecipeSaveConfig
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:15,664] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:28,650] [NORMAL] [{0}] ==> {1}현재 사용 모델 변경현재 사용중인 모델을 변경하시겠습니까 ==> [006 SX2 940M3 BE100-Z RHD 필름O]?
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-06-08 16:12:31,079] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-06-08 16:12:31,079] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-06-08 16:12:31,089] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:31,089] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:31,089] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:31,089] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:31,089] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:31,089] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:31,099] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:31,099] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:31,099] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:31,099] [NORMAL] [OK] {0}==>{1}CSystemSaveConfig
+[2023-06-08 16:12:31,099] [NORMAL] 현재 사용중인 모델을 변경하였습니다 015 SX2 940M3 BF100 RHD 필름O ==> 006 SX2 940M3 BE100-Z RHD 필름O
+[2023-06-08 16:12:31,099] [NORMAL] [OK] {0}==>{1}FormRecipeManagerbtnRecipeSelect_Click
+[2023-06-08 16:12:43,597] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:43,597] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-06-08 16:12:53,127] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}CRecipeSaveConfig
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:59,425] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:12:59,435] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:12:59,435] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:13:00,831] [NORMAL] [{0}] ==> {1}현재 사용 모델 변경현재 사용중인 모델을 변경하시겠습니까 ==> [006 SX2 940M3 BE100-Z RHD 필름O]?
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:13:01,913] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:13:01,923] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:13:01,923] [NORMAL] [OK] {0}==>{1}FormRecipeManagerOnChangedRecipe
+[2023-06-08 16:13:01,933] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:13:01,933] [NORMAL] [OK] {0}==>{1}CSystemSaveConfig
+[2023-06-08 16:13:01,933] [NORMAL] 현재 사용중인 모델을 변경하였습니다 006 SX2 940M3 BE100-Z RHD 필름O ==> 006 SX2 940M3 BE100-Z RHD 필름O
+[2023-06-08 16:13:01,933] [NORMAL] [OK] {0}==>{1}FormRecipeManagerbtnRecipeSelect_Click
+[2023-06-08 16:14:17,455] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306080001
+[2023-06-08 16:14:34,676] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306080001
+[2023-06-08 16:14:43,114] [NORMAL] [Sequence] STEP READY
+[2023-06-08 16:14:43,187] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/C
+[2023-06-08 16:14:43,187] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-08 16:14:43,207] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/OK/C
+[2023-06-08 16:14:43,247] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-08 16:14:43,257] [NORMAL] [Sequence] STEP WORK START
+[2023-06-08 16:14:49,735] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-08 16:14:49,825] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:14:49,835] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-08 16:14:49,845] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-08 16:14:49,925] [NORMAL] Inspection Tack Time : 84
+[2023-06-08 16:14:49,970] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-08 16:14:50,049] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-08 16:14:51,683] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-08 16:14:51,959] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:14:51,969] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-08 16:14:51,979] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-08 16:14:52,074] [NORMAL] Inspection Tack Time : 84
+[2023-06-08 16:14:52,106] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-08 16:14:52,212] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-08 16:14:53,811] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-08 16:14:53,871] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:14:53,881] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-08 16:14:53,891] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-08 16:14:54,034] [NORMAL] Inspection Tack Time : 147
+[2023-06-08 16:14:54,073] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-08 16:14:54,169] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-08 16:14:55,849] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-08 16:14:56,000] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:14:56,010] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-08 16:14:56,020] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-08 16:14:56,508] [NORMAL] Inspection Tack Time : 484
+[2023-06-08 16:14:56,548] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-08 16:14:56,656] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-08 16:14:58,571] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-08 16:14:58,754] [NORMAL] Grab Success : 2-Cam
+[2023-06-08 16:14:58,764] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-08 16:14:58,774] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-08 16:14:59,335] [NORMAL] Inspection Tack Time : 563
+[2023-06-08 16:14:59,405] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-08 16:14:59,501] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-08 16:15:01,919] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-08 16:15:02,097] [NORMAL] Grab Success : 2-Cam
+[2023-06-08 16:15:02,108] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-08 16:15:02,127] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-08 16:15:02,268] [NORMAL] Inspection Tack Time : 142
+[2023-06-08 16:15:02,329] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-08 16:15:02,441] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/T/1
+[2023-06-08 16:15:02,441] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-08 16:15:02,557] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/OK/T
+[2023-06-08 16:15:02,566] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-08 16:19:31,277] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-08 16:19:35,360] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,361] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,372] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,383] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,405] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,417] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,428] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,439] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,450] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,461] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,485] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,495] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,517] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,528] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,539] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,550] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:35,572] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-08 16:19:47,507] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitRecipeList
+[2023-06-08 16:19:47,507] [NORMAL] [OK] {0}==>{1}FormRecipeManagerInitEvent
+[2023-06-08 16:20:56,555] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-06-08 16:22:33,826] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-08 16:24:23,180] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306080001
+[2023-06-08 16:24:28,263] [NORMAL] [Sequence] STEP READY
+[2023-06-08 16:24:28,327] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/C
+[2023-06-08 16:24:28,327] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-08 16:24:28,338] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/OK/C
+[2023-06-08 16:24:28,343] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-08 16:24:33,901] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306080001
+[2023-06-08 16:24:36,750] [NORMAL] [Sequence] STEP WORK START
+[2023-06-08 16:24:40,448] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-08 16:24:40,611] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:24:40,612] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-08 16:24:40,617] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-08 16:24:40,699] [NORMAL] Inspection Tack Time : 81
+[2023-06-08 16:24:40,747] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-08 16:24:40,838] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-08 16:24:42,454] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-08 16:24:42,713] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:24:42,715] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-08 16:24:42,720] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-08 16:24:42,807] [NORMAL] Inspection Tack Time : 86
+[2023-06-08 16:24:42,856] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-08 16:24:42,929] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-08 16:24:44,517] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-08 16:24:44,818] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:24:44,819] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-08 16:24:44,824] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-08 16:24:44,983] [NORMAL] Inspection Tack Time : 159
+[2023-06-08 16:24:45,035] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-08 16:24:45,137] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-08 16:24:46,705] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-08 16:24:46,921] [NORMAL] Grab Success : 1-Cam
+[2023-06-08 16:24:46,922] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-08 16:24:46,927] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-08 16:24:47,444] [NORMAL] Inspection Tack Time : 514
+[2023-06-08 16:24:47,496] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-08 16:24:47,559] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-08 16:24:49,576] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-08 16:24:49,936] [NORMAL] Grab Success : 2-Cam
+[2023-06-08 16:24:49,937] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-08 16:24:49,942] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-08 16:24:50,134] [NORMAL] Inspection Tack Time : 192
+[2023-06-08 16:24:50,142] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.
+[2023-06-08 16:24:50,204] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-08 16:24:50,274] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-08 16:24:52,719] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-08 16:24:52,793] [NORMAL] Grab Success : 2-Cam
+[2023-06-08 16:24:52,794] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-08 16:24:52,799] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-08 16:24:52,945] [NORMAL] Inspection Tack Time : 145
+[2023-06-08 16:24:53,012] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-08 16:24:53,079] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/T/0
+[2023-06-08 16:24:53,079] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-08 16:24:53,165] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306080001/MZB590/OK/T
+[2023-06-08 16:24:53,178] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-08 16:24:56,322] [NORMAL] [Sequence] STEP READY POS
+[2023-06-08 16:24:56,377] [NORMAL] [Sequence] STEP END
+[2023-06-08 16:24:56,379] [NORMAL] [Sequence] STEP READY
+[2023-06-08 16:52:44,152] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load

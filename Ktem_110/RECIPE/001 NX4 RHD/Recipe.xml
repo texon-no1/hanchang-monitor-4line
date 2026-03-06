@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Recipe>
+	<ModelNo>001</ModelNo>
+	<CarType>NX4</CarType>
+	<PartNo>NX4 RHD all</PartNo>
+	<HDType>RHD</HDType>
+	<FilmUse>O</FilmUse>
+	<HudUse>X</HudUse>
+</Recipe>

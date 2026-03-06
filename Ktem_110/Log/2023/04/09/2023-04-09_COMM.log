@@ -1,0 +1,5 @@
+[2023-04-09 09:43:41,512] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-04-09 09:43:52,070] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-04-09 09:46:18,760] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0001
+[2023-04-09 09:46:22,068] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-04-09 09:51:18,784] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000

@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DEVICE>
+	<BCRPort>COM7</BCRPort>
+	<PLCSN>2</PLCSN>
+	<MESIP>127.0.0.1</MESIP>
+	<MESPort>9988</MESPort>
+	<MESOper>MZD590</MESOper>
+	<LightPort>COM3</LightPort>
+	<LightRate>115200</LightRate>
+	<Speed00>30000.0</Speed00>
+	<Speed01>60000.0</Speed01>
+	<Speed02>10000.0</Speed02>
+	<Speed03>10000.0</Speed03>
+	<Accel00>300</Accel00>
+	<Accel01>300</Accel01>
+	<Accel02>300</Accel02>
+	<Accel03>300</Accel03>
+	<Decel00>300</Decel00>
+	<Decel01>300</Decel01>
+	<Decel02>300</Decel02>
+	<Decel03>300</Decel03>
+	<Torque00>100</Torque00>
+	<Torque01>100</Torque01>
+	<Torque02>100</Torque02>
+	<Torque03>100</Torque03>
+	<UserOK>True</UserOK>
+</DEVICE>

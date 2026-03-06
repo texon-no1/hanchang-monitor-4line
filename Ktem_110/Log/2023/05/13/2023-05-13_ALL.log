@@ -1,0 +1,51 @@
+[2023-05-13 11:38:17,738] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-05-13 11:38:18,884] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-05-13 11:38:20,055] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-05-13 11:38:20,071] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-05-13 11:38:21,305] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-05-13 11:38:21,321] [DEVICE] Disconnected : Light 1
+[2023-05-13 11:38:21,555] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-05-13 11:38:22,229] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-13 11:38:23,026] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-05-13 11:38:33,991] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-05-13 11:38:34,007] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-05-13 11:38:34,007] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-05-13 11:38:34,007] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-05-13 11:38:33,991] [NORMAL] VERSION : 1.0.4 - 2023.05.05
+[2023-05-13 11:38:34,007] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-05-13 11:38:35,033] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-05-13 11:38:35,033] [NORMAL] Initialize the Config
+[2023-05-13 11:38:35,033] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}Recipe
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-05-13 11:38:35,048] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-05-13 11:38:35,048] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-05-13 11:38:35,210] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-05-13 11:38:35,210] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-05-13 11:38:35,210] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-05-13 11:38:35,210] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-05-13 11:38:35,210] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-05-13 11:38:35,210] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-05-13 11:38:35,210] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-05-13 11:38:39,240] [DEVICE] CAMERA_0 CONNECTED
+[2023-05-13 11:38:42,036] [DEVICE] CAMERA_1 CONNECTED
+[2023-05-13 11:38:42,099] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-05-13 11:38:42,099] [NORMAL] Device Connected Thread Start
+[2023-05-13 11:38:42,099] [NORMAL] Vision Inspection
+[2023-05-13 11:38:42,114] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-05-13 11:38:42,145] [NORMAL] Save Image Thread Start
+[2023-05-13 11:38:42,145] [NORMAL] Delete Image Thread Start
+[2023-05-13 11:38:42,161] [DEVICE] MES 연결 완료
+[2023-05-13 11:38:47,410] [NORMAL] Start S/W
+[2023-05-13 11:38:47,410] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-05-13 11:38:54,892] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-05-13 11:38:55,074] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-05-13 11:38:55,074] [NORMAL] Initialize The Init Camera
+[2023-05-13 11:38:55,090] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-05-13 11:38:55,792] [NORMAL] Grab Success : 1-Cam
+[2023-05-13 11:38:55,792] [NORMAL] Grab Success : 2-Cam

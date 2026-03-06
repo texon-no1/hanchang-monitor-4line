@@ -1,0 +1,68 @@
+[2024-07-23 13:00:00,192] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:00,310] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:01,326] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-23 13:00:01,327] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-23 13:00:05,341] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:05,341] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:05,451] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:05,560] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:10,355] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:10,355] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:10,464] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:10,572] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:15,358] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:15,358] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:15,469] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:15,577] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:47,971] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:48,089] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:49,109] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-23 13:00:49,111] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-23 13:00:53,110] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:53,110] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:53,219] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:53,326] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:58,124] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:58,124] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:00:58,235] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:00:58,345] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:01:03,140] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:01:03,140] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:01:03,250] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:01:03,358] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:01:04,478] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,597] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,597] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,658] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,658] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,719] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,719] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:04,781] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,781] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:04,842] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,842] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:04,905] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,905] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:04,968] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:04,968] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:05,031] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:05,031] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:05,093] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:05,093] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:05,154] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:05,154] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWrite개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+[2024-07-23 13:01:05,216] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOff포트가 닫혀 있습니다.
+[2024-07-23 13:01:08,154] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:01:08,154] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 13:01:08,264] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 13:01:08,372] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 15:22:30,365] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 15:22:30,494] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 15:22:32,507] [ABNORMAL] Cam{0} - Disconnted0
+[2024-07-23 15:22:32,509] [ABNORMAL] Cam{0} - Disconnted1
+[2024-07-23 15:22:35,590] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 15:22:35,590] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-07-23 15:22:35,699] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-07-23 15:22:35,810] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR

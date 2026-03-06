@@ -1,0 +1,49 @@
+[2023-03-04 17:50:18,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-04 17:53:16,042] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 354
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 17:53:18,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 354
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 17:53:24,602] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 354
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 17:54:22,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 354
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 17:54:45,661] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 354
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 17:55:11,732] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 354
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 17:56:01,206] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-04 17:56:01,316] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-04 17:58:12,454] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-04 17:58:27,575] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 17:58:27,638] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 17:58:27,669] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 17:58:31,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:12:01,199] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-04 18:13:02,918] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-04 18:13:03,184] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-04 18:14:37,755] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-04 18:44:19,247] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:19,309] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:23,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:23,605] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:28,120] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:28,167] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:31,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 18:44:31,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 19:46:05,410] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-04 19:48:42,154] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionstartIndex는 문자열의 길이보다 클 수 없습니다.
+매개 변수 이름: startIndex   위치: System.String.Substring(Int32 startIndex, Int32 length)
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 306
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-04 20:20:15,497] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-04 20:20:15,512] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-04 20:20:28,962] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-04 20:28:14,375] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.

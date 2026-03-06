@@ -1,0 +1,25 @@
+[2023-03-06 16:44:21,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:21,118] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:26,335] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:26,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:31,662] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:31,693] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:35,427] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:35,458] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:51,454] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:51,485] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:51,501] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:51,517] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:51,517] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 16:44:51,517] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-06 17:25:17,074] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection인덱스가 배열 범위를 벗어났습니다.   위치: KtemVisionSystem.CPropertyResult.SetResult(Int32 nCnt, Int32 nMin, Int32 nMax, String strResult, Int32 nMeasure) 파일 C:\Vision\Program\Program\5. Property\CPropertyResult.cs:줄 67
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 387
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-06 17:27:19,014] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection인덱스가 배열 범위를 벗어났습니다.   위치: KtemVisionSystem.CPropertyResult.SetResult(Int32 nCnt, Int32 nMin, Int32 nMax, String strResult, Int32 nMeasure) 파일 C:\Vision\Program\Program\5. Property\CPropertyResult.cs:줄 67
+   위치: KtemVisionSystem.CSeqVision.RunBolteInspection(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 387
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 165
+[2023-03-06 17:27:27,091] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-06 17:27:27,091] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-06 17:27:42,087] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.

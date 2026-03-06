@@ -1,0 +1,1223 @@
+[2023-06-15 11:43:18,491] [NORMAL] [Sequence] STEP READY
+[2023-06-15 11:43:21,890] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120014
+[2023-06-15 11:43:21,973] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120014/MZB590/C
+[2023-06-15 11:43:21,973] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 11:43:22,003] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120014/MZB590/OK/C-[L33;940M3BE100B;SX2;202306120003]는 [수리이동] 상태입니다.
+[2023-06-15 11:43:22,029] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 11:43:25,336] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 11:43:29,057] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 11:43:29,380] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 11:43:29,390] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 11:43:29,400] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 11:43:29,480] [NORMAL] Inspection Tack Time : 80
+[2023-06-15 11:43:29,530] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 11:43:29,613] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 11:43:31,145] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 11:43:31,235] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 11:43:31,245] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 11:43:31,255] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 11:43:31,341] [NORMAL] Inspection Tack Time : 85
+[2023-06-15 11:43:31,381] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 11:43:31,481] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 11:43:33,093] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 11:43:33,406] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 11:43:33,416] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 11:43:33,426] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 11:43:33,593] [NORMAL] Inspection Tack Time : 164
+[2023-06-15 11:43:33,633] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 11:43:33,721] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 11:43:35,282] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 11:43:35,570] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 11:43:35,580] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 11:43:35,590] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 11:43:36,044] [NORMAL] Inspection Tack Time : 452
+[2023-06-15 11:43:36,084] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 11:43:36,173] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 11:43:38,156] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 11:43:38,319] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 11:43:38,329] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 11:43:38,339] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 11:43:38,521] [NORMAL] Inspection Tack Time : 182
+[2023-06-15 11:43:38,581] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 11:43:38,658] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 11:43:41,087] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 11:43:41,393] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 11:43:41,403] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 11:43:41,413] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 11:43:41,547] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,547] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,547] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,558] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 11:43:41,568] [NORMAL] Inspection Tack Time : 150
+[2023-06-15 11:43:41,618] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 11:43:41,685] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120014/MZB590/T/0
+[2023-06-15 11:43:41,685] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 11:43:41,773] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120014/MZB590/OK/T-[L33;940M3BE100B;SX2;202306120003]는 [수리이동] 상태입니다.
+[2023-06-15 11:43:41,802] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 11:43:44,934] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 11:43:44,984] [NORMAL] [Sequence] STEP END
+[2023-06-15 11:43:44,994] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:12:43,393] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120019
+[2023-06-15 14:12:43,463] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120019/MZB590/C
+[2023-06-15 14:12:43,463] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:12:43,483] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120019/MZB590/NG/C-[L33;940M3BE100B;SX2;202306120019]는 [수리이동] 상태입니다.
+[2023-06-15 14:12:43,543] [NORMAL] [Sequence] STEP BCR MES NG
+[2023-06-15 14:26:20,459] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120026
+[2023-06-15 14:26:27,668] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120026
+[2023-06-15 14:31:33,694] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:31:35,824] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:31:48,940] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:31:59,944] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:32:03,558] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:36:24,820] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:36:24,890] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 14:36:24,890] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:36:24,900] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/C-[L33;940M3BE100B;SX2;202306120019]는 [수리이동] 상태입니다.
+[2023-06-15 14:36:24,910] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:36:24,920] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:36:36,418] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:36:36,537] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:36:36,547] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:36:36,557] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:36:36,635] [NORMAL] Inspection Tack Time : 81
+[2023-06-15 14:36:36,695] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:36:36,793] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:36:38,416] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:36:38,476] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:36:38,486] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:36:38,496] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,566] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,566] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,566] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,566] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:36:38,602] [NORMAL] Inspection Tack Time : 102
+[2023-06-15 14:36:38,650] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:36:38,730] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:36:40,383] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:36:40,620] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:36:40,630] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:36:40,640] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:36:40,803] [NORMAL] Inspection Tack Time : 152
+[2023-06-15 14:36:40,823] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:36:40,903] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:36:42,584] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:36:42,664] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:36:42,674] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:36:42,684] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:36:47,313] [NORMAL] Inspection Tack Time : 4626
+[2023-06-15 14:36:47,363] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:36:47,462] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:36:49,450] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:36:49,530] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:36:49,540] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:36:49,550] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:36:49,733] [NORMAL] Inspection Tack Time : 188
+[2023-06-15 14:36:49,793] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:36:49,882] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:36:52,280] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:36:52,371] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:36:52,381] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:36:52,391] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:36:52,535] [NORMAL] Inspection Tack Time : 139
+[2023-06-15 14:36:52,586] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:36:52,692] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/T/1
+[2023-06-15 14:36:52,692] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:36:52,772] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/T-[L33;940M3BE100B;SX2;202306120019]는 [수리이동] 상태입니다.
+[2023-06-15 14:36:52,792] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:36:56,480] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:37:10,966] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:37:11,036] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 14:37:11,036] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:37:11,046] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/C-[L33;940M3BE100B;SX2;202306120019]는 [수리이동] 상태입니다.
+[2023-06-15 14:37:11,056] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:37:13,476] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:37:17,193] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:37:17,383] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:37:17,396] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:37:17,406] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:37:17,486] [NORMAL] Inspection Tack Time : 75
+[2023-06-15 14:37:17,516] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:37:17,636] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:37:19,248] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:37:19,308] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:37:19,318] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:37:19,328] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:37:19,405] [NORMAL] Inspection Tack Time : 81
+[2023-06-15 14:37:19,455] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:37:19,525] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:37:21,191] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:37:21,446] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:37:21,456] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:37:21,466] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:37:21,619] [NORMAL] Inspection Tack Time : 156
+[2023-06-15 14:37:21,678] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:37:21,798] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:37:23,378] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:37:23,451] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:37:23,461] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:37:23,471] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:37:28,070] [NORMAL] Inspection Tack Time : 4596
+[2023-06-15 14:37:28,110] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:37:28,210] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:37:30,118] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:37:30,336] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:37:30,346] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:37:30,356] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:37:30,539] [NORMAL] Inspection Tack Time : 185
+[2023-06-15 14:37:30,599] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:37:30,669] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:37:33,074] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:37:33,393] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:37:33,403] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:37:33,413] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:37:33,568] [NORMAL] Inspection Tack Time : 151
+[2023-06-15 14:37:33,620] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:37:33,707] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/T/1
+[2023-06-15 14:37:33,707] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:37:34,346] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/T-[L33;940M3BE100B;SX2;202306120019]는 [수리이동] 상태입니다.
+[2023-06-15 14:37:34,356] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:37:58,475] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-15 14:39:20,501] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 14:40:12,373] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 14:40:18,929] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:40:19,082] [DEVICE] MES 송신 : PRC//MZB590/C
+[2023-06-15 14:40:19,082] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:40:19,092] [DEVICE] MES 수신 : PRC//MZB590/NG/C-[]는 MES 시스템에 등록되지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:40:19,152] [NORMAL] [Sequence] STEP BCR MES NG
+[2023-06-15 14:40:19,162] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:41:46,457] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:41:46,517] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 14:41:46,517] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:41:46,527] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:41:46,537] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:41:48,862] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:41:52,609] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:41:52,709] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:41:52,719] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:41:52,729] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:41:52,809] [NORMAL] Inspection Tack Time : 75
+[2023-06-15 14:41:52,847] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:41:52,927] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:41:54,499] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:41:54,553] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:41:54,563] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:41:54,573] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:41:54,683] [NORMAL] Inspection Tack Time : 81
+[2023-06-15 14:41:54,696] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:41:54,814] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:41:56,496] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:41:56,552] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:41:56,562] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:41:56,572] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:41:56,721] [NORMAL] Inspection Tack Time : 154
+[2023-06-15 14:41:56,771] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:41:56,873] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:41:58,489] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:41:58,679] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:41:58,689] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:41:58,701] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:42:03,332] [NORMAL] Inspection Tack Time : 4632
+[2023-06-15 14:42:03,382] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:42:03,462] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:42:05,444] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:42:05,504] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:42:05,514] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:42:05,524] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:42:05,706] [NORMAL] Inspection Tack Time : 184
+[2023-06-15 14:42:05,776] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:42:05,896] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:42:08,294] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:42:08,366] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:42:38,995] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-15 14:43:07,882] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 14:43:40,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,231] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,241] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,241] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,241] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,251] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,251] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,311] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,311] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,341] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,341] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,341] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,341] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,361] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:40,381] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:43:55,858] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 14:44:01,672] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:44:15,947] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:44:16,017] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 14:44:16,017] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:44:16,027] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:44:16,037] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:44:18,012] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:44:21,706] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:44:21,787] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:44:21,797] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:44:21,807] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:44:21,910] [NORMAL] Inspection Tack Time : 76
+[2023-06-15 14:44:21,927] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:44:22,057] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:44:23,607] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:44:23,920] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:44:23,930] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:44:23,940] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:44:24,020] [NORMAL] Inspection Tack Time : 83
+[2023-06-15 14:44:24,050] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:44:24,159] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:44:25,766] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:44:25,826] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:44:25,836] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:44:25,846] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:44:25,999] [NORMAL] Inspection Tack Time : 150
+[2023-06-15 14:44:26,059] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:44:26,139] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:44:27,792] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:44:27,963] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:44:27,973] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:44:27,983] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:44:32,548] [NORMAL] Inspection Tack Time : 4567
+[2023-06-15 14:44:32,588] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:44:32,698] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:44:34,615] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:44:34,705] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:44:34,715] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:44:34,729] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:44:34,916] [NORMAL] Inspection Tack Time : 182
+[2023-06-15 14:44:34,979] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:44:35,069] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:44:37,493] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:44:37,553] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:44:37,563] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:44:37,573] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:44:37,714] [NORMAL] Inspection Tack Time : 144
+[2023-06-15 14:44:37,784] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:44:37,854] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/T/1
+[2023-06-15 14:44:37,854] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:44:37,994] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:44:38,020] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:44:41,180] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 14:44:41,240] [NORMAL] [Sequence] STEP END
+[2023-06-15 14:44:41,250] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:44:59,879] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-15 14:45:33,943] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 14:45:36,287] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-15 14:46:53,016] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,026] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,026] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,026] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,026] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,046] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,046] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,046] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,066] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,096] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,126] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,126] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,126] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,126] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,136] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,136] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,146] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,166] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,166] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,166] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,176] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,196] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,206] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:53,226] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:46:56,684] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 14:47:09,706] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:47:33,696] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120011
+[2023-06-15 14:47:33,776] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120011/MZB590/C
+[2023-06-15 14:47:33,776] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:47:33,786] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120011/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:47:33,796] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:47:36,143] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:47:39,885] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:47:40,199] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:47:40,209] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:47:40,219] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:47:40,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:40,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:40,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:40,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:40,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:40,287] [NORMAL] Inspection Tack Time : 71
+[2023-06-15 14:47:40,327] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:47:40,397] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:47:42,008] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:47:42,100] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:47:42,110] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:47:42,120] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:47:42,210] [NORMAL] Inspection Tack Time : 81
+[2023-06-15 14:47:42,240] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:47:42,343] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:47:43,962] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:47:44,236] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:47:44,246] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:47:44,256] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:47:44,416] [NORMAL] Inspection Tack Time : 161
+[2023-06-15 14:47:44,456] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:47:44,556] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:47:46,165] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:47:46,245] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:47:46,255] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:47:46,265] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:47:46,305] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,305] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,345] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,345] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,355] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,355] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,375] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,375] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,385] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,385] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,405] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 14:47:46,725] [NORMAL] Inspection Tack Time : 434
+[2023-06-15 14:47:46,745] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:47:46,830] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:47:48,815] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:47:49,007] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:47:49,017] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:47:49,027] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:47:49,202] [NORMAL] Inspection Tack Time : 178
+[2023-06-15 14:47:49,282] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:47:49,363] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:47:51,766] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:47:52,069] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:47:52,079] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:47:52,089] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:47:52,227] [NORMAL] Inspection Tack Time : 138
+[2023-06-15 14:47:52,296] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:47:52,403] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120011/MZB590/T/0
+[2023-06-15 14:47:52,403] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:47:52,493] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120011/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:47:52,523] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:47:55,675] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 14:47:55,725] [NORMAL] [Sequence] STEP END
+[2023-06-15 14:47:55,735] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:48:29,178] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120026
+[2023-06-15 14:48:29,258] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120026/MZB590/C
+[2023-06-15 14:48:29,258] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:48:29,268] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120026/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:48:29,278] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:48:32,439] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:48:36,199] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:48:36,319] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:48:36,329] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:48:36,339] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:48:36,408] [NORMAL] Inspection Tack Time : 74
+[2023-06-15 14:48:36,458] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:48:36,568] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:48:38,125] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:48:38,205] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:48:38,215] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:48:38,225] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:48:38,315] [NORMAL] Inspection Tack Time : 80
+[2023-06-15 14:48:38,343] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:48:38,453] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:48:40,083] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:48:40,348] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:48:40,358] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:48:40,368] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:48:40,523] [NORMAL] Inspection Tack Time : 152
+[2023-06-15 14:48:40,583] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:48:40,673] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:48:42,245] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:48:42,305] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:48:42,315] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:48:42,325] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:48:42,785] [NORMAL] Inspection Tack Time : 465
+[2023-06-15 14:48:42,825] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:48:42,925] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:48:44,948] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:48:45,029] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:48:45,039] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:48:45,049] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:48:45,232] [NORMAL] Inspection Tack Time : 181
+[2023-06-15 14:48:45,292] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:48:45,426] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:48:47,868] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:48:47,928] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:48:47,938] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:48:47,948] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:48:48,093] [NORMAL] Inspection Tack Time : 144
+[2023-06-15 14:48:48,163] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:48:48,263] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120026/MZB590/T/0
+[2023-06-15 14:48:48,263] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:48:48,363] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120026/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:48:48,383] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:48:51,513] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 14:48:51,563] [NORMAL] [Sequence] STEP END
+[2023-06-15 14:48:51,573] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:54:11,214] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 14:54:11,296] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 14:54:11,296] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:54:11,306] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:54:11,316] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:54:14,599] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:54:18,309] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:54:18,389] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:54:18,399] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:54:18,408] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:54:18,485] [NORMAL] Inspection Tack Time : 79
+[2023-06-15 14:54:18,535] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:54:18,612] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:54:20,212] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:54:20,534] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:54:20,544] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:54:20,559] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:54:20,669] [NORMAL] Inspection Tack Time : 78
+[2023-06-15 14:54:20,689] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:54:20,769] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:54:22,384] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:54:22,474] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:54:22,484] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:54:22,494] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:54:22,648] [NORMAL] Inspection Tack Time : 151
+[2023-06-15 14:54:22,698] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:54:22,796] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:54:24,477] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:54:24,607] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:54:24,617] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:54:24,627] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:54:29,394] [NORMAL] Inspection Tack Time : 4762
+[2023-06-15 14:54:29,452] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:54:29,532] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:54:31,507] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:54:31,577] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:54:31,587] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:54:31,599] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:54:31,779] [NORMAL] Inspection Tack Time : 180
+[2023-06-15 14:54:31,843] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:54:31,959] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:54:34,387] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:54:34,471] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:54:34,481] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:54:34,491] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:54:34,639] [NORMAL] Inspection Tack Time : 148
+[2023-06-15 14:54:34,701] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:54:34,781] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/T/1
+[2023-06-15 14:54:34,781] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:54:35,136] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:54:35,146] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:54:38,295] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 14:54:38,345] [NORMAL] [Sequence] STEP END
+[2023-06-15 14:54:38,355] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:56:29,394] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120019
+[2023-06-15 14:56:29,474] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120019/MZB590/C
+[2023-06-15 14:56:29,474] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:56:29,484] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120019/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:56:29,494] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:56:31,958] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:56:35,697] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:56:35,893] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:56:35,903] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:56:35,913] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:56:35,993] [NORMAL] Inspection Tack Time : 81
+[2023-06-15 14:56:36,043] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:56:36,113] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:56:37,714] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:56:37,774] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:56:37,784] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:56:37,794] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:56:37,872] [NORMAL] Inspection Tack Time : 83
+[2023-06-15 14:56:37,942] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:56:38,039] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:56:39,675] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:56:39,914] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:56:39,924] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:56:39,934] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:56:40,084] [NORMAL] Inspection Tack Time : 150
+[2023-06-15 14:56:40,132] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:56:40,202] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:56:41,861] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:56:41,921] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:56:41,931] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:56:41,941] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:56:42,412] [NORMAL] Inspection Tack Time : 473
+[2023-06-15 14:56:42,462] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:56:42,562] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 14:56:44,528] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 14:56:44,588] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:56:44,598] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 14:56:44,608] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 14:56:44,788] [NORMAL] Inspection Tack Time : 186
+[2023-06-15 14:56:44,850] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 14:56:44,968] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 14:56:47,400] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 14:56:47,479] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 14:56:47,489] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 14:56:47,499] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 14:56:47,642] [NORMAL] Inspection Tack Time : 141
+[2023-06-15 14:56:47,702] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 14:56:47,782] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120019/MZB590/T/0
+[2023-06-15 14:56:47,782] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 14:56:47,872] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120019/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:56:47,911] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 14:56:51,021] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 14:56:51,071] [NORMAL] [Sequence] STEP END
+[2023-06-15 14:56:51,091] [NORMAL] [Sequence] STEP READY
+[2023-06-15 14:59:46,604] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120018
+[2023-06-15 14:59:46,673] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/C
+[2023-06-15 14:59:46,673] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 14:59:46,683] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 14:59:46,693] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 14:59:49,073] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 14:59:52,794] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 14:59:53,058] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:59:53,068] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 14:59:53,078] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 14:59:53,178] [NORMAL] Inspection Tack Time : 78
+[2023-06-15 14:59:53,198] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 14:59:53,306] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 14:59:54,910] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 14:59:54,970] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:59:54,980] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 14:59:54,990] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 14:59:55,070] [NORMAL] Inspection Tack Time : 82
+[2023-06-15 14:59:55,120] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 14:59:55,220] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 14:59:56,877] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 14:59:57,114] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:59:57,124] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 14:59:57,134] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 14:59:57,293] [NORMAL] Inspection Tack Time : 158
+[2023-06-15 14:59:57,340] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 14:59:57,430] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 14:59:59,077] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 14:59:59,157] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 14:59:59,167] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 14:59:59,177] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 14:59:59,658] [NORMAL] Inspection Tack Time : 485
+[2023-06-15 14:59:59,708] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 14:59:59,806] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 15:00:01,723] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 15:00:01,783] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 15:00:01,793] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 15:00:01,803] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 15:00:01,986] [NORMAL] Inspection Tack Time : 183
+[2023-06-15 15:00:02,051] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 15:00:02,141] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 15:00:04,601] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 15:00:04,681] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 15:00:04,691] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 15:00:04,701] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 15:00:04,847] [NORMAL] Inspection Tack Time : 142
+[2023-06-15 15:00:04,900] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 15:00:05,010] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/T/1
+[2023-06-15 15:00:05,010] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 15:00:05,090] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 15:00:05,108] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 15:00:08,213] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 15:00:08,263] [NORMAL] [Sequence] STEP END
+[2023-06-15 15:00:08,273] [NORMAL] [Sequence] STEP READY
+[2023-06-15 15:17:03,594] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120025
+[2023-06-15 15:17:03,674] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/C
+[2023-06-15 15:17:03,674] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 15:17:03,684] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 15:17:03,694] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 15:17:05,874] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 15:17:09,611] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 15:17:09,761] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 15:17:09,771] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 15:17:09,781] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 15:17:09,861] [NORMAL] Inspection Tack Time : 77
+[2023-06-15 15:17:09,911] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 15:17:10,021] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 15:17:11,628] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 15:17:11,708] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 15:17:11,718] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 15:17:11,728] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 15:17:11,808] [NORMAL] Inspection Tack Time : 82
+[2023-06-15 15:17:11,860] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 15:17:11,968] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 15:17:13,554] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 15:17:13,844] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 15:17:13,859] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 15:17:13,869] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 15:17:14,019] [NORMAL] Inspection Tack Time : 152
+[2023-06-15 15:17:14,059] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 15:17:14,192] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 15:17:15,778] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 15:17:15,848] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 15:17:15,858] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 15:17:15,868] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 15:17:16,326] [NORMAL] Inspection Tack Time : 455
+[2023-06-15 15:17:16,380] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 15:17:16,500] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 15:17:18,538] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 15:17:18,598] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 15:17:18,608] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 15:17:18,618] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 15:17:18,801] [NORMAL] Inspection Tack Time : 187
+[2023-06-15 15:17:18,861] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 15:17:18,973] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 15:17:21,361] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 15:17:21,440] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 15:17:21,450] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 15:17:21,460] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 15:17:21,609] [NORMAL] Inspection Tack Time : 144
+[2023-06-15 15:17:21,665] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 15:17:21,775] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/T/1
+[2023-06-15 15:17:21,775] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 15:17:21,863] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 15:17:21,873] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 15:17:24,968] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 15:17:25,018] [NORMAL] [Sequence] STEP END
+[2023-06-15 15:17:25,038] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:11:23,739] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120015
+[2023-06-15 16:11:23,809] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/C
+[2023-06-15 16:11:23,809] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:11:23,829] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:11:23,839] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 16:11:26,884] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 16:11:30,591] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 16:11:30,648] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:11:30,658] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 16:11:30,668] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 16:11:30,749] [NORMAL] Inspection Tack Time : 82
+[2023-06-15 16:11:30,809] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 16:11:30,919] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 16:11:32,509] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 16:11:32,774] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:11:32,784] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 16:11:32,794] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 16:11:32,874] [NORMAL] Inspection Tack Time : 83
+[2023-06-15 16:11:32,914] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 16:11:33,034] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 16:11:34,678] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 16:11:34,737] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:11:34,747] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 16:11:34,757] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 16:11:34,909] [NORMAL] Inspection Tack Time : 155
+[2023-06-15 16:11:34,949] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 16:11:35,049] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 16:11:36,674] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 16:11:36,871] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:11:36,881] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 16:11:36,891] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 16:11:41,788] [NORMAL] Inspection Tack Time : 4897
+[2023-06-15 16:11:41,838] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 16:11:41,966] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 16:11:43,934] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 16:11:44,011] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:11:44,021] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 16:11:44,031] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 16:11:44,214] [NORMAL] Inspection Tack Time : 188
+[2023-06-15 16:11:44,274] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 16:11:44,364] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 16:11:46,754] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 16:11:47,067] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:11:47,077] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 16:11:47,087] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 16:11:47,234] [NORMAL] Inspection Tack Time : 147
+[2023-06-15 16:11:47,294] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 16:11:47,395] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/T/1
+[2023-06-15 16:11:47,395] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 16:11:47,485] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:11:47,495] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 16:11:50,617] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 16:11:50,667] [NORMAL] [Sequence] STEP END
+[2023-06-15 16:11:50,677] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:14:20,028] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 16:15:14,718] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-15 16:15:27,103] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-06-15 16:16:10,143] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 16:16:16,630] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 16:17:24,161] [NORMAL] [{0}] ==> {1}MASTER TEACHING해당 이미지로 마스터 각도를 저장하시겠습니까?
+[2023-06-15 16:17:27,461] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-15 16:17:27,463] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-15 16:17:27,619] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-15 16:17:27,629] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:17:32,561] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-06-15 16:17:32,594] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-06-15 16:17:32,627] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-06-15 16:17:32,627] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-06-15 16:17:32,652] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-06-15 16:17:32,653] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-06-15 16:17:35,776] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-06-15 16:17:37,588] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-15 16:17:37,603] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-15 16:17:37,653] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-15 16:17:37,714] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:17:37,950] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-15 16:17:38,000] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:17:38,254] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-15 16:17:38,263] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:17:38,305] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-06-15 16:17:38,307] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-06-15 16:17:38,556] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-06-15 16:17:38,567] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:17:56,017] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 16:18:13,884] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:18:25,333] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:18:29,763] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:18:33,355] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 16:18:45,557] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:18:48,677] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:18:54,541] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 16:19:05,236] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:19:07,780] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-06-15 16:20:01,342] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-06-15 16:20:05,314] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 16:23:11,500] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 16:23:13,477] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,487] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,487] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,498] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,498] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,498] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:13,498] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:23:38,429] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 16:24:18,214] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 16:27:44,709] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-06-15 16:28:05,520] [NORMAL] [{0}] ==> {1}MASTER TEACHING해당 이미지로 마스터 각도를 저장하시겠습니까?
+[2023-06-15 16:28:11,343] [NORMAL] [{0}] ==> {1}SaveROI 상대좌표로 설정 하시겠습니까?
+[2023-06-15 16:28:14,089] [NORMAL] [{0}] ==> {1}SaveROI 설정을 저장 하시겠습니까?
+[2023-06-15 16:31:45,454] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:31:50,101] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120015
+[2023-06-15 16:31:50,171] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/C
+[2023-06-15 16:31:50,171] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:31:50,181] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:31:50,191] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 16:31:52,440] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 16:31:56,218] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 16:31:56,288] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:31:56,298] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 16:31:56,308] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 16:31:56,378] [NORMAL] Inspection Tack Time : 73
+[2023-06-15 16:31:56,428] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 16:31:56,518] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 16:31:58,137] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 16:31:58,457] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:31:58,467] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 16:31:58,477] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 16:31:58,557] [NORMAL] Inspection Tack Time : 82
+[2023-06-15 16:31:58,597] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 16:31:58,716] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 16:32:00,386] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 16:32:00,635] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:32:00,645] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 16:32:00,655] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 16:32:00,805] [NORMAL] Inspection Tack Time : 146
+[2023-06-15 16:32:00,815] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.
+[2023-06-15 16:32:00,855] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 16:32:00,945] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 16:32:02,574] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 16:32:02,644] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:32:02,654] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 16:32:02,664] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 16:32:03,174] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.
+[2023-06-15 16:32:03,174] [NORMAL] Inspection Tack Time : 506
+[2023-06-15 16:32:03,224] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 16:32:03,304] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 16:32:05,343] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 16:32:05,423] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:32:05,433] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 16:32:05,443] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 16:32:05,623] [NORMAL] Inspection Tack Time : 176
+[2023-06-15 16:32:05,693] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 16:32:05,793] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 16:32:08,271] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 16:32:08,371] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:32:08,381] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 16:32:08,391] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 16:32:08,531] [NORMAL] Inspection Tack Time : 139
+[2023-06-15 16:32:08,591] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 16:32:08,681] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/T/0
+[2023-06-15 16:32:08,681] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 16:32:08,771] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120015/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:32:08,811] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 16:32:11,929] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 16:32:11,979] [NORMAL] [Sequence] STEP END
+[2023-06-15 16:32:11,989] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:35:59,648] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120025
+[2023-06-15 16:35:59,718] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/C
+[2023-06-15 16:35:59,718] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:35:59,738] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:35:59,748] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 16:36:01,896] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 16:36:05,575] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 16:36:05,704] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:36:05,714] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 16:36:05,724] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 16:36:05,834] [NORMAL] Inspection Tack Time : 73
+[2023-06-15 16:36:05,844] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 16:36:05,914] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 16:36:07,503] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 16:36:07,573] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:36:07,583] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 16:36:07,593] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 16:36:07,683] [NORMAL] Inspection Tack Time : 78
+[2023-06-15 16:36:07,713] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 16:36:07,813] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 16:36:09,452] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 16:36:09,512] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:36:09,522] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 16:36:09,532] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 16:36:09,682] [NORMAL] Inspection Tack Time : 152
+[2023-06-15 16:36:09,722] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 16:36:09,812] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 16:36:11,481] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 16:36:11,681] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:36:11,691] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 16:36:11,701] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 16:36:11,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,731] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,731] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,741] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,741] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,761] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,761] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,771] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,771] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,781] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,811] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,811] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,821] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,821] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,831] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,851] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,861] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,871] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,891] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:11,901] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:36:12,161] [NORMAL] Inspection Tack Time : 456
+[2023-06-15 16:36:12,201] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 16:36:12,321] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 16:36:14,320] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 16:36:14,480] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:36:14,490] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 16:36:14,500] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 16:36:14,690] [NORMAL] Inspection Tack Time : 192
+[2023-06-15 16:36:14,750] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 16:36:14,860] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 16:36:17,288] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 16:36:17,588] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:36:17,598] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 16:36:17,608] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 16:36:17,758] [NORMAL] Inspection Tack Time : 146
+[2023-06-15 16:36:17,828] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 16:36:17,908] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/T/0
+[2023-06-15 16:36:17,908] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 16:36:18,048] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120025/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:36:18,068] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 16:36:21,186] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 16:36:21,246] [NORMAL] [Sequence] STEP END
+[2023-06-15 16:36:21,256] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:36:55,918] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120018
+[2023-06-15 16:36:55,998] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/C
+[2023-06-15 16:36:55,998] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:36:56,008] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/OK/C?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:36:56,018] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 16:36:58,007] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 16:37:01,685] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 16:37:01,904] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:37:01,914] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 16:37:01,924] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 16:37:01,994] [NORMAL] Inspection Tack Time : 74
+[2023-06-15 16:37:02,034] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 16:37:02,124] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 16:37:03,723] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 16:37:03,783] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:37:03,793] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 16:37:03,803] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 16:37:03,903] [NORMAL] Inspection Tack Time : 81
+[2023-06-15 16:37:03,933] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 16:37:04,023] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 16:37:05,652] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 16:37:05,952] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:37:05,962] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 16:37:05,972] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 16:37:06,122] [NORMAL] Inspection Tack Time : 152
+[2023-06-15 16:37:06,152] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 16:37:06,252] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 16:37:07,871] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 16:37:07,931] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:37:07,941] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 16:37:07,951] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 16:37:08,431] [NORMAL] Inspection Tack Time : 476
+[2023-06-15 16:37:08,481] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 16:37:08,561] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 16:37:10,520] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 16:37:10,580] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:37:10,590] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 16:37:10,600] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 16:37:10,730] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,760] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,760] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,760] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,760] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,770] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,770] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,770] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:10,800] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:37:11,010] [NORMAL] Inspection Tack Time : 292
+[2023-06-15 16:37:11,050] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 16:37:11,139] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 16:37:13,568] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 16:37:13,638] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:37:13,648] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 16:37:13,658] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 16:37:13,808] [NORMAL] Inspection Tack Time : 145
+[2023-06-15 16:37:13,868] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 16:37:13,938] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/T/0
+[2023-06-15 16:37:13,938] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 16:37:14,038] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120018/MZB590/OK/T?지 않은 공정바코드입니다.? [수리이동] 상태입니다.
+[2023-06-15 16:37:14,088] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 16:37:17,176] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 16:37:17,226] [NORMAL] [Sequence] STEP END
+[2023-06-15 16:37:17,236] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:41:32,110] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 16:41:32,202] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 16:41:32,202] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:41:32,218] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/NG/C-[L33;940M3BE100B;SX2;202306120009]는 [수리이동] 상태입니다.
+[2023-06-15 16:41:32,288] [NORMAL] [Sequence] STEP BCR MES NG
+[2023-06-15 16:41:32,298] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:42:48,845] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120009
+[2023-06-15 16:42:48,906] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/C
+[2023-06-15 16:42:48,906] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:42:48,916] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/C-[L33;940M3BE100B;SX2;202306120009]는 [수리이동] 상태입니다.
+[2023-06-15 16:42:48,926] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 16:42:51,181] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 16:42:54,880] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 16:42:55,158] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:42:55,168] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 16:42:55,178] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 16:42:55,259] [NORMAL] Inspection Tack Time : 79
+[2023-06-15 16:42:55,309] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 16:42:55,403] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 16:42:57,006] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 16:42:57,297] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:42:57,307] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 16:42:57,317] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 16:42:57,418] [NORMAL] Inspection Tack Time : 88
+[2023-06-15 16:42:57,458] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 16:42:57,548] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 16:42:59,157] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 16:42:59,216] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:42:59,226] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 16:42:59,236] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 16:42:59,388] [NORMAL] Inspection Tack Time : 157
+[2023-06-15 16:42:59,429] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 16:42:59,535] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 16:43:01,154] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 16:43:01,351] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:43:01,361] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 16:43:01,371] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 16:43:01,829] [NORMAL] Inspection Tack Time : 461
+[2023-06-15 16:43:01,869] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 16:43:01,996] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 16:43:04,003] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 16:43:04,098] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:43:04,108] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 16:43:04,118] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 16:43:04,308] [NORMAL] Inspection Tack Time : 187
+[2023-06-15 16:43:04,368] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 16:43:04,434] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 16:43:06,856] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 16:43:07,178] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:43:07,188] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 16:43:07,198] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 16:43:07,338] [NORMAL] Inspection Tack Time : 143
+[2023-06-15 16:43:07,408] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 16:43:07,499] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/T/0
+[2023-06-15 16:43:07,499] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 16:43:07,595] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120009/MZB590/OK/T-[L33;940M3BE100B;SX2;202306120009]는 [수리이동] 상태입니다.
+[2023-06-15 16:43:07,615] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 16:43:10,745] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 16:43:10,795] [NORMAL] [Sequence] STEP END
+[2023-06-15 16:43:10,815] [NORMAL] [Sequence] STEP READY
+[2023-06-15 16:45:50,904] [DEVICE] BCR  OK: L33;940M3BE100B;SX2;202306120008
+[2023-06-15 16:45:50,994] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120008/MZB590/C
+[2023-06-15 16:45:50,994] [NORMAL] [Sequence] STEP BCR READ
+[2023-06-15 16:45:51,004] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120008/MZB590/OK/C-[L33;940M3BE100B;SX2;202306120009]는 [수리이동] 상태입니다.
+[2023-06-15 16:45:51,014] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-06-15 16:45:53,201] [NORMAL] [Sequence] STEP WORK START
+[2023-06-15 16:45:57,014] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-06-15 16:45:57,105] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:45:57,122] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-06-15 16:45:57,132] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-06-15 16:45:57,233] [NORMAL] Inspection Tack Time : 82
+[2023-06-15 16:45:57,261] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-06-15 16:45:57,370] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-06-15 16:45:58,915] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-06-15 16:45:59,239] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:45:59,249] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-06-15 16:45:59,259] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-06-15 16:45:59,329] [NORMAL] Inspection Tack Time : 73
+[2023-06-15 16:45:59,382] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-06-15 16:45:59,461] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-06-15 16:46:01,051] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-06-15 16:46:01,131] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:46:01,141] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-06-15 16:46:01,151] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-06-15 16:46:01,312] [NORMAL] Inspection Tack Time : 157
+[2023-06-15 16:46:01,358] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-06-15 16:46:01,481] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-06-15 16:46:03,035] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-06-15 16:46:03,260] [NORMAL] Grab Success : 1-Cam
+[2023-06-15 16:46:03,278] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-06-15 16:46:03,288] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-06-15 16:46:03,770] [NORMAL] Inspection Tack Time : 484
+[2023-06-15 16:46:03,830] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-06-15 16:46:03,926] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-06-15 16:46:05,922] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-06-15 16:46:06,053] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:46:06,064] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-06-15 16:46:06,074] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-06-15 16:46:06,261] [NORMAL] Inspection Tack Time : 187
+[2023-06-15 16:46:06,321] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-06-15 16:46:06,413] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-06-15 16:46:08,875] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-06-15 16:46:09,119] [NORMAL] Grab Success : 2-Cam
+[2023-06-15 16:46:09,129] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-06-15 16:46:09,139] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-06-15 16:46:09,291] [NORMAL] Inspection Tack Time : 149
+[2023-06-15 16:46:09,361] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-06-15 16:46:09,485] [DEVICE] MES 송신 : PRC/L33;940M3BE100B;SX2;202306120008/MZB590/T/0
+[2023-06-15 16:46:09,485] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-06-15 16:46:09,679] [DEVICE] MES 수신 : PRC/L33;940M3BE100B;SX2;202306120008/MZB590/OK/T-[L33;940M3BE100B;SX2;202306120009]는 [수리이동] 상태입니다.
+[2023-06-15 16:46:09,699] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-06-15 16:46:12,826] [NORMAL] [Sequence] STEP READY POS
+[2023-06-15 16:46:12,876] [NORMAL] [Sequence] STEP END
+[2023-06-15 16:46:12,886] [NORMAL] [Sequence] STEP READY

@@ -1,0 +1,93 @@
+[2023-04-05 08:34:10,169] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-05 08:34:12,630] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-05 10:35:56,223] [DEVICE] Disconnected : Light 1
+[2023-04-05 10:38:34,170] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-05 10:38:36,947] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-05 10:43:47,419] [DEVICE] Disconnected : Light 1
+[2023-04-05 10:45:10,942] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-05 10:45:13,421] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-05 11:44:22,794] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:44:27,811] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:44:32,822] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:45:47,615] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:45:52,617] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:45:57,619] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:02,632] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:07,651] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:12,642] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:46:17,653] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:03,873] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:08,874] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:13,877] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:18,899] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:23,904] [DEVICE] Disconnected : Light 1
+[2023-04-05 11:47:28,916] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:09,183] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:14,171] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:19,192] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:24,182] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:29,209] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:34,199] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:39,221] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:44,219] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:49,226] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:51:54,251] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:05,435] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:10,441] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:15,447] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:20,450] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:25,458] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:30,470] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:35,475] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:40,489] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:45,472] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:50,491] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:52:55,478] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:00,495] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:05,507] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:10,500] [DEVICE] Disconnected : Light 1
+[2023-04-05 15:53:11,102] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 15:53:11,102] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 15:53:11,133] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:07,402] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:12,401] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:17,432] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:22,420] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:27,437] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:04:55,813] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:00,834] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:05,819] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:10,846] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:15,847] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:20,857] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:25,845] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:30,875] [DEVICE] Disconnected : Light 1
+[2023-04-05 16:05:33,487] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 16:05:33,487] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 16:05:33,530] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:26,545] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:31,547] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:36,560] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:41,561] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:46,575] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:51,590] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:57:56,598] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:01,604] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:06,607] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:11,623] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:16,615] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:21,620] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:26,642] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:31,647] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:36,642] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:41,660] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:46,663] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:51,653] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:58:56,682] [DEVICE] Disconnected : Light 1
+[2023-04-05 20:59:00,751] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 20:59:00,751] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 20:59:00,782] [DEVICE] Disconnected : Light 1
+[2023-04-05 22:08:21,764] [DEVICE] Disconnected : Light 1
+[2023-04-05 22:08:22,491] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-04-05 22:08:22,494] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-04-05 22:08:22,525] [DEVICE] Disconnected : Light 1

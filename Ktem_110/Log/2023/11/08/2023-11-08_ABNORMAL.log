@@ -1,0 +1,70 @@
+[2023-11-08 14:17:36,856] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:17:50,822] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:17:58,164] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:17:59,117] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:17:59,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:17:59,492] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:18:07,365] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:18:07,740] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:18:07,943] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:18:11,317] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:18:11,692] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-08 14:19:43,214] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeaching'
+[2023-11-08 14:19:43,214] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeaching'
+[2023-11-08 14:34:14,149] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,149] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,165] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,196] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,227] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,258] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,274] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,305] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:14,336] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,799] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,861] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,877] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,908] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,924] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,939] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:34:41,955] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-08 14:35:47,312] [ABNORMAL] [FormTeaching][ChangePinMark][FAIIL][매개 변수가 잘못되었습니다.]
+[2023-11-08 14:36:23,600] [ABNORMAL] [FormTeaching][ChangePinMark][FAIIL][매개 변수가 잘못되었습니다.]

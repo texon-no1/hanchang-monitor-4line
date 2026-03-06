@@ -1,0 +1,788 @@
+[2023-08-08 10:13:18,701] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:13:18,701] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:13:18,709] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:13:18,709] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:13:18,710] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:13:18,710] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:13:18,926] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:13:18,926] [NORMAL] Initialize the Config
+[2023-08-08 10:13:18,926] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:13:18,936] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:13:18,936] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:13:18,936] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:13:18,937] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:13:18,937] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:13:18,937] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:13:18,937] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:13:18,937] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:13:19,018] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:13:19,019] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:13:19,019] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:13:19,443] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:13:19,443] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:13:19,443] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:13:19,443] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:13:19,443] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:13:19,444] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:13:19,557] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:13:19,799] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:13:19,819] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:13:19,819] [DEVICE] MES 연결 완료
+[2023-08-08 10:13:19,822] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:13:19,823] [NORMAL] Vision Inspection
+[2023-08-08 10:13:19,824] [NORMAL] Save Image Thread Start
+[2023-08-08 10:13:20,932] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:13:20,938] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:13:20,943] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:13:22,426] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:13:24,990] [NORMAL] [{0}] ==> {1}NOTICE비밀번호가 일치하지 않습니다
+[2023-08-08 10:13:33,788] [NORMAL] [FormMetroFrame][btnSetting_Click]
+[2023-08-08 10:13:36,071] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:13:36,838] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:13:36,890] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:13:36,890] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:13:36,891] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:13:36,891] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:13:36,891] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:13:36,891] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:21:53,944] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:21:53,944] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:21:53,950] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:21:53,950] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:21:53,951] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:21:53,951] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:21:54,106] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:21:54,106] [NORMAL] Initialize the Config
+[2023-08-08 10:21:54,107] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:21:54,110] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:21:54,110] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:21:54,110] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:21:54,111] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:21:54,111] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:21:54,111] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:21:54,111] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:21:54,111] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:21:54,178] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:21:54,178] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:21:54,179] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:21:54,179] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:21:54,179] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:21:54,179] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:21:54,179] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:21:54,179] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:21:54,179] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:21:54,422] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:21:54,422] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:21:54,422] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:21:54,422] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:21:54,422] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:21:54,422] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:21:54,557] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:21:54,796] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:21:54,818] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:21:54,818] [DEVICE] MES 연결 완료
+[2023-08-08 10:21:54,820] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:21:54,822] [NORMAL] Vision Inspection
+[2023-08-08 10:21:54,822] [NORMAL] Save Image Thread Start
+[2023-08-08 10:21:56,389] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:21:56,394] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:21:56,399] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:22:10,469] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:22:18,679] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-08 10:22:20,049] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-08 10:22:20,348] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-08-08 10:22:20,715] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-08 10:22:21,040] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-08 10:22:21,692] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-08 10:22:22,493] [NORMAL] [FormMetroFrame][btnSetting_Click]
+[2023-08-08 10:22:25,102] [NORMAL] [FormMetroFrame][btnRecipe_Click]
+[2023-08-08 10:22:25,388] [NORMAL] [FormMetroFrame][btnRecipe_Click]
+[2023-08-08 10:22:29,646] [NORMAL] [FormMetroFrame][btnSetting_Click]
+[2023-08-08 10:22:43,389] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-08 10:22:45,444] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:22:46,217] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:22:46,263] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:22:46,263] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:22:46,263] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:22:46,263] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:22:46,274] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:22:46,274] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:23:35,500] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:23:35,500] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:23:35,507] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:23:35,507] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:23:35,507] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:23:35,508] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:23:35,659] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:23:35,659] [NORMAL] Initialize the Config
+[2023-08-08 10:23:35,660] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:23:35,663] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:23:35,663] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:23:35,664] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:23:35,664] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:23:35,664] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:23:35,664] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:23:35,664] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:23:35,664] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:23:35,762] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:23:35,763] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:23:35,763] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:23:35,763] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:23:35,763] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:23:35,763] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:23:35,765] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:23:35,765] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:23:35,766] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:23:36,117] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:23:36,117] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:23:36,117] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:23:36,117] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:23:36,117] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:23:36,117] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:23:36,256] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:23:36,498] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:23:36,518] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:23:36,519] [DEVICE] MES 연결 완료
+[2023-08-08 10:23:36,521] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:23:36,522] [NORMAL] Vision Inspection
+[2023-08-08 10:23:36,522] [NORMAL] Save Image Thread Start
+[2023-08-08 10:23:38,156] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:23:38,161] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:23:38,165] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:23:39,204] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:27:11,043] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:27:11,044] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:27:11,051] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:27:11,051] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:27:11,051] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:27:11,051] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:27:11,195] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:27:11,196] [NORMAL] Initialize the Config
+[2023-08-08 10:27:11,196] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:27:11,200] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:27:11,200] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:27:11,200] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:27:11,200] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:27:11,200] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:27:11,201] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:27:11,201] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:27:11,201] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:27:11,261] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:27:11,261] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:27:11,261] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:27:11,264] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:27:11,264] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:27:11,264] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:27:11,264] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:27:11,264] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:27:11,264] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:27:11,557] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:27:11,557] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:27:11,558] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:27:11,558] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:27:11,558] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:27:11,558] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:27:11,700] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:27:11,943] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:27:11,962] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:27:11,964] [DEVICE] MES 연결 완료
+[2023-08-08 10:27:11,965] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:27:11,966] [NORMAL] Vision Inspection
+[2023-08-08 10:27:11,966] [NORMAL] Save Image Thread Start
+[2023-08-08 10:27:13,726] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:27:13,731] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:27:13,736] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:27:27,351] [NORMAL] [FormAutoMain][ChangeOP] 운전 준비
+[2023-08-08 10:27:28,167] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-08 10:27:28,512] [NORMAL] [FormAutoMain][ChangeOP] 작업 시작
+[2023-08-08 10:27:29,148] [NORMAL] [FormAutoMain][ChangeOP] 작업 정지
+[2023-08-08 10:27:29,368] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-08 10:27:40,623] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:27:49,318] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:27:55,254] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:27:57,677] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:29:13,006] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:29:13,861] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:29:13,908] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:29:13,908] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:29:13,908] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:29:13,908] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:29:13,909] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:29:13,909] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:32:06,842] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:32:06,843] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:32:06,850] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:32:06,850] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:32:06,850] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:32:06,850] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:32:07,014] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:32:07,015] [NORMAL] Initialize the Config
+[2023-08-08 10:32:07,015] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:32:07,019] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:32:07,019] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:32:07,095] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:32:07,096] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:32:07,096] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:32:07,096] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:32:07,096] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:32:07,099] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:32:07,099] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:32:07,099] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:32:07,099] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:32:07,342] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:32:07,342] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:32:07,342] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:32:07,342] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:32:07,342] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:32:07,342] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:32:07,485] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:32:07,728] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:32:07,748] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:32:07,748] [DEVICE] MES 연결 완료
+[2023-08-08 10:32:07,750] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:32:07,751] [NORMAL] Vision Inspection
+[2023-08-08 10:32:07,753] [NORMAL] Save Image Thread Start
+[2023-08-08 10:32:09,763] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:32:09,769] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:32:09,773] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:32:11,775] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:32:18,942] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:33:45,288] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:33:46,024] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:33:46,060] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:33:46,060] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:33:46,061] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:33:46,061] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:33:46,061] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:33:46,061] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:35:05,885] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:35:05,885] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:35:05,893] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:35:05,893] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:35:05,893] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:35:05,893] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:35:06,052] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:35:06,052] [NORMAL] Initialize the Config
+[2023-08-08 10:35:06,053] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:35:06,057] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:35:06,057] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:35:06,131] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:35:06,131] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:35:06,132] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:35:06,132] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:35:06,132] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:35:06,132] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:35:06,132] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:35:06,132] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:35:06,132] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:35:06,387] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:35:06,387] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:35:06,388] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:35:06,388] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:35:06,388] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:35:06,388] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:35:06,518] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:35:06,756] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:35:06,777] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:35:06,778] [DEVICE] MES 연결 완료
+[2023-08-08 10:35:06,780] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:35:06,781] [NORMAL] Vision Inspection
+[2023-08-08 10:35:06,781] [NORMAL] Save Image Thread Start
+[2023-08-08 10:35:08,723] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:35:08,732] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:35:08,739] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:35:10,487] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:35:16,632] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-08 10:35:18,251] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:36:59,086] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:36:59,874] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:36:59,927] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:36:59,927] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:36:59,928] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:36:59,928] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:36:59,928] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:36:59,928] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:37:40,636] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:37:40,637] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:37:40,643] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:37:40,643] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:37:40,643] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:37:40,643] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:37:40,794] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:37:40,795] [NORMAL] Initialize the Config
+[2023-08-08 10:37:40,795] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:37:40,799] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:37:40,799] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:37:40,866] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:37:40,866] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:37:40,867] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:37:40,867] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:37:40,867] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:37:40,867] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:37:40,867] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:37:40,867] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:37:40,867] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:37:41,172] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:37:41,172] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:37:41,172] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:37:41,172] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:37:41,172] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:37:41,172] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:37:41,302] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:37:41,546] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:37:41,567] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:37:41,567] [DEVICE] MES 연결 완료
+[2023-08-08 10:37:41,569] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:37:41,570] [NORMAL] Vision Inspection
+[2023-08-08 10:37:41,571] [NORMAL] Save Image Thread Start
+[2023-08-08 10:37:43,580] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:37:43,585] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:37:43,597] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:37:44,393] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:37:51,376] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:39:48,484] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:39:49,359] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:39:49,402] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:39:49,402] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:39:49,403] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:39:49,403] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:39:49,403] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:39:49,403] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:41:58,172] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:41:58,173] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:41:58,180] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:41:58,180] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:41:58,180] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:41:58,180] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:41:58,347] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:41:58,347] [NORMAL] Initialize the Config
+[2023-08-08 10:41:58,347] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:41:58,351] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:41:58,351] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:41:58,418] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:41:58,418] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:41:58,421] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:41:58,421] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:41:58,421] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:41:58,421] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:41:58,421] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:41:58,421] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:41:58,421] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:41:58,676] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:41:58,676] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:41:58,676] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:41:58,676] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:41:58,676] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:41:58,677] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:41:58,819] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:41:59,061] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:41:59,128] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:41:59,128] [DEVICE] MES 연결 완료
+[2023-08-08 10:41:59,130] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:41:59,168] [NORMAL] Vision Inspection
+[2023-08-08 10:41:59,169] [NORMAL] Save Image Thread Start
+[2023-08-08 10:42:00,983] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:42:00,990] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:42:00,999] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:42:02,169] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:42:09,341] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:43:35,974] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:43:39,616] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:43:39,658] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:43:39,658] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:43:39,658] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:43:39,658] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:43:39,658] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:43:39,658] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:43:48,053] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:43:48,056] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:43:48,061] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:43:48,061] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:43:48,061] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:43:48,061] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:43:48,509] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:43:48,510] [NORMAL] Initialize the Config
+[2023-08-08 10:43:48,510] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:43:48,516] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:43:48,516] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:43:48,591] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:43:48,591] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:43:48,592] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:43:48,592] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:43:48,592] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:43:48,592] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:43:48,592] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:43:48,593] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:43:48,593] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:43:49,067] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:43:49,067] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:43:49,067] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:43:49,067] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:43:49,067] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:43:49,067] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:43:49,186] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:43:49,424] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:43:49,446] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:43:49,446] [DEVICE] MES 연결 완료
+[2023-08-08 10:43:49,448] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:43:49,449] [NORMAL] Vision Inspection
+[2023-08-08 10:43:49,450] [NORMAL] Save Image Thread Start
+[2023-08-08 10:43:50,822] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:43:50,831] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:43:50,841] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:43:52,194] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:43:58,660] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:48:42,892] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:48:43,699] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:48:43,735] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:48:43,735] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:48:43,736] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:48:43,736] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:48:43,736] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:48:43,736] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:53:03,768] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:53:03,768] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:53:03,776] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:53:03,776] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:53:03,776] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:53:03,776] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:53:03,938] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:53:03,938] [NORMAL] Initialize the Config
+[2023-08-08 10:53:03,938] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:53:03,942] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:53:03,942] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:53:03,942] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:53:03,942] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:53:03,942] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:53:03,942] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:53:03,943] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:53:03,943] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:53:03,986] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:53:03,986] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:53:03,987] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:53:03,987] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:53:03,987] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:53:03,987] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:53:03,987] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:53:03,987] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:53:03,990] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:53:04,272] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:53:04,272] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:53:04,272] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:53:04,272] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:53:04,272] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:53:04,272] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:53:04,402] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:53:04,644] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:53:04,665] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:53:04,665] [DEVICE] MES 연결 완료
+[2023-08-08 10:53:04,667] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:53:04,668] [NORMAL] Vision Inspection
+[2023-08-08 10:53:04,669] [NORMAL] Save Image Thread Start
+[2023-08-08 10:53:06,520] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:53:06,529] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:53:06,538] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:53:12,029] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:53:19,220] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:54:52,453] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 10:56:26,815] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 10:56:27,954] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 10:56:27,999] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 10:56:27,999] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:56:28,000] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:56:28,000] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 10:56:28,000] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 10:56:28,000] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 10:59:23,915] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 10:59:23,917] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 10:59:23,922] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 10:59:23,922] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 10:59:23,923] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 10:59:23,923] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 10:59:24,394] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 10:59:24,395] [NORMAL] Initialize the Config
+[2023-08-08 10:59:24,395] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 10:59:24,403] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 10:59:24,404] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 10:59:24,495] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 10:59:24,496] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 10:59:24,496] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 10:59:24,496] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 10:59:24,496] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 10:59:24,496] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 10:59:24,497] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 10:59:24,497] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 10:59:24,497] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 10:59:24,936] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 10:59:24,936] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 10:59:24,937] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 10:59:24,937] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 10:59:24,937] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 10:59:24,937] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 10:59:25,047] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 10:59:25,304] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 10:59:25,325] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 10:59:25,325] [DEVICE] MES 연결 완료
+[2023-08-08 10:59:25,327] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 10:59:25,329] [NORMAL] Vision Inspection
+[2023-08-08 10:59:25,329] [NORMAL] Save Image Thread Start
+[2023-08-08 10:59:26,817] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 10:59:26,826] [NORMAL] Initialize The Init Camera
+[2023-08-08 10:59:26,837] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 10:59:28,416] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 10:59:39,932] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 11:07:03,915] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 11:07:03,916] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 11:07:03,923] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 11:07:03,923] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 11:07:03,923] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 11:07:03,923] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 11:07:04,101] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 11:07:04,101] [NORMAL] Initialize the Config
+[2023-08-08 11:07:04,102] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 11:07:04,106] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 11:07:04,106] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 11:07:04,168] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 11:07:04,169] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 11:07:04,169] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 11:07:04,477] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 11:07:04,477] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 11:07:04,478] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 11:07:04,478] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 11:07:04,478] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 11:07:04,478] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 11:07:04,606] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 11:07:04,848] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 11:07:04,869] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 11:07:04,869] [DEVICE] MES 연결 완료
+[2023-08-08 11:07:04,871] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 11:07:04,872] [NORMAL] Vision Inspection
+[2023-08-08 11:07:04,873] [NORMAL] Save Image Thread Start
+[2023-08-08 11:07:06,633] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 11:07:06,639] [NORMAL] Initialize The Init Camera
+[2023-08-08 11:07:06,645] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 11:07:08,264] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 11:07:15,350] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 11:09:14,601] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 11:09:14,602] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 11:09:14,609] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 11:09:14,609] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 11:09:14,609] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 11:09:14,609] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 11:09:14,767] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 11:09:14,768] [NORMAL] Initialize the Config
+[2023-08-08 11:09:14,768] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 11:09:14,772] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 11:09:14,772] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 11:09:14,814] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 11:09:14,814] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 11:09:14,814] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 11:09:14,815] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 11:09:14,815] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 11:09:14,815] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 11:09:14,815] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 11:09:14,815] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 11:09:14,815] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 11:09:15,058] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 11:09:15,058] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 11:09:15,058] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 11:09:15,058] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 11:09:15,058] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 11:09:15,058] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 11:09:15,189] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 11:09:15,431] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 11:09:15,452] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 11:09:15,453] [DEVICE] MES 연결 완료
+[2023-08-08 11:09:15,455] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 11:09:15,456] [NORMAL] Vision Inspection
+[2023-08-08 11:09:15,457] [NORMAL] Save Image Thread Start
+[2023-08-08 11:09:17,373] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 11:09:17,378] [NORMAL] Initialize The Init Camera
+[2023-08-08 11:09:17,383] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 11:09:18,774] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 11:09:27,004] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 11:10:17,759] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 11:10:18,543] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 11:10:18,576] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 11:10:18,577] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 11:10:18,577] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 11:10:18,577] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 11:10:18,577] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 11:10:18,577] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 16:13:52,036] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 16:13:52,034] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 16:13:52,042] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 16:13:52,042] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 16:13:52,043] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 16:13:52,043] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 16:13:52,198] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 16:13:52,198] [NORMAL] Initialize the Config
+[2023-08-08 16:13:52,199] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 16:13:52,204] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 16:13:52,204] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 16:13:52,275] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 16:13:52,275] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 16:13:52,641] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 16:13:52,641] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 16:13:52,641] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 16:13:52,641] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 16:13:52,641] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 16:13:52,641] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 16:13:52,757] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 16:13:52,981] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 16:13:53,002] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 16:13:53,003] [DEVICE] MES 연결 완료
+[2023-08-08 16:13:53,005] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 16:13:53,006] [NORMAL] Vision Inspection
+[2023-08-08 16:13:53,007] [NORMAL] Save Image Thread Start
+[2023-08-08 16:13:54,290] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 16:13:54,296] [NORMAL] Initialize The Init Camera
+[2023-08-08 16:13:54,301] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 16:14:02,765] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 16:14:06,957] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 16:14:14,736] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-08 16:14:40,543] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:43,374] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:45,311] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:47,379] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:49,262] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:51,984] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:53,882] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:55,772] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:57,210] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:14:59,080] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-08 16:15:09,335] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 16:15:10,221] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 16:15:10,266] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 16:15:10,266] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 16:15:10,267] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 16:15:10,267] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 16:15:10,267] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 16:15:10,267] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 19:41:41,532] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-08 19:41:41,532] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-08 19:41:41,545] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-08 19:41:41,545] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-08 19:41:41,545] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-08 19:41:41,545] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-08 19:41:41,874] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-08 19:41:41,875] [NORMAL] Initialize the Config
+[2023-08-08 19:41:41,875] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-08 19:41:41,879] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-08 19:41:41,879] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-08 19:41:41,955] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-08 19:41:41,955] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-08 19:41:42,306] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-08 19:41:42,306] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-08 19:41:42,307] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-08 19:41:42,307] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-08 19:41:42,307] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-08 19:41:42,307] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-08 19:41:42,419] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-08 19:41:42,708] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-08 19:41:42,733] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-08 19:41:42,733] [DEVICE] MES 연결 완료
+[2023-08-08 19:41:42,736] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-08 19:41:42,738] [NORMAL] Vision Inspection
+[2023-08-08 19:41:42,739] [NORMAL] Save Image Thread Start
+[2023-08-08 19:41:44,313] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-08 19:41:44,318] [NORMAL] Initialize The Init Camera
+[2023-08-08 19:41:44,322] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-08 19:41:46,178] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-08 19:41:51,974] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-08 19:42:22,377] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-08 19:43:02,639] [NORMAL] [FormMetroFrame][btnSetting_Click]
+[2023-08-08 19:43:14,791] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-08 19:43:15,615] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-08 19:43:15,654] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-08 19:43:15,654] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 19:43:15,655] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-08 19:43:15,655] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-08 19:43:15,655] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-08 19:43:15,655] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect

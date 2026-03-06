@@ -1,0 +1,5 @@
+[2023-09-22 17:12:16,482] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-09-22 17:13:59,603] [DEVICE] CAMERA_0 CONNECTED
+[2023-09-22 17:14:00,649] [DEVICE] CAMERA_1 CONNECTED
+[2023-09-22 17:14:00,665] [DEVICE] MES 연결 완료

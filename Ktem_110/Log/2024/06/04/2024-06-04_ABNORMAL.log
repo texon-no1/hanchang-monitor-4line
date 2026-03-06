@@ -1,0 +1,8 @@
+[2024-06-04 16:25:15,220] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-06-04 16:25:15,353] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-06-04 16:25:16,390] [ABNORMAL] Cam{0} - Disconnted0
+[2024-06-04 16:25:16,392] [ABNORMAL] Cam{0} - Disconnted1
+[2024-06-04 16:25:20,378] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-06-04 16:25:20,378] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-06-04 16:25:20,487] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-06-04 16:25:20,598] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR

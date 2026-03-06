@@ -1,0 +1,11 @@
+[2023-09-27 09:00:32,812] [ABNORMAL] Image Size Empty
+[2023-09-27 09:00:35,890] [ABNORMAL] Image Size Empty
+[2023-09-27 09:00:41,420] [ABNORMAL] Image Size Empty
+[2023-09-27 09:00:42,294] [ABNORMAL] Image Size Empty
+[2023-09-27 09:00:44,310] [ABNORMAL] Image Size Empty
+[2023-09-27 09:00:55,135] [ABNORMAL] Image Size Empty
+[2023-09-27 09:01:06,101] [ABNORMAL] Image Size Empty
+[2023-09-27 09:01:06,726] [ABNORMAL] Image Size Empty
+[2023-09-27 09:01:07,117] [ABNORMAL] Image Size Empty
+[2023-09-27 13:05:04,307] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-09-27 13:05:04,354] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.

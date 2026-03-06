@@ -1,0 +1,4 @@
+[2024-06-17 11:19:02,963] [ALARM] [Void CreateFormTeaching()][CreateFormTeaching] 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2024-06-17 11:19:22,804] [ALARM] [Void CreateFormTeaching()][CreateFormTeaching] 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index

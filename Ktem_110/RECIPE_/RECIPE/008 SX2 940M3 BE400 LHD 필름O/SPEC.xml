@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<CPropertySpec xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>SPEC</NAME>
+  <DIST_MIN_MM>0.5</DIST_MIN_MM>
+  <DIST_MAX_MM>2</DIST_MAX_MM>
+  <DIST_FILTER_MIN_MM>0.5</DIST_FILTER_MIN_MM>
+  <DIST_FILTER_MAX_MM>4</DIST_FILTER_MAX_MM>
+  <THICKNESS_MIN_MM>0.5</THICKNESS_MIN_MM>
+  <THICKNESS_MAX_MM>2</THICKNESS_MAX_MM>
+</CPropertySpec>

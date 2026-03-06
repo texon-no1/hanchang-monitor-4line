@@ -1,0 +1,325 @@
+[2023-05-12 14:04:14,497] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-05-12 14:04:14,497] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-05-12 14:04:14,497] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-05-12 14:04:14,497] [NORMAL] VERSION : 1.0.4 - 2023.05.05
+[2023-05-12 14:04:14,497] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-05-12 14:04:14,497] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-05-12 14:04:15,349] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-05-12 14:04:15,349] [NORMAL] Initialize the Config
+[2023-05-12 14:04:15,349] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}Recipe
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-05-12 14:04:15,366] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-05-12 14:04:15,366] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-05-12 14:04:15,483] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-05-12 14:04:15,483] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-05-12 14:04:15,483] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-05-12 14:04:15,483] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-05-12 14:04:15,483] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-05-12 14:04:15,483] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-05-12 14:04:15,483] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-05-12 14:04:19,670] [DEVICE] CAMERA_0 CONNECTED
+[2023-05-12 14:04:22,450] [DEVICE] CAMERA_1 CONNECTED
+[2023-05-12 14:04:22,528] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-05-12 14:04:22,606] [NORMAL] Device Connected Thread Start
+[2023-05-12 14:04:22,606] [NORMAL] Vision Inspection
+[2023-05-12 14:04:22,606] [DEVICE] MES 연결 완료
+[2023-05-12 14:04:22,622] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-05-12 14:04:22,622] [NORMAL] Save Image Thread Start
+[2023-05-12 14:04:22,622] [NORMAL] Delete Image Thread Start
+[2023-05-12 14:04:27,449] [NORMAL] Start S/W
+[2023-05-12 14:04:27,449] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-05-12 14:04:34,166] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-05-12 14:04:34,307] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-05-12 14:04:34,307] [NORMAL] Initialize The Init Camera
+[2023-05-12 14:04:34,322] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-05-12 14:04:35,103] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:04:35,103] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:00,551] [NORMAL] [Sequence] STEP READY
+[2023-05-12 14:08:01,766] [DEVICE] BCR  OK: L32;940M3L1020;DN8 PE;202304260009
+[2023-05-12 14:08:01,876] [NORMAL] [Sequence] STEP BCR READ
+[2023-05-12 14:08:01,891] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-05-12 14:08:03,679] [NORMAL] [Sequence] STEP WORK START
+[2023-05-12 14:08:07,413] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-05-12 14:08:07,527] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:07,543] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-05-12 14:08:07,559] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-05-12 14:08:07,691] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:07,770] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:07,816] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:07,879] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:07,926] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:07,988] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,035] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,098] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,160] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,212] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,259] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,431] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,571] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,618] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,665] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,728] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,778] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,845] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,907] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:08,970] [NORMAL] Inspection Tack Time : 1355
+[2023-05-12 14:08:08,985] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-05-12 14:08:09,079] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-05-12 14:08:10,693] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-05-12 14:08:10,755] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:10,771] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-05-12 14:08:10,786] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-05-12 14:08:10,833] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:10,880] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:10,911] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:10,943] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:10,989] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,036] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,068] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,099] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,130] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,161] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,208] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,271] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,318] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,349] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,380] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,443] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,489] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,521] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,552] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,583] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:11,630] [NORMAL] Inspection Tack Time : 811
+[2023-05-12 14:08:11,646] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-05-12 14:08:11,728] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-05-12 14:08:13,403] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-05-12 14:08:13,528] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:13,543] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-05-12 14:08:13,559] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-05-12 14:08:13,580] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,611] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,627] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,642] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,658] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,674] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,689] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,705] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,736] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,752] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,767] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,799] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,830] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,892] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,908] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,924] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,939] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:13,955] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:14,002] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-05-12 14:08:14,111] [NORMAL] Inspection Tack Time : 406
+[2023-05-12 14:08:14,127] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-05-12 14:08:15,460] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-05-12 14:08:15,541] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:15,557] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-05-12 14:08:15,573] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-05-12 14:08:15,604] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,651] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,682] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,713] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,744] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,760] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,796] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,827] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,921] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,952] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:15,983] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,046] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,077] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,112] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,128] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,222] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,253] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:16,331] [NORMAL] Inspection Tack Time : 724
+[2023-05-12 14:08:16,347] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-05-12 14:08:16,425] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-05-12 14:08:18,590] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-05-12 14:08:18,653] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:08:18,668] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-05-12 14:08:18,684] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-05-12 14:08:18,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:19,018] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:19,221] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:19,408] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:19,596] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:19,763] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:19,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:20,128] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:20,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:20,425] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:20,612] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:20,784] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:20,925] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:21,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:21,237] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:21,409] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:21,597] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:21,753] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:21,893] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:22,034] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:22,177] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:22,370] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:22,417] [NORMAL] Inspection Tack Time : 3697
+[2023-05-12 14:08:22,448] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-05-12 14:08:22,542] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-05-12 14:08:25,239] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-05-12 14:08:25,318] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:08:25,333] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-05-12 14:08:25,349] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-05-12 14:08:25,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,568] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,630] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,713] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,775] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,838] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:25,963] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,025] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,088] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,181] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,384] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,447] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,588] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,650] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,721] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,784] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,862] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,928] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-05-12 14:08:26,959] [NORMAL] Inspection Tack Time : 1591
+[2023-05-12 14:08:27,006] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-05-12 14:08:27,115] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-05-12 14:08:27,131] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-05-12 14:08:30,300] [NORMAL] [Sequence] STEP READY POS
+[2023-05-12 14:08:30,347] [NORMAL] [Sequence] STEP END
+[2023-05-12 14:08:30,362] [NORMAL] [Sequence] STEP READY
+[2023-05-12 14:08:46,161] [DEVICE] BCR  OK: L32;940M3L1020;DN8 PE;202304260009
+[2023-05-12 14:08:46,227] [NORMAL] [Sequence] STEP BCR READ
+[2023-05-12 14:08:46,248] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-05-12 14:08:47,302] [NORMAL] [Sequence] STEP WORK START
+[2023-05-12 14:08:51,021] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-05-12 14:08:51,193] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:51,209] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-05-12 14:08:51,224] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-05-12 14:08:51,396] [NORMAL] Inspection Tack Time : 173
+[2023-05-12 14:08:51,443] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-05-12 14:08:51,537] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-05-12 14:08:53,203] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-05-12 14:08:53,249] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:53,265] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-05-12 14:08:53,281] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-05-12 14:08:53,374] [NORMAL] Inspection Tack Time : 93
+[2023-05-12 14:08:53,421] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-05-12 14:08:53,499] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-05-12 14:08:55,210] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-05-12 14:08:55,418] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:55,434] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-05-12 14:08:55,449] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-05-12 14:08:55,496] [NORMAL] Inspection Tack Time : 54
+[2023-05-12 14:08:55,528] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-05-12 14:08:55,606] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-05-12 14:08:56,983] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-05-12 14:08:57,269] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:08:57,284] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-05-12 14:08:57,300] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-05-12 14:08:57,362] [NORMAL] Inspection Tack Time : 62
+[2023-05-12 14:08:57,394] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-05-12 14:08:57,476] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-05-12 14:08:59,561] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-05-12 14:08:59,639] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:08:59,655] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-05-12 14:08:59,670] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-05-12 14:09:00,065] [NORMAL] Inspection Tack Time : 392
+[2023-05-12 14:09:00,115] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-05-12 14:09:00,193] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-05-12 14:09:02,858] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-05-12 14:09:03,030] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:09:03,046] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-05-12 14:09:03,061] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-05-12 14:09:03,249] [NORMAL] Inspection Tack Time : 193
+[2023-05-12 14:09:03,296] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-05-12 14:09:03,425] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-05-12 14:09:03,440] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-05-12 14:09:06,560] [NORMAL] [Sequence] STEP READY POS
+[2023-05-12 14:09:06,612] [NORMAL] [Sequence] STEP END
+[2023-05-12 14:09:06,628] [NORMAL] [Sequence] STEP READY
+[2023-05-12 14:09:21,192] [NORMAL] [Sequence] STEP READY
+[2023-05-12 14:09:22,931] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-05-12 14:09:23,801] [NORMAL] [Sequence] STEP BCR READ
+[2023-05-12 14:09:23,816] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-05-12 14:09:24,742] [NORMAL] [Sequence] STEP WORK START
+[2023-05-12 14:09:28,529] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-05-12 14:09:28,794] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:09:28,810] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-05-12 14:09:28,830] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-05-12 14:09:29,003] [NORMAL] Inspection Tack Time : 183
+[2023-05-12 14:09:29,050] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-05-12 14:09:29,128] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-05-12 14:09:30,790] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-05-12 14:09:30,853] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:09:30,868] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-05-12 14:09:30,884] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-05-12 14:09:30,978] [NORMAL] Inspection Tack Time : 91
+[2023-05-12 14:09:31,009] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-05-12 14:09:31,118] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-05-12 14:09:32,804] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-05-12 14:09:33,007] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:09:33,022] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-05-12 14:09:33,038] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-05-12 14:09:33,069] [NORMAL] Inspection Tack Time : 35
+[2023-05-12 14:09:33,116] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-05-12 14:09:33,228] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-05-12 14:09:34,512] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-05-12 14:09:34,559] [NORMAL] Grab Success : 1-Cam
+[2023-05-12 14:09:34,575] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-05-12 14:09:34,595] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-05-12 14:09:34,677] [NORMAL] Inspection Tack Time : 68
+[2023-05-12 14:09:34,708] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-05-12 14:09:34,802] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-05-12 14:09:36,902] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-05-12 14:09:37,027] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:09:37,043] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-05-12 14:09:37,059] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-05-12 14:09:37,387] [NORMAL] Inspection Tack Time : 335
+[2023-05-12 14:09:37,465] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-05-12 14:09:37,543] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-05-12 14:09:40,242] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-05-12 14:09:40,304] [NORMAL] Grab Success : 2-Cam
+[2023-05-12 14:09:40,320] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-05-12 14:09:40,335] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-05-12 14:09:40,512] [NORMAL] Inspection Tack Time : 187
+[2023-05-12 14:09:40,605] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-05-12 14:09:40,668] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-05-12 14:09:40,683] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-05-12 14:09:43,809] [NORMAL] [Sequence] STEP READY POS
+[2023-05-12 14:09:43,856] [NORMAL] [Sequence] STEP END
+[2023-05-12 14:09:43,871] [NORMAL] [Sequence] STEP READY

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<PropertySaves xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>SaveImages</NAME>
+  <UseSaveOK>true</UseSaveOK>
+  <UseSaveNG>true</UseSaveNG>
+</PropertySaves>

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<CPropertyParam xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ROIs />
+  <SpecAreas />
+  <SpecDistance />
+  <NAME>Connector_Inspection-1</NAME>
+  <CConnectorParm_Line1>
+    <PidutialX>0</PidutialX>
+    <PidutialY>0</PidutialY>
+    <Relative_Coordinates>false</Relative_Coordinates>
+  </CConnectorParm_Line1>
+  <CConnectorParm_Line2>
+    <PidutialX>0</PidutialX>
+    <PidutialY>0</PidutialY>
+    <Relative_Coordinates>false</Relative_Coordinates>
+  </CConnectorParm_Line2>
+  <CConnectorParm_Mean>
+    <PidutialX>0</PidutialX>
+    <PidutialY>0</PidutialY>
+    <Relative_Coordinates>false</Relative_Coordinates>
+  </CConnectorParm_Mean>
+  <Master_T>0</Master_T>
+  <CenterX>0</CenterX>
+  <CenterY>0</CenterY>
+  <SpecSize>10</SpecSize>
+  <ScalarGv>200</ScalarGv>
+  <UseUpptoBottom>true</UseUpptoBottom>
+</CPropertyParam>

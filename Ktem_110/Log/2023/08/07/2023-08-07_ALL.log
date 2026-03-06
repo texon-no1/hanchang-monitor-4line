@@ -1,0 +1,63 @@
+[2023-08-07 17:32:17,351] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-07 17:32:17,351] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-07 17:32:17,359] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-07 17:32:17,359] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-07 17:32:17,359] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-07 17:32:17,359] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-07 17:32:17,578] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-07 17:32:17,578] [NORMAL] Initialize the Config
+[2023-08-07 17:32:17,579] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-07 17:32:17,597] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-07 17:32:17,597] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-07 17:32:17,687] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-07 17:32:17,687] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-07 17:32:17,688] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-07 17:32:17,688] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-07 17:32:17,688] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-07 17:32:17,688] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-07 17:32:17,688] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-07 17:32:17,688] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-07 17:32:17,688] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-07 17:32:18,132] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-08-07 17:32:18,132] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-08-07 17:32:18,132] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-08-07 17:32:18,132] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-08-07 17:32:18,132] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-08-07 17:32:18,132] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-08-07 17:32:18,250] [DEVICE] CAMERA_0 CONNECTED
+[2023-08-07 17:32:18,595] [DEVICE] CAMERA_1 CONNECTED
+[2023-08-07 17:32:18,614] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-07 17:32:18,615] [DEVICE] MES 연결 완료
+[2023-08-07 17:32:18,617] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-07 17:32:18,619] [NORMAL] Vision Inspection
+[2023-08-07 17:32:18,620] [NORMAL] Save Image Thread Start
+[2023-08-07 17:32:20,518] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-07 17:32:20,524] [NORMAL] Initialize The Init Camera
+[2023-08-07 17:32:20,529] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-08-07 17:32:26,559] [NORMAL] [FormAutoMain][ChangeOP] 운전 준비
+[2023-08-07 17:32:26,855] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-07 17:32:27,238] [NORMAL] [FormAutoMain][ChangeOP] 작업 시작
+[2023-08-07 17:32:27,591] [NORMAL] [FormAutoMain][ChangeOP] 작업 정지
+[2023-08-07 17:32:28,207] [NORMAL] [FormAutoMain][ChangeOP] 운전 준비
+[2023-08-07 17:32:31,022] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-07 17:32:32,148] [NORMAL] [FormAutoMain][ChangeOP] 작업 시작
+[2023-08-07 17:32:34,335] [NORMAL] [FormAutoMain][ChangeOP] 작업 정지
+[2023-08-07 17:32:37,011] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-07 17:32:39,140] [NORMAL] [{0}] ==> {1}NOTICE비밀번호가 일치하지 않습니다
+[2023-08-07 17:32:46,952] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-07 17:32:50,821] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-07 17:33:08,982] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-07 17:33:20,963] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-07 17:33:21,754] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-08-07 17:33:21,782] [DEVICE] CAMERA_0 TRIGGER MODE SET ERROR
+[2023-08-07 17:33:21,783] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-07 17:33:21,783] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-08-07 17:33:21,783] [DEVICE] CAMERA_1 TRIGGER MODE SET ERROR
+[2023-08-07 17:33:21,783] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-08-07 17:33:21,783] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect

@@ -1,0 +1,56 @@
+[2023-04-07 08:41:54,770] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:41:54,906] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:50:14,426] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:50:14,582] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:55:13,002] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:55:13,148] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:57:21,083] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 08:57:21,254] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-07 09:00:12,631] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection0 <= _rowRange.start && _rowRange.start <= _rowRange.end && _rowRange.end <= m.rows   위치: OpenCvSharp.NativeMethods.core_Mat_subMat1(IntPtr self, Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd, IntPtr& returnValue)
+   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 843
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\4. Sequence\CSeqVision.cs:줄 1314
+[2023-04-07 09:21:19,060] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,105] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,105] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,390] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,390] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,443] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,450] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,452] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:21:19,488] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:22:29,919] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:22:29,969] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:22:29,970] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:22:29,991] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:22:29,997] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 09:22:30,012] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-04-07 13:32:45,598] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:32:49,591] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:32:55,587] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:32:55,646] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:06,392] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormSetting_lluminationbtnConnection_Click시스템에 부착된 장치가 작동하지 않습니다.
+
+[2023-04-07 13:33:07,133] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:07,169] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:18,209] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:18,222] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:18,227] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:21,999] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:21,999] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:22,061] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:22,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:22,122] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400Write포트가 닫혀 있습니다.
+[2023-04-07 13:33:22,134] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:22,186] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:23,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:28,196] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:33,198] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-04-07 13:33:57,458] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'

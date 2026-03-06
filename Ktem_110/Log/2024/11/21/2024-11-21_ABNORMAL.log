@@ -1,0 +1,986 @@
+[2024-11-21 10:19:49,509] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:19:49,638] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:19:50,797] [ABNORMAL] Cam{0} - Disconnted0
+[2024-11-21 10:19:50,798] [ABNORMAL] Cam{0} - Disconnted1
+[2024-11-21 10:19:54,660] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:19:54,660] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:19:54,770] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:19:54,877] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:19:59,662] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:19:59,662] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:19:59,774] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:19:59,882] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:04,664] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:04,664] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:04,774] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:04,882] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:09,669] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:09,669] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:09,780] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:09,892] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:14,678] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:14,678] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:14,788] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:14,896] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:19,684] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:19,684] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:19,793] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:19,903] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:24,689] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:24,689] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:24,800] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:24,908] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:28,530] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,586] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,586] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,648] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,648] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,710] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,710] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,772] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,772] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,895] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,895] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,958] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:28,958] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,019] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,019] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,082] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,082] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,143] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,143] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,206] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,206] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightWriteÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,267] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}H_LightOffÆ÷Æ®°¡ ´ÝÇô ÀÖ½À´Ï´Ù.
+[2024-11-21 10:20:29,703] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:29,703] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:29,813] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:29,924] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:34,705] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:34,705] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:34,817] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:34,927] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:39,720] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:39,720] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:39,830] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:39,939] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:44,727] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:44,727] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:44,839] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:44,947] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:49,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:49,741] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:49,849] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:49,959] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:54,744] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:54,744] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:54,852] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:54,963] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:59,747] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:59,747] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:20:59,857] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:20:59,967] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:04,750] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:04,750] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:04,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:04,978] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:09,757] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:09,757] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:09,869] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:09,979] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:14,766] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:14,766] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:14,877] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:14,985] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:19,775] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:19,775] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:19,886] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:19,995] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:24,782] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:24,782] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:24,890] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:25,001] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:29,793] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:29,793] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:29,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:30,014] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:34,799] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:34,799] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:34,910] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:35,019] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:39,803] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:39,803] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:39,913] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:40,021] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:44,815] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:44,815] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:44,927] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:45,035] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:49,821] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:49,821] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:49,931] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:50,041] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:54,824] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:54,824] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:54,936] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:55,044] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:21:59,826] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:59,826] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:21:59,936] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:00,045] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:04,836] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:04,836] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:04,956] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:05,055] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:09,850] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:09,850] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:09,962] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:10,071] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:14,857] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:14,857] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:14,967] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:15,077] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:19,868] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:19,868] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:19,976] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:20,086] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:24,876] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:24,876] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:24,987] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:25,096] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:29,885] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:29,885] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:29,996] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:30,106] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:34,900] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:34,900] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:35,012] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:35,121] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:39,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:39,914] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:40,024] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:40,133] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:44,921] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:44,921] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:45,032] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:45,142] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:49,940] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:49,940] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:50,056] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:50,164] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:54,944] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:54,944] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:55,053] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:55,161] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:22:59,959] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:22:59,959] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:00,070] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:00,180] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:04,962] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:04,962] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:05,074] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:05,182] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:09,970] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:09,970] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:10,080] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:10,187] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:14,986] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:14,986] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:15,098] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:15,207] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:19,989] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:19,989] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:20,099] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:20,208] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:24,996] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:24,996] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:25,106] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:25,216] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:30,005] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:30,005] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:30,117] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:30,224] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:35,018] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:35,018] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:35,130] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:35,238] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:40,031] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:40,031] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:40,142] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:40,251] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:45,039] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:45,039] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:45,152] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:45,261] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:50,054] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:50,054] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:50,164] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:50,275] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:55,063] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:55,063] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:23:55,175] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:23:55,282] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:00,075] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:00,075] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:00,185] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:00,293] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:05,087] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:05,087] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:05,198] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:05,307] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:10,096] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:10,096] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:10,207] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:10,315] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:15,101] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:15,101] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:15,213] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:15,322] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:20,107] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:20,107] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:20,215] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:20,325] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:25,120] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:25,120] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:25,229] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:25,338] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:30,120] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:30,120] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:30,232] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:30,341] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:35,127] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:35,127] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:35,238] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:35,347] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:40,131] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:40,131] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:40,243] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:40,359] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:45,135] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:45,135] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:45,245] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:45,354] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:50,144] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:50,144] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:50,254] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:50,365] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:55,150] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:55,150] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:24:55,262] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:24:55,371] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:00,165] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:00,165] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:00,275] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:00,384] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:05,178] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:05,178] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:05,292] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:05,414] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:10,179] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:10,179] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:10,290] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:10,399] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:15,189] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:15,189] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:15,300] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:15,408] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:20,197] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:20,197] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:20,305] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:20,412] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:25,204] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:25,204] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:25,314] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:25,423] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:30,209] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:30,209] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:30,319] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:30,428] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:35,221] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:35,221] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:35,330] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:35,439] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:40,233] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:40,233] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:40,344] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:40,450] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:45,245] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:45,245] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:45,357] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:45,465] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:50,257] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:50,257] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:50,369] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:50,478] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:55,270] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:55,270] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:25:55,382] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:25:55,490] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:00,282] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:00,282] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:00,392] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:00,503] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:05,289] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:05,289] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:05,401] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:05,511] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:10,300] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:10,300] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:10,409] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:10,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:15,303] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:15,303] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:15,414] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:15,525] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:20,305] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:20,305] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:20,415] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:20,523] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:25,310] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:25,310] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:25,421] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:25,530] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:30,325] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:30,325] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:30,436] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:30,545] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:35,327] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:35,327] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:35,437] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:35,547] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:40,342] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:40,342] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:40,453] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:40,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:45,357] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:45,357] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:45,469] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:45,578] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:50,369] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:50,369] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:50,481] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:50,590] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:55,374] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:55,374] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:26:55,487] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:26:55,594] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:00,389] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:00,389] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:00,502] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:00,616] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:05,405] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:05,405] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:05,515] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:05,626] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,148] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,151] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,153] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,158] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,159] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,184] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,185] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,189] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,190] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:08,191] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2024-11-21 10:27:10,418] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:10,418] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:10,529] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:10,639] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:15,422] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:15,422] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:15,534] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:15,643] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:20,434] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:20,434] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:20,546] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:20,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:25,450] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:25,450] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:25,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:25,669] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:30,454] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:30,454] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:30,564] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:30,675] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:35,460] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:35,460] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:35,569] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:35,680] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:40,449] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2024-11-21 10:27:40,456] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2024-11-21 10:27:40,461] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:40,461] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:40,572] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:40,681] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:45,465] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:45,465] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:45,576] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:45,684] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:50,480] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:50,480] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:50,594] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:50,701] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:55,493] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:55,493] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:27:55,604] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:27:55,712] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:00,500] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:00,500] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:00,610] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:00,719] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:05,511] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:05,511] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:05,622] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:05,731] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:10,514] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:10,514] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:10,625] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:10,734] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:15,525] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:15,525] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:15,634] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:15,744] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:20,540] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:20,540] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:20,650] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:20,759] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:25,543] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:25,543] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:25,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:25,765] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:30,556] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:30,556] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:30,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:30,775] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:35,567] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:35,567] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:35,679] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:35,786] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:40,576] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:40,576] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:40,687] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:40,793] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:45,589] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:45,589] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:45,701] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:45,810] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:50,593] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:50,593] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:50,703] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:50,812] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:55,604] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:55,604] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:28:55,714] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:28:55,822] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:00,614] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:00,614] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:00,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:00,834] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:05,622] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:05,622] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:05,732] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:05,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:10,636] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:10,636] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:10,745] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:10,854] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:15,651] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:15,651] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:15,761] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:15,869] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:20,657] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:20,657] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:20,770] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:20,878] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:25,658] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:25,658] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:25,768] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:25,876] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:30,666] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:30,666] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:30,777] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:30,889] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:31,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2024-11-21 10:29:31,012] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2024-11-21 10:29:35,673] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:35,673] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:35,782] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:35,892] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:40,688] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:40,688] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:40,797] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:40,907] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:45,703] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:45,703] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:45,812] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:45,921] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:50,715] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:50,715] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:50,824] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:50,933] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:55,715] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:55,715] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:29:55,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:29:55,937] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:00,727] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:00,727] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:00,836] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:00,945] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:05,730] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:05,730] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:05,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:05,948] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:10,740] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:10,740] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:10,850] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:10,961] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:15,742] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:15,742] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:15,851] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:15,961] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:20,748] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:20,748] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:20,858] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:20,969] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:25,763] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:25,763] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:25,873] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:25,981] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:30,776] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:30,776] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:30,887] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:30,997] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:35,791] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:35,791] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:35,901] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:36,012] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:40,802] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:40,802] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:40,911] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:41,020] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:45,814] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:45,814] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:45,923] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:46,033] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:50,824] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:50,824] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:50,935] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:51,044] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:55,829] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:55,829] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:30:55,938] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:30:56,046] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:00,830] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:00,830] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:00,939] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:01,049] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:02,103] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2024-11-21 10:31:02,109] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2024-11-21 10:31:05,844] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:05,844] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:05,954] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:06,062] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:10,849] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:10,849] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:10,959] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:11,067] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:15,858] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:15,858] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:15,967] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:16,076] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:20,867] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:20,867] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:20,977] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:21,087] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:25,873] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:25,873] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:25,983] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:26,093] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:30,883] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:30,883] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:30,993] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:31,102] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:35,885] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:35,885] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:35,996] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:36,114] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:40,895] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:40,895] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2024-11-21 10:31:41,005] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2024-11-21 10:31:41,116] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR

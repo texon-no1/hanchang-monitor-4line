@@ -1,0 +1,84 @@
+[2023-04-20 09:53:35,341] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-04-20 09:53:36,873] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-20 09:53:37,976] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-20 09:53:38,202] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-20 09:53:38,213] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-20 09:53:39,312] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-20 09:53:39,314] [DEVICE] Disconnected : Light 1
+[2023-04-20 09:53:39,316] [NORMAL] [Faile] Not Open DIO
+[2023-04-20 09:53:40,330] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-20 09:56:16,893] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-20 09:56:16,902] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-20 09:56:16,902] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-20 09:56:16,893] [NORMAL] VERSION : 1.0.3 - 2023.04.05
+[2023-04-20 09:56:16,902] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-20 09:56:16,903] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-20 09:56:17,174] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-20 09:56:17,175] [NORMAL] Initialize the Config
+[2023-04-20 09:56:17,175] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-20 09:56:17,190] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-04-20 09:56:17,190] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-04-20 09:56:17,191] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-04-20 09:56:17,191] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-04-20 09:56:17,191] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-04-20 09:56:17,191] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-04-20 09:56:17,191] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-04-20 09:56:17,191] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-04-20 09:56:20,576] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-20 09:56:23,030] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-20 09:56:23,031] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-20 09:56:23,033] [NORMAL] Device Connected Thread Start
+[2023-04-20 09:56:23,033] [NORMAL] Vision Inspection
+[2023-04-20 09:56:23,035] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-20 09:56:23,036] [NORMAL] Save Image Thread Start
+[2023-04-20 09:56:23,036] [NORMAL] Delete Image Thread Start
+[2023-04-20 09:56:24,043] [NORMAL] Start S/W
+[2023-04-20 09:56:24,048] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-20 09:56:25,038] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-20 09:56:25,129] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-20 09:56:25,134] [NORMAL] Initialize The Init Camera
+[2023-04-20 09:56:25,146] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-20 09:56:25,470] [NORMAL] Grab Success : 1-Cam
+[2023-04-20 09:56:25,470] [NORMAL] Grab Success : 2-Cam
+[2023-04-20 09:59:51,559] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-04-20 09:59:53,121] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-20 09:59:54,277] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-20 09:59:54,277] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-04-20 09:59:55,480] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-04-20 09:59:55,496] [DEVICE] Disconnected : Light 1
+[2023-04-20 09:59:55,496] [NORMAL] [Faile] Not Open DIO
+[2023-04-20 09:59:56,253] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-20 09:59:56,410] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-04-20 10:02:07,769] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-04-20 10:02:07,777] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-04-20 10:02:07,777] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-04-20 10:02:07,770] [NORMAL] VERSION : 1.0.3 - 2023.04.05
+[2023-04-20 10:02:07,778] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-04-20 10:02:07,778] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-04-20 10:02:08,062] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-04-20 10:02:08,063] [NORMAL] Initialize the Config
+[2023-04-20 10:02:08,063] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-04-20 10:02:08,077] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-04-20 10:02:08,077] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-04-20 10:02:08,077] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-04-20 10:02:08,077] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-04-20 10:02:08,077] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-04-20 10:02:08,078] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-04-20 10:02:08,078] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-04-20 10:02:08,078] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-04-20 10:02:11,690] [DEVICE] CAMERA_0 CONNECTED
+[2023-04-20 10:02:14,185] [DEVICE] CAMERA_1 CONNECTED
+[2023-04-20 10:02:14,185] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-04-20 10:02:14,188] [NORMAL] Device Connected Thread Start
+[2023-04-20 10:02:14,188] [NORMAL] Vision Inspection
+[2023-04-20 10:02:14,189] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-04-20 10:02:14,190] [NORMAL] Save Image Thread Start
+[2023-04-20 10:02:14,190] [NORMAL] Delete Image Thread Start
+[2023-04-20 10:02:15,128] [NORMAL] Start S/W
+[2023-04-20 10:02:15,129] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-04-20 10:02:16,099] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-04-20 10:02:16,185] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-04-20 10:02:16,190] [NORMAL] Initialize The Init Camera
+[2023-04-20 10:02:16,208] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-04-20 10:02:16,540] [NORMAL] Grab Success : 2-Cam
+[2023-04-20 10:02:16,540] [NORMAL] Grab Success : 1-Cam

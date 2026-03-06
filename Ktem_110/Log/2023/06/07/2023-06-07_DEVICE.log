@@ -1,0 +1,12 @@
+[2023-06-07 09:29:31,915] [DEVICE] Disconnected : Light 1
+[2023-06-07 09:29:32,159] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-06-07 09:33:58,356] [DEVICE] CAMERA_0 CONNECTED
+[2023-06-07 09:34:00,948] [DEVICE] CAMERA_1 CONNECTED
+[2023-06-07 09:34:00,968] [DEVICE] MES 연결 완료
+[2023-06-07 09:34:13,941] [DEVICE] Disconnected : Light 1
+[2023-06-07 09:34:14,141] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-06-07 09:35:05,691] [DEVICE] CAMERA_0 CONNECTED
+[2023-06-07 09:35:08,280] [DEVICE] CAMERA_1 CONNECTED
+[2023-06-07 09:35:08,300] [DEVICE] MES 연결 완료

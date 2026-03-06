@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<CDevice xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <CAMERA_COUNT>2</CAMERA_COUNT>
+  <PLC_IP>192.168.1.12</PLC_IP>
+  <PLC_PORT>2000</PLC_PORT>
+  <LIGHT_COUNT>1</LIGHT_COUNT>
+  <MES_IP>192.168.150.200</MES_IP>
+  <MES_PORT>5000</MES_PORT>
+</CDevice>

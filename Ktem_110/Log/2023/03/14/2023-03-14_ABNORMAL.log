@@ -1,0 +1,621 @@
+[2023-03-14 08:40:43,278] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 08:40:43,419] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 08:53:54,743] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:53:54,805] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:56:27,018] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-14 08:56:27,025] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeachingVision'
+[2023-03-14 08:58:13,100] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:58:13,163] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:58:18,349] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 08:58:18,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:01:35,075] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:01:35,244] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:02:13,365] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:02:13,427] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:02:32,755] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:02:32,802] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:13,879] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:13,941] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:23,828] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:23,841] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:23,873] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 856
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:06:29,207] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:29,254] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:31,875] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:31,906] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:31,921] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 856
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:06:38,423] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,501] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,532] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,548] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,564] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:06:38,579] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:38,595] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:06:38,610] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 841
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:07:57,381] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:12:02,329] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:02,376] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:07,562] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:07,609] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:12,873] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:12,920] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:18,341] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:18,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,261] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,292] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,323] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,339] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:12:25,370] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:12:25,370] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CUtilCreateDirectory경로에 잘못된 문자가 있습니다.
+[2023-03-14 09:12:25,401] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection경로에 잘못된 문자가 있습니다.   위치: System.IO.Path.NewNormalizePath(String path, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.NormalizePath(String path, Boolean fullCheck, Int32 maxPathLength, Boolean expandShortPaths)
+   위치: System.IO.Path.GetFullPathInternal(String path)
+   위치: System.IO.DirectoryInfo.Init(String path, Boolean checkHost)
+   위치: KtemVisionSystem.CUtil.GetPathORG(String strLotID, String strRecipeName) 파일 C:\Vision\Program\Program\2. Common\CUtil.cs:줄 676
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 841
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Vision\Program\Program\4. Sequence\CSeqVision.cs:줄 172
+[2023-03-14 09:13:15,820] [ABNORMAL] Cam{0} - Disconnted0
+[2023-03-14 09:13:15,820] [ABNORMAL] Cam{0} - Disconnted1
+[2023-03-14 09:13:17,647] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:13:17,647] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:14:21,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-03-14 09:14:22,280] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-03-14 09:14:25,640] [ABNORMAL] Cam{0} - Disconnted0
+[2023-03-14 09:14:25,642] [ABNORMAL] Cam{0} - Disconnted1
+[2023-03-14 09:14:27,330] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:14:27,330] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:14:27,536] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionConnectCAMERA DEVICE ERROR
+[2023-03-14 09:14:32,333] [ABNORMAL] [FAILED] {0}/{1}   Can't Find the CamreaCCameraHikVisionConnectionCheck
+[2023-03-14 09:16:54,543] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:16:54,606] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:00,417] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:00,464] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:05,447] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:05,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:11,086] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:11,133] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,647] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,679] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,726] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,741] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:17,757] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:17:54,540] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:17:54,665] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:21:47,120] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:21:47,135] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:23:03,576] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:03,623] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:08,778] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:08,809] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:13,839] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:13,871] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:19,479] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:19,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:23:26,446] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:25:23,461] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:25:23,695] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:26:46,350] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:46,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:51,536] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:51,583] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:56,457] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:26:56,504] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:01,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:01,893] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,720] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,766] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:27:08,829] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:28:54,860] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 09:51:48,208] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:48,271] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:53,738] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:53,785] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:58,769] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:51:58,815] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:04,423] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:04,470] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,062] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,109] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,141] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,156] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,172] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:11,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:47,127] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:52:47,174] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:23,450] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:23,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:33,205] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection개체 참조가 개체의 인스턴스로 설정되지 않았습니다.   위치: KtemVisionSystem.InspResultArgs..ctor(Bitmap imageResult, Int32 Index, Double TackTime, RESULT result)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:53:38,297] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:53:38,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:05,348] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:05,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:11,956] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,003] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,018] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,034] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,065] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:54:12,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:55:40,678] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:55:40,756] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:22,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:22,448] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:31,841] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:31,903] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:31,950] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:56:37,261] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:37,308] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:37,324] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:56:44,166] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,275] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,291] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:56:44,322] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:47,803] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:47,865] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:53,051] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:53,114] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:53,129] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:57:57,990] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:57:58,040] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:03,934] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:58:09,354] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:09,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:20,666] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspection매개 변수가 잘못되었습니다.   위치: System.Drawing.Image.Clone()
+   위치: KtemVisionSystem.CSeqVision.ImageCrop(Bitmap ImageDisplay, CGrabBuffer GrabBuffer)
+   위치: KtemVisionSystem.CSeqVision.SendQueueImage(Graphics g, Bitmap ImageDisplay, RESULT Result, CGrabBuffer GrabBuffer, String strLotID)
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer)
+[2023-03-14 09:58:27,320] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,367] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,445] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:27,461] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:53,596] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:58:53,659] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:08,187] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:08,233] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:15,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:15,557] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:21,087] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:21,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,710] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,773] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,835] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:27,882] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:28,039] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 09:59:28,070] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:11:53,963] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 10:11:54,198] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 10:18:50,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:50,196] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:55,383] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:18:55,429] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:00,460] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:00,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:05,916] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:05,964] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,637] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,684] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,730] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,730] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,762] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:12,777] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:37,031] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:37,078] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:42,202] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:42,249] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:47,513] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:47,560] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:53,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:53,199] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,791] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,838] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,885] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,901] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 10:19:59,916] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 14:30:56,031] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:35:21,135] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:22,154] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:23,187] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:24,262] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:25,275] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:26,290] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:27,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:28,319] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:29,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:30,347] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:31,366] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:32,379] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:33,395] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:34,452] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:35,475] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:36,492] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:37,508] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:38,554] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:39,570] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:40,648] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:41,694] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:42,757] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:43,788] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:44,803] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:45,850] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:46,854] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:47,868] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:48,899] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:49,945] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:50,961] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:51,992] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:53,054] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:54,068] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:55,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:56,155] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:57,158] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:58,174] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:35:59,216] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:00,227] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:01,242] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:02,289] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:36:03,304] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:19,731] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 14:37:50,978] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:52,000] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:53,015] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:54,047] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:55,062] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:56,076] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:57,091] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:58,106] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:37:59,121] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:00,136] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:01,156] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:02,171] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:03,185] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:04,203] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:05,219] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:06,256] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:07,313] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:08,333] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:09,353] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:10,369] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:11,418] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:12,432] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:13,448] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:14,484] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:15,499] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:16,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:17,535] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:18,549] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:19,577] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:20,594] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:21,638] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:22,655] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:23,674] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:24,713] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:25,727] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:25,859] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived스레드 종료 또는 응용 프로그램 요청 때문에 I/O 작업이 취소되었습니다.
+
+[2023-03-14 14:38:26,875] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:27,897] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:28,914] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:29,930] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:30,963] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:31,977] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:33,005] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:34,026] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:35,041] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:36,056] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:37,073] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:38,108] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:39,125] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:40,141] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:41,162] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:42,177] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:43,200] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:44,220] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:45,240] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:46,254] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:47,274] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:48,288] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:49,326] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:50,356] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:51,396] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:52,413] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:53,434] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:54,471] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:55,487] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:56,536] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:57,561] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:58,583] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:38:59,599] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:00,634] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:01,692] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:02,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:03,778] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:04,815] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:05,838] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:06,851] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:07,887] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:08,901] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:09,917] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:10,931] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:11,946] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:12,961] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:14,032] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:15,060] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:16,098] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:17,113] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:18,150] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:19,164] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:20,194] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:21,214] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:22,248] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:23,309] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:24,351] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:25,406] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:26,427] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:27,467] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:28,485] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:29,503] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:30,519] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:31,533] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:32,570] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:33,589] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:34,605] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:35,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:36,643] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:39:37,682] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:28,601] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:29,619] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:30,637] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:31,653] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:32,682] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:33,703] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:34,722] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:35,736] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:36,768] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:37,783] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:38,799] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:39,823] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:40,840] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:41,881] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:42,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:43,949] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:44,974] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:45,993] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:47,012] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:48,028] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:49,054] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:50,092] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:51,108] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:52,123] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:53,144] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:54,161] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:55,202] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:56,218] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:57,239] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:58,259] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:40:59,279] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:00,316] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:01,327] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:02,389] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:03,435] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:04,451] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:05,460] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:06,507] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:07,538] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:08,569] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:09,663] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:10,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:11,740] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:12,756] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:13,818] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:14,833] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:15,880] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:16,942] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:17,957] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:19,020] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:20,051] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:21,082] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:22,113] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:23,144] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:24,159] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:25,190] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:26,237] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:27,252] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:28,314] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:29,361] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 14:41:30,064] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived스레드 종료 또는 응용 프로그램 요청 때문에 I/O 작업이 취소되었습니다.
+
+[2023-03-14 14:41:30,080] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived포트가 닫혀 있습니다.
+[2023-03-14 14:41:30,845] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:41:30,970] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:50:24,150] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 14:50:24,242] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 15:03:19,544] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 15:03:19,724] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:26:45,936] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:26:45,998] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:36:53,922] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:02,295] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:15,651] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:21,478] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400AllOff포트가 닫혀 있습니다.
+[2023-03-14 16:37:38,255] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:39,270] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:40,301] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:41,379] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:42,395] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CLightControler_KVP400M_Sp_DataReceived작업 시간을 초과했습니다.
+[2023-03-14 16:37:48,784] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:37:49,018] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-14 16:51:49,157] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:49,211] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:54,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:54,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:59,472] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:51:59,522] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:05,180] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:05,230] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,850] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,899] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,936] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,954] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,973] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:52:11,996] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:49,223] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:49,280] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:54,297] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:54,345] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:59,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:55:59,447] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:05,135] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:05,183] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,734] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,778] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,800] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,814] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,829] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:56:11,844] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:20,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:20,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:25,266] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:25,314] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:30,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:30,440] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:36,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:36,131] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,775] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,798] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,813] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,828] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 16:59:42,844] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:32,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:32,106] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:37,152] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:37,206] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:42,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:47,639] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:47,701] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,230] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,271] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,299] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,316] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:11:54,347] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:32,700] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:32,752] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:37,883] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:37,927] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:42,992] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:43,039] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:48,722] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:48,771] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,323] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,373] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,427] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:12:55,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:47,001] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:47,093] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:52,181] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:52,247] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:57,283] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:13:57,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:02,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:02,788] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,308] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,358] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,380] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:09,426] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:36,538] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:36,651] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:41,685] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:41,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:46,792] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:46,842] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:52,530] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:52,582] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,104] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,146] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,169] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,208] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:14:59,227] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:44,294] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:44,360] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:49,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:49,411] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:54,474] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:54,521] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:59,848] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:17:59,906] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,444] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,486] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,512] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,532] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,549] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:18:06,565] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:12,069] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:12,123] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:17,461] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:17,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:22,563] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:22,608] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:28,301] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:28,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,172] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,216] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,239] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,253] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,269] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-14 17:22:35,284] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list

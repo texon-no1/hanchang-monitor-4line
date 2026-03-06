@@ -1,0 +1,8 @@
+[2023-08-16 09:21:37,510] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-16 10:55:55,709] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-16 14:33:16,407] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-16 14:44:27,412] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index

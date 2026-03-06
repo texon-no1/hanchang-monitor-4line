@@ -1,0 +1,490 @@
+[2023-03-12 11:26:35,425] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 11:26:35,425] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 11:26:35,425] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 11:26:35,425] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 11:26:35,425] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 11:26:35,425] [NORMAL] VERSION : 1.0.2 - 2023/02/07 /*20:00*/
+[2023-03-12 11:26:36,660] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 11:26:36,660] [NORMAL] Initialize the Config
+[2023-03-12 11:26:36,660] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 11:26:40,424] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 11:26:41,736] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 11:26:41,736] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 11:26:41,783] [NORMAL] Device Connected Thread Start
+[2023-03-12 11:26:41,783] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 11:26:41,830] [NORMAL] Vision Inspection
+[2023-03-12 11:26:41,830] [NORMAL] Delete Image Thread Start
+[2023-03-12 11:26:41,830] [NORMAL] Save Image Thread Start
+[2023-03-12 11:26:42,314] [NORMAL] Start S/W
+[2023-03-12 11:26:42,314] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 11:26:45,314] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 11:26:45,392] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 11:26:45,407] [NORMAL] Initialize The Init Camera
+[2023-03-12 11:26:46,751] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 11:26:46,876] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 11:26:47,001] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:26:47,001] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 11:26:51,265] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-12 11:26:56,139] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:27:04,950] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:27:05,122] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:27:09,574] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:27:11,011] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:27:11,183] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:27:11,198] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:27:12,386] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:27:12,401] [DEVICE] Disconnected : Light 1
+[2023-03-12 11:27:12,401] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 11:27:13,338] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:28:59,896] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 11:28:59,905] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 11:28:59,905] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 11:28:59,905] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 11:28:59,896] [NORMAL] VERSION : 1.0.1 - 2023/03/12 /*11:00*/
+[2023-03-12 11:28:59,905] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 11:29:00,467] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 11:29:00,468] [NORMAL] Initialize the Config
+[2023-03-12 11:29:00,468] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 11:29:02,896] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 11:29:04,115] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 11:29:04,115] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 11:29:04,115] [NORMAL] Device Connected Thread Start
+[2023-03-12 11:29:04,162] [NORMAL] Vision Inspection
+[2023-03-12 11:29:04,162] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 11:29:04,162] [NORMAL] Save Image Thread Start
+[2023-03-12 11:29:04,162] [NORMAL] Delete Image Thread Start
+[2023-03-12 11:29:04,568] [NORMAL] Start S/W
+[2023-03-12 11:29:04,568] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 11:29:07,411] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 11:29:07,489] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 11:29:07,489] [NORMAL] Initialize The Init Camera
+[2023-03-12 11:29:08,786] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 11:29:08,973] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 11:29:08,973] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:29:09,207] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 11:29:14,722] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:29:16,174] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:29:17,268] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:29:17,284] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:29:18,440] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:29:18,455] [DEVICE] Disconnected : Light 1
+[2023-03-12 11:29:18,455] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 11:29:19,314] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:29:19,377] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:29:37,326] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 11:29:37,326] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 11:29:37,326] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 11:29:37,326] [NORMAL] VERSION : 1.0.1 - 2023. 03. 12
+[2023-03-12 11:29:37,326] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 11:29:37,326] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 11:29:37,935] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 11:29:37,935] [NORMAL] Initialize the Config
+[2023-03-12 11:29:37,935] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 11:29:40,325] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 11:29:41,575] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 11:29:41,575] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 11:29:41,606] [NORMAL] Device Connected Thread Start
+[2023-03-12 11:29:41,606] [NORMAL] Vision Inspection
+[2023-03-12 11:29:41,606] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 11:29:41,622] [NORMAL] Save Image Thread Start
+[2023-03-12 11:29:41,622] [NORMAL] Delete Image Thread Start
+[2023-03-12 11:29:42,043] [NORMAL] Start S/W
+[2023-03-12 11:29:42,043] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 11:29:44,918] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 11:29:44,996] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 11:29:45,011] [NORMAL] Initialize The Init Camera
+[2023-03-12 11:29:46,355] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 11:29:46,527] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:29:46,542] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 11:29:46,667] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 11:29:49,557] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:29:50,713] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:29:51,869] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:29:51,885] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:29:52,072] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:29:52,135] [DEVICE] Disconnected : Light 1
+[2023-03-12 11:29:52,135] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 11:29:53,010] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:30:35,460] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 11:30:35,476] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 11:30:35,476] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 11:30:35,460] [NORMAL] VERSION : 1.0.1 - 2023. 03. 12
+[2023-03-12 11:30:35,476] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 11:30:35,476] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 11:30:35,710] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 11:30:35,710] [NORMAL] Initialize the Config
+[2023-03-12 11:30:35,710] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 11:30:37,710] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 11:30:38,694] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 11:30:38,694] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 11:30:38,694] [NORMAL] Device Connected Thread Start
+[2023-03-12 11:30:38,694] [NORMAL] Vision Inspection
+[2023-03-12 11:30:38,694] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 11:30:38,694] [NORMAL] Save Image Thread Start
+[2023-03-12 11:30:38,694] [NORMAL] Delete Image Thread Start
+[2023-03-12 11:30:39,022] [NORMAL] Start S/W
+[2023-03-12 11:30:39,022] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 11:30:39,834] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 11:30:39,928] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 11:30:39,928] [NORMAL] Initialize The Init Camera
+[2023-03-12 11:30:40,100] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 11:30:40,272] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:30:40,272] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 11:30:42,447] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:30:43,713] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 11:30:44,353] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:30:45,509] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:30:45,525] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:30:46,665] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:30:46,696] [DEVICE] Disconnected : Light 1
+[2023-03-12 11:30:46,696] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 11:30:47,555] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:30:47,634] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:35:17,346] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 11:35:17,346] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 11:35:17,346] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 11:35:17,346] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 11:35:17,346] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 11:35:17,346] [NORMAL] VERSION : 1.0.1 - 2023. 03. 12
+[2023-03-12 11:35:17,502] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 11:35:17,502] [NORMAL] Initialize the Config
+[2023-03-12 11:35:17,502] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 11:35:18,808] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 11:35:19,760] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 11:35:19,760] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 11:35:19,760] [NORMAL] Device Connected Thread Start
+[2023-03-12 11:35:19,760] [NORMAL] Vision Inspection
+[2023-03-12 11:35:19,760] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 11:35:19,760] [NORMAL] Save Image Thread Start
+[2023-03-12 11:35:19,760] [NORMAL] Delete Image Thread Start
+[2023-03-12 11:35:19,995] [NORMAL] Start S/W
+[2023-03-12 11:35:19,995] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 11:35:20,854] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 11:35:20,948] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 11:35:20,948] [NORMAL] Initialize The Init Camera
+[2023-03-12 11:35:21,120] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 11:35:21,276] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:35:21,276] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 11:35:24,775] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 11:35:36,944] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-12 11:35:57,783] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-12 11:36:04,031] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:36:07,999] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:36:08,015] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-03-12 11:36:08,077] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:08,093] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:08,374] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:08,390] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:08,702] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:08,718] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:08,936] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:36:08,952] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-03-12 11:36:09,030] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:09,046] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:09,671] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:36:09,686] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-03-12 11:36:09,983] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:09,999] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:10,311] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:10,327] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:10,639] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:10,655] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:10,967] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:10,983] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:11,295] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:11,311] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:11,623] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:11,639] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:11,951] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:11,967] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:12,279] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:12,295] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:12,607] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:12,623] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:12,951] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:12,951] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:13,264] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:13,264] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:13,592] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:13,607] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:13,920] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:13,935] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:14,248] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:14,263] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:14,576] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:14,591] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:14,904] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:14,904] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:15,232] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:15,247] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:15,560] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:15,575] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:15,888] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:15,904] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:16,216] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:16,232] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:16,544] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:16,560] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:16,872] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:16,888] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:17,200] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:17,200] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:17,528] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:17,544] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:17,856] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:17,872] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:18,184] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:18,200] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:18,512] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:18,512] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:18,559] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:18,559] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:18,856] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:18,872] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:19,184] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:19,200] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:19,512] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:19,512] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:19,543] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:19,543] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:19,840] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:19,840] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:20,168] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:20,184] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:20,496] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:20,512] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:20,824] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:20,840] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:21,152] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:21,152] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:21,184] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:21,199] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:21,480] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-03-12 11:36:21,480] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-03-12 11:36:21,480] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-03-12 11:36:21,480] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-03-12 11:36:21,480] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-03-12 11:36:21,480] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-03-12 11:36:21,512] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:21,527] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:21,808] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:21,824] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:22,136] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:22,152] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:22,464] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:22,496] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:22,793] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:22,793] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:22,824] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:22,824] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:23,121] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:23,121] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:23,152] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:23,152] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:23,449] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:23,449] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:23,464] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:23,480] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:23,777] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:23,792] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:24,105] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:24,120] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:24,432] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:24,448] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:24,760] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:24,776] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:25,088] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:25,104] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:25,416] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:25,432] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:25,744] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:25,760] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:26,072] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:26,088] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:26,400] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:26,416] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:26,728] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:26,744] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:27,057] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:27,072] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:27,385] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:27,400] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:27,713] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:27,713] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:27,744] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:27,744] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:28,041] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:28,056] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:28,369] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:28,384] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:28,697] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:28,712] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:29,025] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:29,040] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:29,353] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:29,368] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:29,681] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:29,681] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:29,697] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:29,712] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:30,009] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:30,025] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:30,337] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:30,353] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:30,665] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:30,681] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:30,993] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:30,993] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:31,024] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:31,024] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:31,321] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:31,321] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:31,352] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:31,352] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:31,649] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:31,649] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:31,665] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:31,680] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:31,977] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:31,993] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:32,305] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:32,321] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:32,633] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:32,649] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:32,961] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:32,961] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:32,993] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:32,993] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:33,305] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:33,321] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:33,633] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:33,649] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:33,774] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:36:33,774] [NORMAL] [OK] {0}==>{1}FormSystemOnClickCameraOperation
+[2023-03-12 11:36:33,961] [NORMAL] [OK] {0}==>{1}FormTeachingVisionOnGrabEnd
+[2023-03-12 11:36:33,961] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:36:35,133] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:36:37,195] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:36:38,273] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:18,093] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:18,905] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:21,498] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:23,014] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:24,419] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:25,435] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:26,482] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:27,278] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:28,215] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:29,043] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:29,637] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:38:30,184] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-12 11:44:16,253] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:45:06,126] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:45:07,799] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:45:09,018] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:45:09,033] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:45:10,205] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:45:10,236] [DEVICE] Disconnected : Light 1
+[2023-03-12 11:45:10,236] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 11:45:10,923] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:45:11,126] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 11:46:36,653] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 11:46:36,668] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 11:46:36,668] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 11:46:36,668] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 11:46:36,668] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 11:46:36,653] [NORMAL] VERSION : 1.0.1 - 2023. 03. 12
+[2023-03-12 11:46:36,809] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 11:46:36,809] [NORMAL] Initialize the Config
+[2023-03-12 11:46:36,809] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 11:46:38,109] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 11:46:39,061] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 11:46:39,061] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 11:46:39,061] [NORMAL] Device Connected Thread Start
+[2023-03-12 11:46:39,061] [NORMAL] Vision Inspection
+[2023-03-12 11:46:39,061] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 11:46:39,061] [NORMAL] Delete Image Thread Start
+[2023-03-12 11:46:39,061] [NORMAL] Save Image Thread Start
+[2023-03-12 11:46:39,311] [NORMAL] Start S/W
+[2023-03-12 11:46:39,311] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 11:46:40,061] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 11:46:40,139] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 11:46:40,155] [NORMAL] Initialize The Init Camera
+[2023-03-12 11:46:40,327] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 11:46:40,453] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 11:46:40,453] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 11:46:41,744] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-12 11:46:54,007] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-12 11:46:56,631] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-03-12 11:47:06,113] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-12 11:48:02,897] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 11:48:04,678] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:48:05,771] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:48:05,787] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 11:48:05,990] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 11:48:06,021] [DEVICE] Disconnected : Light 1
+[2023-03-12 11:48:06,021] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 11:48:06,865] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-03-12 13:48:17,602] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 13:48:17,618] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 13:48:17,618] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 13:48:17,602] [NORMAL] VERSION : 1.0.1 - 2023. 03. 12
+[2023-03-12 13:48:17,618] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 13:48:17,618] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 13:48:17,852] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 13:48:17,852] [NORMAL] Initialize the Config
+[2023-03-12 13:48:17,852] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 13:48:20,039] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 13:48:21,226] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 13:48:21,226] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 13:48:21,226] [NORMAL] Device Connected Thread Start
+[2023-03-12 13:48:21,226] [NORMAL] Vision Inspection
+[2023-03-12 13:48:21,226] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 13:48:21,226] [NORMAL] Save Image Thread Start
+[2023-03-12 13:48:21,226] [NORMAL] Delete Image Thread Start
+[2023-03-12 13:48:21,539] [NORMAL] Start S/W
+[2023-03-12 13:48:21,539] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 13:48:22,351] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 13:48:22,429] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 13:48:22,429] [NORMAL] Initialize The Init Camera
+[2023-03-12 13:48:22,585] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 13:48:22,710] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 13:48:22,726] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 13:48:26,241] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 13:51:37,248] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-03-12 13:51:46,839] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-03-12 13:53:18,083] [NORMAL] [{0}] ==> {1}EXITDO YOU WANT TO EXIT?
+[2023-03-12 13:53:19,552] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 13:53:20,786] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 13:53:20,801] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-03-12 13:53:22,051] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-03-12 13:53:22,067] [DEVICE] Disconnected : Light 1
+[2023-03-12 13:53:22,067] [NORMAL] [Faile] Not Open DIO
+[2023-03-12 13:53:55,772] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-03-12 13:53:55,788] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-03-12 13:53:55,788] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-03-12 13:53:55,788] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-03-12 13:53:55,788] [NORMAL] VERSION : 1.0.1 - 2023. 03. 12
+[2023-03-12 13:53:55,788] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-03-12 13:53:55,944] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitEvent
+[2023-03-12 13:53:55,944] [NORMAL] Initialize the Config
+[2023-03-12 13:53:55,944] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitConfig
+[2023-03-12 13:53:57,553] [DEVICE] CAMERA_0 CONNECTED
+[2023-03-12 13:53:58,740] [DEVICE] CAMERA_1 CONNECTED
+[2023-03-12 13:53:58,740] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitDevice
+[2023-03-12 13:53:58,740] [NORMAL] Device Connected Thread Start
+[2023-03-12 13:53:58,740] [NORMAL] Vision Inspection
+[2023-03-12 13:53:58,740] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitThread
+[2023-03-12 13:53:58,740] [NORMAL] Save Image Thread Start
+[2023-03-12 13:53:58,740] [NORMAL] Delete Image Thread Start
+[2023-03-12 13:53:58,990] [NORMAL] Start S/W
+[2023-03-12 13:53:58,990] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitUI
+[2023-03-12 13:53:59,740] [NORMAL] [OK] {0}==>{1}FormTeachingVisioncbCamera_SelectedIndexChanged
+[2023-03-12 13:53:59,818] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitMenu
+[2023-03-12 13:53:59,818] [NORMAL] Initialize The Init Camera
+[2023-03-12 13:53:59,974] [NORMAL] [OK] {0}==>{1}FormMetroFrameInitCamera
+[2023-03-12 13:54:00,115] [NORMAL] Grab Success : 1-Cam
+[2023-03-12 13:54:00,115] [NORMAL] Grab Success : 2-Cam
+[2023-03-12 13:54:03,755] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CDeleteImagesThreadDeleteImage'D:\' 드라이브를 찾을 수 없습니다. 드라이브가 준비되어 있지 않거나 매핑되지 않은 것 같습니다.
+[2023-03-12 13:54:13,377] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-03-12 13:54:22,172] [NORMAL] [OK] {0}==>{1}CUtilLoadImage

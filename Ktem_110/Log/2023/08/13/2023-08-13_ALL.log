@@ -1,0 +1,54 @@
+[2023-08-13 14:21:39,008] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-08-13 14:21:39,011] [NORMAL] VERSION : 1.0.0 - 2023.07.03
+[2023-08-13 14:21:39,018] [NORMAL] CONFIG [{0}] ==> {1}License
+[2023-08-13 14:21:39,018] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-08-13 14:21:39,019] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-08-13 14:21:39,019] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-08-13 14:21:39,286] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateEvent
+[2023-08-13 14:21:39,286] [NORMAL] Initialize the Config
+[2023-08-13 14:21:39,287] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-08-13 14:21:39,302] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-08-13 14:21:39,302] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-08-13 14:21:39,368] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-08-13 14:21:39,370] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-08-13 14:21:39,388] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-08-13 14:21:39,392] [NORMAL] Vision Inspection
+[2023-08-13 14:21:39,392] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-08-13 14:21:39,404] [NORMAL] Save Image Thread Start
+[2023-08-13 14:21:40,871] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-08-13 14:21:40,891] [NORMAL] Initialize The Init Camera
+[2023-08-13 14:21:40,904] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}FormMetroFrameCreateCamera인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+[2023-08-13 14:21:55,490] [NORMAL] [FormAutoMain][ChangeOP] 운전 준비
+[2023-08-13 14:21:55,877] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-13 14:21:56,297] [NORMAL] [FormAutoMain][ChangeOP] 작업 시작
+[2023-08-13 14:21:57,099] [NORMAL] [FormAutoMain][ChangeOP] 작업 정지
+[2023-08-13 14:21:57,424] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-13 14:21:57,898] [NORMAL] [FormAutoMain][ChangeOP] 운전 준비
+[2023-08-13 14:21:58,188] [NORMAL] [FormAutoMain][ChangeOP] 자동 모드
+[2023-08-13 14:21:58,412] [NORMAL] [FormAutoMain][ChangeOP] 작업 시작
+[2023-08-13 14:21:59,096] [NORMAL] [FormAutoMain][ChangeOP] 작업 정지
+[2023-08-13 14:21:59,753] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-13 14:22:04,993] [NORMAL] [FormAutoMain][btnUseMES_Click] MES 미사용으로 변경
+[2023-08-13 14:22:06,410] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-08-13 14:22:08,802] [NORMAL] [FormAutoMain][btnUseMES_Click] MES 사용으로 변경
+[2023-08-13 14:22:11,265] [NORMAL] [OK] {0}==>{1}FormAccountFormTeachingSelect_Load
+[2023-08-13 14:22:16,939] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-08-13 14:22:18,605] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-08-13 14:25:22,204] [NORMAL] [FormMetroFrame][btnMonitor_Click]
+[2023-08-13 14:25:51,006] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-13 14:25:54,760] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-08-13 14:25:55,524] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료

@@ -1,0 +1,100 @@
+[2023-09-10 14:34:08,226] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-09-10 14:34:09,617] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-09-10 14:34:09,773] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-09-10 14:34:11,007] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-09-10 14:34:11,023] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-09-10 14:34:12,226] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-09-10 14:34:12,944] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-09-10 14:34:13,116] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-09-10 14:35:01,155] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-09-10 14:35:01,155] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-09-10 14:35:01,155] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-09-10 14:35:01,155] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-09-10 14:35:01,155] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-09-10 14:35:01,389] [NORMAL] Initialize the Config
+[2023-09-10 14:35:01,389] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-09-10 14:35:01,389] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-09-10 14:35:01,389] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-09-10 14:35:01,467] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-09-10 14:35:01,483] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-09-10 14:35:01,483] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-09-10 14:35:01,483] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-09-10 14:35:03,842] [DEVICE] CAMERA_0 CONNECTED
+[2023-09-10 14:35:04,920] [DEVICE] CAMERA_1 CONNECTED
+[2023-09-10 14:35:04,935] [DEVICE] MES 연결 완료
+[2023-09-10 14:35:04,966] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-09-10 14:35:04,966] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-09-10 14:35:04,966] [NORMAL] Device Connected Thread Start
+[2023-09-10 14:35:04,966] [NORMAL] Vision Inspection
+[2023-09-10 14:35:04,966] [NORMAL] Save Image Thread Start
+[2023-09-10 14:35:06,279] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-09-10 14:35:06,294] [NORMAL] Initialize The Init Camera
+[2023-09-10 14:35:06,310] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-09-10 14:35:07,528] [ALARM] [Code : 0003][설비 메인 에어에 문제가 발생하였습니다설비 메인 에어를 확인해주세요]
+[2023-09-10 14:35:07,669] [NORMAL] Grab Success : 1-Cam
+[2023-09-10 14:35:07,669] [NORMAL] Grab Success : 2-Cam
+[2023-09-10 14:35:13,121] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-09-10 14:35:14,167] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-09-10 14:35:17,807] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-09-10 14:35:19,416] [NORMAL] [Sequence] STEP READY
+[2023-09-10 14:35:19,416] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-09-10 14:35:22,087] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-09-10 14:35:22,697] [NORMAL] [Sequence] STEP BCR READ
+[2023-09-10 14:35:22,712] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-09-10 14:35:23,603] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-09-10 14:35:24,774] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-09-10 14:35:24,884] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-09-10 14:35:26,899] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-09-10 14:35:27,945] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-09-10 14:35:28,195] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-09-10 14:35:29,148] [NORMAL] [Sequence] STEP READY
+[2023-09-10 14:35:29,148] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-09-10 14:35:30,039] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-09-10 14:35:31,007] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-09-10 14:35:31,117] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-09-10 14:35:32,288] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-09-10 14:35:33,194] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-09-10 14:35:34,147] [NORMAL] [{0}] ==> {1}수동 모드수동 모드를 하시겠습니까?
+[2023-09-10 14:35:35,053] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드

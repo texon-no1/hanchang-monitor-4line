@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<CPropertyMatching xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>Pin_Inspection-2-Matching</NAME>
+  <SCORE_MIN>0.7</SCORE_MIN>
+  <MAGNIFIATION>4</MAGNIFIATION>
+  <NumMatch>1</NumMatch>
+  <MatchMode>CCoeffNormed</MatchMode>
+  <Find_Angle>0.1</Find_Angle>
+  <Find_Angle_Max>1</Find_Angle_Max>
+  <Find_Angle_Min>-1</Find_Angle_Min>
+  <TrainROI>
+    <X>550</X>
+    <Y>390</Y>
+    <Width>1424</Width>
+    <Height>1554</Height>
+    <Top>390</Top>
+    <Left>550</Left>
+    <Location>
+      <X>550</X>
+      <Y>390</Y>
+    </Location>
+    <Size>
+      <Width>1424</Width>
+      <Height>1554</Height>
+    </Size>
+  </TrainROI>
+  <PATTERN_PATH>20230707_140545.bmp</PATTERN_PATH>
+  <THRESHOLD>128</THRESHOLD>
+  <USE_THRESHOLD>false</USE_THRESHOLD>
+  <THRESHOLD_TYPES>Binary</THRESHOLD_TYPES>
+  <USE_CANNY>false</USE_CANNY>
+  <CANNY_HIGH>60</CANNY_HIGH>
+  <CANNY_LOW>30</CANNY_LOW>
+  <USE_PADDING_COLOR_WHITE>false</USE_PADDING_COLOR_WHITE>
+</CPropertyMatching>

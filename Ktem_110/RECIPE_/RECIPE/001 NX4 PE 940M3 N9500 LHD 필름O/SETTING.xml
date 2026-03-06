@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<CPropertySetting xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>SETTING</NAME>
+  <USE_Labeler_No1>true</USE_Labeler_No1>
+  <USE_Labeler_No2>true</USE_Labeler_No2>
+  <USE_Labeler_No3>true</USE_Labeler_No3>
+  <USE_Labeler_No4>true</USE_Labeler_No4>
+  <Reel_Count>2</Reel_Count>
+  <Upper_Encoder_Offset>0</Upper_Encoder_Offset>
+  <Lower_Encoder_Offset>0</Lower_Encoder_Offset>
+  <Labeler_OnTime>20</Labeler_OnTime>
+  <Labeler_OffTime>20</Labeler_OffTime>
+  <Labeler_Minimum_Spacing>35</Labeler_Minimum_Spacing>
+  <EncoderPermm>0</EncoderPermm>
+</CPropertySetting>

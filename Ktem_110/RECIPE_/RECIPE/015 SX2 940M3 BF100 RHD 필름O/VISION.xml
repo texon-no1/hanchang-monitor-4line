@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<CData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ParamList_Bolt_Count>4</ParamList_Bolt_Count>
+  <ParamList_Pin_Count>2</ParamList_Pin_Count>
+  <ParamList_Connector_Count>1</ParamList_Connector_Count>
+  <ParamList_Thermal_Count>0</ParamList_Thermal_Count>
+  <CountOK>0</CountOK>
+  <CountNG>0</CountNG>
+  <CountTotal>0</CountTotal>
+  <MODE_IO_BOARD>true</MODE_IO_BOARD>
+  <MODE_BCR_PASS>false</MODE_BCR_PASS>
+  <MODE_USE_MES>false</MODE_USE_MES>
+  <MODE_USE_DRY_RUN>false</MODE_USE_DRY_RUN>
+  <IsCycleStart>false</IsCycleStart>
+  <InspIndex>0</InspIndex>
+  <MAX_CELL_COUNT>10</MAX_CELL_COUNT>
+  <HEAD_USE_INFO>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+  </HEAD_USE_INFO>
+  <HEAD_USE_RESULT_DIST>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+  </HEAD_USE_RESULT_DIST>
+  <HEAD_USE_RESULT_BCR>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+    <boolean>false</boolean>
+  </HEAD_USE_RESULT_BCR>
+  <HEAD_CELL_BCR>
+    <string />
+    <string />
+    <string />
+    <string />
+    <string />
+    <string />
+    <string />
+    <string />
+    <string />
+    <string />
+  </HEAD_CELL_BCR>
+</CData>

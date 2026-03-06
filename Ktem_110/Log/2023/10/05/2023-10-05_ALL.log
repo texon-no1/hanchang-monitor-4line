@@ -1,0 +1,878 @@
+[2023-10-05 15:22:55,579] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 15:22:56,767] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 15:22:58,354] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 15:22:59,634] [NORMAL] [Sequence] STEP READY
+[2023-10-05 15:22:59,634] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 15:23:02,931] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 15:23:04,883] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 15:23:04,993] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 15:23:07,070] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 15:23:55,149] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 15:23:56,509] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 15:23:57,243] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 15:23:58,367] [NORMAL] [Sequence] STEP READY
+[2023-10-05 15:23:58,367] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 15:24:00,336] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 15:24:01,757] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 15:24:01,867] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 15:24:03,944] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 15:40:11,678] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 16:07:13,659] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 16:19:47,931] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 16:19:48,947] [ALARM] [Code : 0004][문이 열려있습니다문을 닫아주세요]
+[2023-10-05 16:20:02,975] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 16:20:03,662] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 16:20:04,271] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 16:20:04,974] [NORMAL] [Sequence] STEP READY
+[2023-10-05 16:20:04,974] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 16:20:05,708] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 16:20:06,505] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 16:20:06,614] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 16:20:08,692] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 17:02:27,597] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 17:02:29,034] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 17:02:30,112] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 17:02:31,549] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:02:31,549] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 17:03:05,244] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 17:03:05,338] [ALARM] [Code : 0004][문이 열려있습니다문을 닫아주세요]
+[2023-10-05 17:03:05,369] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 17:03:07,431] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 17:03:21,053] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 17:03:22,193] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 17:03:22,662] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 17:03:23,724] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:03:23,724] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 17:03:26,177] [DEVICE] BCR  OK: L34;940M3GI040;NE1 PE;202310050001
+[2023-10-05 17:03:26,208] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-05 17:03:26,224] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-05 17:03:43,782] [NORMAL] [Sequence] STEP WORK START
+[2023-10-05 17:03:45,235] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-05 17:03:45,297] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:03:45,313] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-10-05 17:03:45,329] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-10-05 17:03:45,485] [NORMAL] 검사 소요 시간 : 142
+[2023-10-05 17:03:45,485] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-10-05 17:03:45,969] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-10-05 17:03:47,109] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-10-05 17:03:47,484] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:03:47,500] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-10-05 17:03:47,516] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-10-05 17:03:47,594] [NORMAL] 검사 소요 시간 : 77
+[2023-10-05 17:03:47,609] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-10-05 17:03:47,844] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-10-05 17:03:48,984] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-10-05 17:03:49,374] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:03:49,390] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-10-05 17:03:49,406] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-10-05 17:03:49,484] [NORMAL] 검사 소요 시간 : 83
+[2023-10-05 17:03:49,499] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-10-05 17:03:50,031] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-10-05 17:03:51,171] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-10-05 17:03:51,265] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:03:51,280] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-10-05 17:03:51,296] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-10-05 17:03:51,765] [NORMAL] 검사 소요 시간 : 473
+[2023-10-05 17:03:51,780] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-10-05 17:03:52,233] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-10-05 17:03:53,374] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-10-05 17:03:53,467] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:03:53,483] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-10-05 17:03:53,498] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-10-05 17:03:59,044] [NORMAL] 검사 소요 시간 : 5538
+[2023-10-05 17:03:59,044] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-10-05 17:03:59,372] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-10-05 17:04:00,512] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-10-05 17:04:00,591] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:04:00,606] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-10-05 17:04:00,622] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-10-05 17:04:00,778] [NORMAL] 검사 소요 시간 : 155
+[2023-10-05 17:04:00,794] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-10-05 17:04:01,247] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-05 17:04:01,262] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-05 17:04:02,496] [NORMAL] [Sequence] STEP READY POS
+[2023-10-05 17:04:02,512] [NORMAL] [Sequence] STEP END
+[2023-10-05 17:04:02,528] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:04:04,449] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 17:04:05,293] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 17:04:05,402] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 17:04:07,480] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 17:07:13,233] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 17:07:14,076] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 17:07:14,545] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 17:07:15,279] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:07:15,279] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 17:07:17,638] [DEVICE] BCR  OK: L34;940M3GI040;NE1 PE;202310050001
+[2023-10-05 17:07:17,654] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-05 17:07:17,669] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-05 17:07:19,356] [NORMAL] [Sequence] STEP WORK START
+[2023-10-05 17:07:21,121] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-05 17:07:21,184] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:07:21,200] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-10-05 17:07:21,215] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-10-05 17:07:21,246] [NORMAL] 검사 소요 시간 : 42
+[2023-10-05 17:07:21,262] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-10-05 17:07:21,856] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-10-05 17:07:22,684] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-10-05 17:07:22,746] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:07:22,762] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-10-05 17:07:22,777] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-10-05 17:07:22,793] [NORMAL] 검사 소요 시간 : 28
+[2023-10-05 17:07:22,809] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-10-05 17:07:23,105] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-10-05 17:07:24,246] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-10-05 17:07:24,308] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:07:24,324] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-10-05 17:07:24,339] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-10-05 17:07:24,355] [NORMAL] 검사 소요 시간 : 26
+[2023-10-05 17:07:24,371] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-10-05 17:07:24,668] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-10-05 17:07:25,808] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-10-05 17:07:25,870] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:07:25,886] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-10-05 17:07:25,902] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-10-05 17:07:25,948] [NORMAL] 검사 소요 시간 : 57
+[2023-10-05 17:07:25,964] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-10-05 17:07:26,542] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-10-05 17:07:27,682] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-10-05 17:07:27,729] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:07:27,745] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-10-05 17:07:27,761] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-10-05 17:07:29,088] [NORMAL] 검사 소요 시간 : 1329
+[2023-10-05 17:07:29,104] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-10-05 17:07:29,526] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-10-05 17:07:30,666] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-10-05 17:07:30,744] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:07:30,760] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-10-05 17:07:30,775] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-10-05 17:07:30,822] [NORMAL] 검사 소요 시간 : 45
+[2023-10-05 17:07:30,838] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-10-05 17:07:31,400] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-05 17:07:31,416] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-05 17:07:32,666] [NORMAL] [Sequence] STEP READY POS
+[2023-10-05 17:07:32,681] [NORMAL] [Sequence] STEP END
+[2023-10-05 17:07:32,697] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:07:33,072] [NORMAL] [{0}] ==> {1}부저 Off부저 Off를 하시겠습니까?
+[2023-10-05 17:07:34,978] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 17:07:35,727] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 17:07:35,837] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 17:07:37,914] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 17:07:52,602] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-10-05 17:07:53,290] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-10-05 17:09:07,765] [NORMAL] [{0}] ==> {1}기준점 마크 설정설정하신 기준점 마크로 저장되었습니다.
+[2023-10-05 17:09:11,159] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-10-05 17:09:12,034] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-10-05 17:09:43,403] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:09:49,063] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:11:19,619] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:11:55,061] [NORMAL] [{0}] ==> {1}기준점 영역 설정선택하신 기준영 영역이 설정되었습니다
+[2023-10-05 17:12:03,372] [NORMAL] [{0}] ==> {1}기준점 마크 설정설정하신 기준점 마크로 저장되었습니다.
+[2023-10-05 17:12:06,559] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-10-05 17:12:07,324] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-10-05 17:12:10,804] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:13:19,165] [NORMAL] [{0}] ==> {1}기준점 영역 설정선택하신 기준영 영역이 설정되었습니다
+[2023-10-05 17:13:44,787] [NORMAL] [{0}] ==> {1}기준점 마크 설정설정하신 기준점 마크로 저장되었습니다.
+[2023-10-05 17:13:57,236] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-10-05 17:13:58,044] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-10-05 17:15:02,585] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,884] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,915] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun인덱스가 배열 범위를 벗어났습니다.
+[2023-10-05 17:15:33,931] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:33,931] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:33,962] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:33,978] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:33,994] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,009] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,025] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,040] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,072] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,103] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,119] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,119] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,165] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,181] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,197] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,212] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,228] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,243] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,259] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,290] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,290] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,322] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,337] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,353] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,384] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,431] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,462] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-10-05 17:15:34,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-10-05 17:15:34,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'OpenCvSharp.Mat'
+[2023-10-05 17:15:34,493] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,493] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,525] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,634] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,650] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,665] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,681] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,790] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,931] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,931] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,946] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,946] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,962] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,978] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:34,993] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,009] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,040] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,056] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,071] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,087] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,103] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,118] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,118] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,134] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,150] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,181] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,196] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,212] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,228] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,243] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,259] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,274] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,290] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,290] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,306] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,321] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,337] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,353] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,368] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,384] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,415] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,446] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,462] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,462] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,478] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,493] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,524] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,540] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,556] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,571] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,587] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:15:35,603] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:16:12,188] [NORMAL] [{0}] ==> {1}기준점 영역 설정선택하신 기준영 영역이 설정되었습니다
+[2023-10-05 17:16:20,260] [NORMAL] [{0}] ==> {1}기준점 마크 설정설정하신 기준점 마크로 저장되었습니다.
+[2023-10-05 17:16:24,650] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-10-05 17:16:25,353] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-10-05 17:17:01,090] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:17:06,658] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:17:33,459] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:17:53,837] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-10-05 17:18:13,067] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:18:14,769] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-10-05 17:18:23,060] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:18:24,591] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-10-05 17:18:28,453] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:18:47,417] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:18:50,250] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-10-05 17:19:13,198] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:19:33,593] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-10-05 17:19:39,967] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:39,967] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:39,998] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,029] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,045] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,092] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,107] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,123] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRun0 <= _colRange.start && _colRange.start <= _colRange.end && _colRange.end <= m.cols
+[2023-10-05 17:19:40,139] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,139] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,154] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,170] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,186] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,201] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,217] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,232] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,264] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,279] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,295] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,310] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,310] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,326] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,342] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,357] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,373] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,389] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,404] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,420] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,435] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,451] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,482] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,498] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,529] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,545] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,560] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,576] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,592] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,607] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,623] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,639] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,639] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,654] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,685] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,701] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,732] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,763] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:40,779] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:19:44,002] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:20:03,420] [NORMAL] [{0}] ==> {1}기준점 영역 설정선택하신 기준영 영역이 설정되었습니다
+[2023-10-05 17:20:11,247] [NORMAL] [{0}] ==> {1}기준점 마크 설정설정하신 기준점 마크로 저장되었습니다.
+[2023-10-05 17:20:14,402] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-10-05 17:20:15,511] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-10-05 17:20:34,058] [NORMAL] [{0}] ==> {1}목표위치 이동목표 위치로 이동 하시겠습니까?
+[2023-10-05 17:20:43,649] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:20:44,040] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:44,587] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:20:44,665] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:44,962] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:45,305] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:45,618] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:45,946] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:46,274] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:46,602] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:46,930] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:47,273] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:47,586] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:47,914] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:48,242] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:48,570] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:48,898] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:49,242] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:49,554] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:49,882] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:50,210] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:50,538] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:50,866] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:51,210] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:51,522] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:51,851] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:52,194] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:52,522] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:52,850] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:53,163] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:53,506] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:53,834] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:54,147] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:54,491] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:54,803] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:55,147] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:55,475] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:55,803] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:56,115] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:56,443] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:56,771] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:57,115] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:57,427] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:57,755] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:58,083] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:58,411] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:58,755] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:59,076] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:59,404] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:20:59,716] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:00,044] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:00,388] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:00,700] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:01,060] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:01,372] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:01,700] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:02,028] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:02,356] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:02,700] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:03,028] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:03,340] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:03,668] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:03,996] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:04,340] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:04,652] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:04,981] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:05,309] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:05,637] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:05,965] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:06,308] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:06,621] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:06,949] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:07,277] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:07,605] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:07,995] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:08,261] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:08,589] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:08,917] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:09,245] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:09,573] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:09,917] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:10,229] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:10,557] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:10,885] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:11,213] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:11,541] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:11,932] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:12,198] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:12,526] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:12,854] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:13,182] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:13,525] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:13,838] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:14,166] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:14,494] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:14,822] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:15,166] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:15,478] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:15,822] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:16,134] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:16,462] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:16,806] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:17,118] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:17,446] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:17,774] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:18,102] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:18,446] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:18,774] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:19,087] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:19,415] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:19,758] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:20,086] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:20,399] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:20,524] [NORMAL] [{0}] ==> {1}현재위치 저장Z축의 현재위치를 목표위치로 저장하시겠습니까?
+[2023-10-05 17:21:20,742] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:21,070] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:21,383] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:21,727] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:21,883] [NORMAL] [OK] {0}==>{1}CRecipeSaveParaAxis
+[2023-10-05 17:21:22,055] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:22,383] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:22,695] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:23,039] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:23,367] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:23,679] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:24,007] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:24,335] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:24,679] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:24,991] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:25,335] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:25,663] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:25,976] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:26,304] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:26,632] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:26,975] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:27,303] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:27,616] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:27,944] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:28,272] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:28,600] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:28,944] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:29,256] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:29,584] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:29,928] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:30,240] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:30,568] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:30,912] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:31,224] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:31,552] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:31,880] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:32,208] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:32,537] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:32,677] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:21:32,880] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:35,880] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:21:35,958] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:36,254] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:36,582] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:36,911] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:37,254] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:37,567] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:38,691] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:21:38,754] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:39,941] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:21:40,316] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:40,628] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:40,972] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-10-05 17:21:40,972] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:41,284] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:21:44,253] [NORMAL] [{0}] ==> {1}목표위치 이동목표 위치로 이동 하시겠습니까?
+[2023-10-05 17:21:47,267] [NORMAL] [{0}] ==> {1}목표위치 이동목표 위치로 이동 하시겠습니까?
+[2023-10-05 17:21:56,078] [NORMAL] [{0}] ==> {1}목표위치 이동목표 위치로 이동 하시겠습니까?
+[2023-10-05 17:22:14,037] [NORMAL] [OK] {0}==>{1}CUtilSaveImage
+[2023-10-05 17:22:17,396] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-10-05 17:22:31,577] [NORMAL] [{0}] ==> {1}기준점 마크 설정설정하신 기준점 마크로 저장되었습니다.
+[2023-10-05 17:22:33,484] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-10-05 17:22:34,500] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-10-05 17:23:16,107] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:23:28,776] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:23:44,258] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:23:59,187] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:24:13,324] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,324] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,371] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,387] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,402] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,418] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,434] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,449] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,465] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:13,480] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-05 17:24:15,886] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:24:19,854] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-10-05 17:24:20,995] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 17:24:22,604] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 17:24:23,104] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 17:24:24,135] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:24:24,135] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 17:24:26,572] [DEVICE] BCR  OK: L34;940M3GI040;NE1 PE;202310050001
+[2023-10-05 17:24:26,588] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-05 17:24:26,603] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-05 17:24:28,119] [NORMAL] [Sequence] STEP WORK START
+[2023-10-05 17:24:29,884] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-05 17:24:29,978] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:24:29,993] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-10-05 17:24:30,009] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-10-05 17:24:30,040] [NORMAL] 검사 소요 시간 : 41
+[2023-10-05 17:24:30,056] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-10-05 17:24:30,306] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-10-05 17:24:31,440] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-10-05 17:24:31,471] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:24:31,487] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-10-05 17:24:31,502] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-10-05 17:24:31,534] [NORMAL] 검사 소요 시간 : 38
+[2023-10-05 17:24:31,549] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-10-05 17:24:31,893] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-10-05 17:24:33,033] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-10-05 17:24:33,111] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:24:33,127] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-10-05 17:24:33,143] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-10-05 17:24:33,158] [NORMAL] 검사 소요 시간 : 27
+[2023-10-05 17:24:33,174] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-10-05 17:24:33,455] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-10-05 17:24:34,908] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-10-05 17:24:34,955] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:24:34,970] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-10-05 17:24:34,986] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-10-05 17:24:35,033] [NORMAL] 검사 소요 시간 : 53
+[2023-10-05 17:24:35,048] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-10-05 17:24:35,361] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-10-05 17:24:36,814] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-10-05 17:24:36,860] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:24:36,876] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-10-05 17:24:36,892] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-10-05 17:24:37,032] [NORMAL] 검사 소요 시간 : 153
+[2023-10-05 17:24:37,063] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-10-05 17:24:37,267] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-10-05 17:24:38,719] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-10-05 17:24:38,782] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:24:38,797] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-10-05 17:24:38,813] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-10-05 17:24:38,860] [NORMAL] 검사 소요 시간 : 43
+[2023-10-05 17:24:38,876] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-10-05 17:24:39,141] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-05 17:24:39,157] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-05 17:24:40,703] [NORMAL] [Sequence] STEP READY POS
+[2023-10-05 17:24:40,719] [NORMAL] [Sequence] STEP END
+[2023-10-05 17:24:40,734] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:24:46,389] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 17:24:48,192] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 17:24:48,317] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 17:24:49,098] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 17:24:50,379] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 17:24:50,691] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:24:53,401] [NORMAL] [FormAutoMain][ChangeOP] MES 사용으로 변경
+[2023-10-05 17:24:54,010] [NORMAL] [{0}] ==> {1}자동 모드자동 모드를 하시겠습니까?
+[2023-10-05 17:24:54,870] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-10-05 17:24:55,338] [NORMAL] [{0}] ==> {1}작업 시작작업을 시작 하시겠습니까?
+[2023-10-05 17:24:56,395] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:24:56,395] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-10-05 17:25:01,379] [DEVICE] BCR  OK: L34;940M3GI040;NE1 PE;202310050001
+[2023-10-05 17:25:01,394] [DEVICE] MES 송신 : PRC/L34;940M3GI040;NE1 PE;202310050001/MZD590/C
+[2023-10-05 17:25:01,394] [NORMAL] [Sequence] STEP BCR READ
+[2023-10-05 17:25:01,738] [DEVICE] MES 수신 : PRC/L34;940M3GI040;NE1 PE;202310050001/MZD590/OK/C
+[2023-10-05 17:25:01,753] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-10-05 17:25:04,472] [NORMAL] [Sequence] STEP WORK START
+[2023-10-05 17:25:06,237] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-10-05 17:25:06,284] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:25:06,299] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 1
+[2023-10-05 17:25:06,315] [NORMAL] [Sequence] STEP INSP BOLT / POS(1)
+[2023-10-05 17:25:06,346] [NORMAL] 검사 소요 시간 : 41
+[2023-10-05 17:25:06,362] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-10-05 17:25:06,659] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-10-05 17:25:07,799] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-10-05 17:25:07,877] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:25:07,893] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-10-05 17:25:07,908] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-10-05 17:25:07,940] [NORMAL] 검사 소요 시간 : 39
+[2023-10-05 17:25:07,955] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-10-05 17:25:08,221] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-10-05 17:25:09,361] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-10-05 17:25:09,439] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:25:09,455] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-10-05 17:25:09,470] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-10-05 17:25:09,486] [NORMAL] 검사 소요 시간 : 27
+[2023-10-05 17:25:09,502] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-10-05 17:25:09,783] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-10-05 17:25:10,923] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-10-05 17:25:11,001] [NORMAL] Grab Success : 1-Cam
+[2023-10-05 17:25:11,017] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-10-05 17:25:11,033] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-10-05 17:25:11,079] [NORMAL] 검사 소요 시간 : 57
+[2023-10-05 17:25:11,095] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-10-05 17:25:11,345] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-10-05 17:25:12,798] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-10-05 17:25:12,891] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:25:12,907] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-10-05 17:25:12,923] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-10-05 17:25:13,079] [NORMAL] 검사 소요 시간 : 155
+[2023-10-05 17:25:13,095] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-10-05 17:25:13,220] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-10-05 17:25:14,672] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-10-05 17:25:14,750] [NORMAL] Grab Success : 2-Cam
+[2023-10-05 17:25:14,766] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-10-05 17:25:14,782] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-10-05 17:25:14,829] [NORMAL] 검사 소요 시간 : 46
+[2023-10-05 17:25:14,844] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-10-05 17:25:15,094] [DEVICE] MES 송신 : PRC/L34;940M3GI040;NE1 PE;202310050001/MZD590/T/0
+[2023-10-05 17:25:15,094] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-10-05 17:25:15,282] [DEVICE] MES 수신 : PRC/L34;940M3GI040;NE1 PE;202310050001/MZD590/OK/T
+[2023-10-05 17:25:15,297] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-10-05 17:25:16,672] [NORMAL] [Sequence] STEP READY POS
+[2023-10-05 17:25:16,687] [NORMAL] [Sequence] STEP END
+[2023-10-05 17:25:16,703] [NORMAL] [Sequence] STEP READY
+[2023-10-05 17:25:18,687] [NORMAL] [{0}] ==> {1}작업 정지작업을 정지 하시겠습니까?
+[2023-10-05 17:25:20,124] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-10-05 17:25:20,234] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-10-05 17:25:22,327] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-10-05 17:27:11,192] [NORMAL] [FormMetroFrame][btnManual_Click]
+[2023-10-05 17:27:11,879] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-10-05 17:27:28,832] [NORMAL] [{0}] ==> {1}검사 영역 추가검사 영역을 추가 하시겠습니까?
+[2023-10-05 17:27:30,160] [NORMAL] [{0}] ==> {1}검사 영역 추가검사 영역 추가 완료
+[2023-10-05 17:27:56,232] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-10-05 17:28:59,879] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:29:13,265] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:29:21,934] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:29:36,274] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:29:59,140] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-10-05 17:30:02,686] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-10-05 17:30:09,450] [NORMAL] [FormMetroFrame][btnAuto_Click]

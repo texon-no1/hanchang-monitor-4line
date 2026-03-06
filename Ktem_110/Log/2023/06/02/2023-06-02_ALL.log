@@ -1,0 +1,8 @@
+[2023-06-02 14:52:16,759] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationInitEvent
+[2023-06-02 14:52:16,795] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBaudrate
+[2023-06-02 14:52:16,830] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddComport
+[2023-06-02 14:52:16,831] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddBtnList
+[2023-06-02 14:52:16,859] [NORMAL] [OK] {0}==>{1}FormSetting_lluminationAddLIGHT
+[2023-06-02 14:52:16,859] [COMM] SerialPortMgr::Received Msg[{0}]@GT01/0000
+[2023-06-02 14:52:19,083] [COMM] SerialPortMgr::Received Msg[{0}]@GT02/0000
+[2023-06-02 15:57:13,560] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load

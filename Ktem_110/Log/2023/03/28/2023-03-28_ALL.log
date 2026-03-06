@@ -1,0 +1,1180 @@
+[2023-03-28 10:20:52,140] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:20:52,156] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 10:20:52,187] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:20:52,203] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 10:20:52,734] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 10:20:52,796] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:20:52,812] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 10:20:52,828] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 10:20:52,906] [NORMAL] Inspection Tack Time : 62
+[2023-03-28 10:20:52,937] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 10:20:53,078] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 10:20:56,218] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:20:56,264] [NORMAL] [Sequence] STEP END
+[2023-03-28 10:21:02,466] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:21:20,805] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:24:00,283] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:24:08,063] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:36:12,251] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:36:53,577] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:37:00,983] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 10:37:00,983] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:37:00,984] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 10:37:01,488] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 10:37:01,553] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:37:01,554] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 10:37:01,560] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 10:37:01,595] [NORMAL] Inspection Tack Time : 34
+[2023-03-28 10:37:01,631] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 10:37:01,768] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 10:37:06,123] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 10:37:06,626] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 10:37:06,959] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:37:06,961] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 10:37:06,976] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 10:37:07,075] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 10:37:07,079] [NORMAL] Inspection Tack Time : 58
+[2023-03-28 10:37:07,213] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 10:37:11,593] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 10:37:12,096] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 10:37:12,174] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:37:12,175] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 10:37:12,180] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 10:37:12,234] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 10:37:12,236] [NORMAL] Inspection Tack Time : 27
+[2023-03-28 10:37:12,423] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 10:37:15,172] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 10:37:15,676] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 10:37:15,748] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:37:15,750] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 10:37:15,765] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 10:37:15,873] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 10:37:15,879] [NORMAL] Inspection Tack Time : 83
+[2023-03-28 10:37:16,048] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 10:37:22,490] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 10:37:22,993] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 10:37:23,085] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 10:37:23,087] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 10:37:23,096] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 10:37:23,213] [NORMAL] Inspection Tack Time : 85
+[2023-03-28 10:37:23,218] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 10:37:23,348] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 10:37:32,366] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 10:37:32,869] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 10:37:32,996] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 10:37:32,997] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 10:37:33,012] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 10:37:33,107] [NORMAL] Inspection Tack Time : 64
+[2023-03-28 10:37:33,135] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 10:37:33,137] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 10:37:33,279] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 10:37:33,312] [NORMAL] [Sequence] STEP END
+[2023-03-28 10:37:54,729] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:37:56,121] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:37:56,162] [NORMAL] [OK] {0}==>{1}FormAuthorizationFormTeachingSelect_Load
+[2023-03-28 10:38:16,439] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-28 10:38:16,674] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-28 10:38:30,305] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-03-28 10:38:59,266] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-03-28 10:39:19,210] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-03-28 10:40:03,586] [NORMAL] [{0}] ==> {1}SaveROI ¼³Á¤À» ÀúÀå ÇÏ½Ã°Ú½À´Ï±î?
+[2023-03-28 10:40:06,333] [NORMAL] [OK] {0}==>{1}FormMetroFrameOnClickMenu
+[2023-03-28 10:40:08,834] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 10:40:46,382] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:40:54,124] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 10:40:54,124] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:40:54,134] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 10:40:54,637] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 10:40:54,731] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:40:54,733] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 10:40:54,742] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 10:40:54,799] [NORMAL] Inspection Tack Time : 56
+[2023-03-28 10:40:54,822] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 10:40:54,928] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 10:40:59,310] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 10:40:59,812] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 10:40:59,888] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:40:59,890] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 10:40:59,895] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 10:40:59,924] [NORMAL] Inspection Tack Time : 29
+[2023-03-28 10:40:59,956] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 10:41:00,098] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 10:41:04,482] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 10:41:04,986] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 10:41:05,051] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:41:05,053] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 10:41:05,059] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 10:41:05,091] [NORMAL] Inspection Tack Time : 31
+[2023-03-28 10:41:05,105] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 10:41:05,128] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 10:41:05,236] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 10:41:08,060] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 10:41:08,563] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 10:41:08,656] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:41:08,657] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 10:41:08,663] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 10:41:08,713] [NORMAL] Inspection Tack Time : 49
+[2023-03-28 10:41:08,758] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 10:41:08,905] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 10:41:15,442] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 10:41:15,944] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 10:41:16,165] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 10:41:16,167] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 10:41:16,175] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 10:41:16,250] [NORMAL] Inspection Tack Time : 75
+[2023-03-28 10:41:16,276] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 10:41:16,452] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 10:41:25,436] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 10:41:25,939] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 10:41:26,076] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 10:41:26,077] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 10:41:26,105] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 10:41:26,156] [NORMAL] Inspection Tack Time : 50
+[2023-03-28 10:41:26,228] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 10:41:26,230] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 10:41:26,373] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 10:41:26,408] [NORMAL] [Sequence] STEP END
+[2023-03-28 10:42:05,788] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:42:13,041] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 10:42:13,041] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 10:42:13,043] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 10:42:13,546] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 10:42:13,635] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:42:13,636] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 10:42:13,641] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 10:42:13,677] [NORMAL] Inspection Tack Time : 35
+[2023-03-28 10:42:13,712] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 10:42:13,898] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 10:42:18,220] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 10:42:18,723] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 10:42:18,798] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:42:18,799] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 10:42:18,807] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 10:42:18,861] [NORMAL] Inspection Tack Time : 52
+[2023-03-28 10:42:18,892] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 10:42:19,012] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 10:42:23,486] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 10:42:23,988] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 10:42:24,205] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:42:24,206] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 10:42:24,212] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 10:42:24,261] [NORMAL] Inspection Tack Time : 48
+[2023-03-28 10:42:24,268] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 10:42:24,292] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 10:42:24,434] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 10:42:27,239] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 10:42:27,741] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 10:42:28,108] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 10:42:28,110] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 10:42:28,123] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 10:42:28,206] [NORMAL] Inspection Tack Time : 82
+[2023-03-28 10:42:28,230] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 10:42:28,417] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 10:42:34,846] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 10:42:35,350] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 10:42:35,411] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 10:42:35,412] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 10:42:35,422] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 10:42:35,503] [NORMAL] Inspection Tack Time : 81
+[2023-03-28 10:42:35,541] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 10:42:35,711] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 10:42:44,628] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 10:42:45,131] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 10:42:45,192] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 10:42:45,193] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 10:42:45,198] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 10:42:45,232] [NORMAL] Inspection Tack Time : 34
+[2023-03-28 10:42:45,304] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 10:42:45,306] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 10:42:45,410] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 10:42:45,445] [NORMAL] [Sequence] STEP END
+[2023-03-28 11:20:03,525] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:20:14,132] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 11:20:14,132] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:20:14,139] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 11:20:14,641] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 11:20:14,873] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:20:14,875] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 11:20:14,890] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 11:20:14,958] [NORMAL] Inspection Tack Time : 68
+[2023-03-28 11:20:14,988] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 11:20:15,109] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 11:20:19,453] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 11:20:19,957] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 11:20:20,279] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:20:20,280] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 11:20:20,295] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 11:20:20,352] [NORMAL] Inspection Tack Time : 56
+[2023-03-28 11:20:20,389] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 11:20:20,551] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 11:20:24,965] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 11:20:25,467] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 11:20:25,547] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:20:25,549] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 11:20:25,557] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 11:20:25,604] [NORMAL] Inspection Tack Time : 46
+[2023-03-28 11:20:25,605] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 11:20:25,642] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 11:20:25,799] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 11:20:28,502] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 11:20:29,005] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 11:20:29,070] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:20:29,072] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 11:20:29,087] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 11:20:29,167] [NORMAL] Inspection Tack Time : 81
+[2023-03-28 11:20:29,200] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 11:20:29,362] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 11:20:35,833] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 11:20:36,335] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 11:20:36,430] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 11:20:36,431] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 11:20:36,437] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,490] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,497] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,506] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,507] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,508] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,510] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 11:20:36,519] [NORMAL] Inspection Tack Time : 82
+[2023-03-28 11:20:36,548] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 11:20:36,673] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 11:20:45,643] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 11:20:46,146] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 11:20:46,339] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 11:20:46,340] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 11:20:46,349] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 11:20:46,400] [NORMAL] Inspection Tack Time : 51
+[2023-03-28 11:20:46,466] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 11:20:46,468] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 11:20:46,648] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 11:20:46,677] [NORMAL] [Sequence] STEP END
+[2023-03-28 11:56:55,411] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:57:04,060] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 11:57:04,060] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:57:04,063] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 11:57:04,566] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 11:57:04,642] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:57:04,644] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 11:57:04,649] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 11:57:04,682] [NORMAL] Inspection Tack Time : 32
+[2023-03-28 11:57:04,712] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 11:57:04,861] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 11:57:09,184] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 11:57:09,686] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 11:57:09,755] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:57:09,757] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 11:57:09,766] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 11:57:09,806] [NORMAL] Inspection Tack Time : 39
+[2023-03-28 11:57:09,831] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 11:57:10,005] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 11:57:14,503] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 11:57:15,006] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 11:57:15,163] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:57:15,164] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 11:57:15,173] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 11:57:15,225] [NORMAL] Inspection Tack Time : 52
+[2023-03-28 11:57:15,226] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 11:57:15,258] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 11:57:15,408] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 11:57:18,213] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 11:57:18,716] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 11:57:19,067] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:57:19,069] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 11:57:19,083] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 11:57:19,158] [NORMAL] Inspection Tack Time : 75
+[2023-03-28 11:57:19,190] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 11:57:19,348] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 11:57:25,828] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 11:57:26,331] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 11:57:26,392] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 11:57:26,394] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 11:57:26,402] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 11:57:26,464] [NORMAL] Inspection Tack Time : 61
+[2023-03-28 11:57:26,492] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 11:57:26,654] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 11:57:35,657] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 11:57:36,160] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 11:57:36,302] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 11:57:36,304] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 11:57:36,315] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 11:57:36,367] [NORMAL] Inspection Tack Time : 51
+[2023-03-28 11:57:36,436] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 11:57:36,438] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 11:57:36,599] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 11:57:36,634] [NORMAL] [Sequence] STEP END
+[2023-03-28 11:58:24,343] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:58:32,395] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 11:58:32,395] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:58:32,398] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 11:58:32,901] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 11:58:32,987] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:58:32,989] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 11:58:32,995] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 11:58:33,033] [NORMAL] Inspection Tack Time : 38
+[2023-03-28 11:58:33,055] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 11:58:33,227] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 11:58:37,601] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 11:58:38,105] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 11:58:38,155] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:58:38,157] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 11:58:38,165] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 11:58:38,205] [NORMAL] Inspection Tack Time : 40
+[2023-03-28 11:58:38,241] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 11:58:38,336] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 11:58:42,796] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 11:58:43,299] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 11:58:43,562] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:58:43,563] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 11:58:43,578] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 11:58:43,637] [NORMAL] Inspection Tack Time : 59
+[2023-03-28 11:58:43,645] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 11:58:43,661] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 11:58:43,793] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 11:58:46,649] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 11:58:47,152] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 11:58:47,467] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:58:47,468] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 11:58:47,483] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 11:58:47,520] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,555] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,573] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,591] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,604] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,618] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,634] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,655] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,674] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,689] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,703] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,731] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,752] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,768] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,785] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,805] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,824] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,842] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,860] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,874] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,888] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:47,890] [NORMAL] Inspection Tack Time : 406
+[2023-03-28 11:58:47,923] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 11:58:48,034] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 11:58:54,461] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 11:58:54,965] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 11:58:55,276] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 11:58:55,276] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 11:58:55,286] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 11:58:55,319] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,351] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,363] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,374] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,389] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,416] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,428] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,439] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,449] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,460] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,471] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,482] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,493] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,509] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,524] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,534] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,548] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,560] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,571] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,587] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,599] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 11:58:55,601] [NORMAL] Inspection Tack Time : 314
+[2023-03-28 11:58:55,630] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 11:58:55,796] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 11:59:04,714] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 11:59:05,216] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 11:59:05,278] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 11:59:05,279] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 11:59:05,285] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 11:59:05,318] [NORMAL] Inspection Tack Time : 32
+[2023-03-28 11:59:05,377] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 11:59:05,379] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 11:59:05,522] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 11:59:05,562] [NORMAL] [Sequence] STEP END
+[2023-03-28 11:59:49,651] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:59:57,331] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 11:59:57,331] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 11:59:57,335] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 11:59:57,839] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 11:59:57,912] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 11:59:57,914] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 11:59:57,920] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 11:59:57,958] [NORMAL] Inspection Tack Time : 37
+[2023-03-28 11:59:57,990] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 11:59:58,142] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 12:00:02,498] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 12:00:03,002] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 12:00:03,076] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:00:03,078] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 12:00:03,088] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 12:00:03,136] [NORMAL] Inspection Tack Time : 49
+[2023-03-28 12:00:03,169] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 12:00:03,327] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 12:00:07,737] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 12:00:08,240] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 12:00:08,291] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:00:08,292] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 12:00:08,297] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 12:00:08,324] [NORMAL] Inspection Tack Time : 27
+[2023-03-28 12:00:08,332] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 12:00:08,355] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 12:00:08,456] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 12:00:11,216] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 12:00:11,718] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 12:00:11,769] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:00:11,770] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 12:00:11,775] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 12:00:11,795] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,829] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,846] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,864] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,883] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,896] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,910] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,926] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,940] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,954] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,970] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:11,993] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,007] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,021] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,038] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,053] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,067] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,085] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,105] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,120] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,133] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,147] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:12,148] [NORMAL] Inspection Tack Time : 373
+[2023-03-28 12:00:12,168] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 12:00:12,348] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 12:00:18,754] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 12:00:19,256] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 12:00:19,579] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:00:19,580] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 12:00:19,595] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 12:00:19,635] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,674] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,687] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,704] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,716] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,727] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,740] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,751] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,762] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,772] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,783] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,795] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,806] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,816] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,827] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,838] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,852] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,864] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,876] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,886] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,900] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,914] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:19,915] [NORMAL] Inspection Tack Time : 319
+[2023-03-28 12:00:19,951] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 12:00:20,103] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 12:00:29,133] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 12:00:29,636] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 12:00:29,790] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:00:29,792] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 12:00:29,807] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 12:00:29,865] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,865] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,866] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,866] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,866] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,866] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,866] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,867] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,868] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,869] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-03-28 12:00:29,870] [NORMAL] Inspection Tack Time : 62
+[2023-03-28 12:00:29,933] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 12:00:29,935] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 12:00:30,034] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 12:00:30,069] [NORMAL] [Sequence] STEP END
+[2023-03-28 12:01:54,668] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:02:03,051] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 12:02:03,051] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:02:03,061] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 12:02:03,563] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 12:02:03,617] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:02:03,619] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 12:02:03,625] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 12:02:03,666] [NORMAL] Inspection Tack Time : 40
+[2023-03-28 12:02:03,701] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 12:02:03,862] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 12:02:08,142] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 12:02:08,645] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 12:02:08,729] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:02:08,730] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 12:02:08,736] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 12:02:08,771] [NORMAL] Inspection Tack Time : 35
+[2023-03-28 12:02:08,806] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 12:02:08,950] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 12:02:13,378] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 12:02:13,881] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 12:02:13,942] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:02:13,943] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 12:02:13,948] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 12:02:13,994] [NORMAL] Inspection Tack Time : 46
+[2023-03-28 12:02:13,995] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 12:02:14,022] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 12:02:14,162] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 12:02:16,905] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 12:02:17,408] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 12:02:17,464] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:02:17,466] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 12:02:17,473] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 12:02:17,542] [NORMAL] Inspection Tack Time : 68
+[2023-03-28 12:02:17,571] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 12:02:17,732] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 12:02:24,164] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 12:02:24,668] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 12:02:24,728] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:02:24,730] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 12:02:24,738] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 12:02:24,808] [NORMAL] Inspection Tack Time : 70
+[2023-03-28 12:02:24,841] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 12:02:24,999] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 12:02:33,888] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 12:02:34,391] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 12:02:34,455] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:02:34,457] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 12:02:34,462] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 12:02:34,528] [NORMAL] Inspection Tack Time : 36
+[2023-03-28 12:02:34,564] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 12:02:34,566] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 12:02:34,678] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 12:02:34,709] [NORMAL] [Sequence] STEP END
+[2023-03-28 12:03:59,132] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:04:07,065] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 12:04:07,065] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:04:07,067] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 12:04:07,570] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 12:04:07,623] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:04:07,624] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 12:04:07,629] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 12:04:07,688] [NORMAL] Inspection Tack Time : 33
+[2023-03-28 12:04:07,699] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 12:04:07,881] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 12:04:12,149] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 12:04:12,653] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 12:04:12,737] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:04:12,739] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 12:04:12,746] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 12:04:12,808] [NORMAL] Inspection Tack Time : 36
+[2023-03-28 12:04:12,809] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 12:04:12,958] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 12:04:17,394] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 12:04:17,897] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 12:04:18,146] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:04:18,148] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 12:04:18,163] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 12:04:18,224] [NORMAL] Inspection Tack Time : 60
+[2023-03-28 12:04:18,225] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 12:04:18,253] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 12:04:18,427] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 12:04:21,193] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 12:04:21,697] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 12:04:22,050] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:04:22,052] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 12:04:22,058] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 12:04:22,113] [NORMAL] Inspection Tack Time : 55
+[2023-03-28 12:04:22,142] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 12:04:22,247] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 12:04:28,672] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 12:04:29,176] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 12:04:29,259] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:04:29,260] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 12:04:29,267] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,369] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,394] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,369] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,343] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,357] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,395] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,357] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,331] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,396] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,344] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,356] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,357] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,357] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,369] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,369] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,369] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,381] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,397] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,399] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,400] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplateÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,401] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunÀÎµ¦½º°¡ ¹è¿­ ¹üÀ§¸¦ ¹þ¾î³µ½À´Ï´Ù.
+[2023-03-28 12:04:29,406] [NORMAL] Inspection Tack Time : 139
+[2023-03-28 12:04:29,445] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 12:04:29,560] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 12:04:38,600] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 12:04:39,102] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 12:04:39,169] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:04:39,171] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 12:04:39,197] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 12:04:39,239] [NORMAL] Inspection Tack Time : 41
+[2023-03-28 12:04:39,279] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 12:04:39,282] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 12:04:39,439] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 12:04:39,474] [NORMAL] [Sequence] STEP END
+[2023-03-28 12:05:11,645] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:05:21,080] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 12:05:21,080] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:05:21,087] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 12:05:21,590] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 12:05:21,797] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:05:21,798] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 12:05:21,804] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 12:05:21,864] [NORMAL] Inspection Tack Time : 35
+[2023-03-28 12:05:21,864] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 12:05:22,029] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 12:05:26,382] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 12:05:26,885] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 12:05:27,204] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:05:27,205] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 12:05:27,220] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 12:05:27,282] [NORMAL] Inspection Tack Time : 62
+[2023-03-28 12:05:27,312] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 12:05:27,442] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 12:05:31,858] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 12:05:32,361] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 12:05:32,437] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:05:32,438] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 12:05:32,443] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 12:05:32,471] [NORMAL] Inspection Tack Time : 28
+[2023-03-28 12:05:32,478] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 12:05:32,493] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 12:05:32,671] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 12:05:35,375] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 12:05:35,877] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 12:05:35,960] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:05:35,961] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 12:05:35,966] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 12:05:36,016] [NORMAL] Inspection Tack Time : 50
+[2023-03-28 12:05:36,043] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 12:05:36,195] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 12:05:42,614] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 12:05:43,118] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 12:05:43,180] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:05:43,182] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 12:05:43,194] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 12:05:43,255] [NORMAL] Inspection Tack Time : 60
+[2023-03-28 12:05:43,283] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 12:05:43,433] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 12:05:52,461] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 12:05:52,964] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 12:05:53,023] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:05:53,025] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 12:05:53,031] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 12:05:53,066] [NORMAL] Inspection Tack Time : 34
+[2023-03-28 12:05:53,090] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 12:05:53,092] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 12:05:53,210] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 12:05:53,242] [NORMAL] [Sequence] STEP END
+[2023-03-28 12:06:39,370] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:06:47,250] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 12:06:47,250] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:06:47,259] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 12:06:47,762] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 12:06:47,828] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:06:47,828] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 12:06:47,837] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 12:06:47,889] [NORMAL] Inspection Tack Time : 51
+[2023-03-28 12:06:47,917] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 12:06:48,064] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 12:06:52,354] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 12:06:52,857] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 12:06:52,951] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:06:52,953] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 12:06:52,960] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 12:06:53,005] [NORMAL] Inspection Tack Time : 44
+[2023-03-28 12:06:53,039] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 12:06:53,195] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 12:06:57,574] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 12:06:58,077] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 12:06:58,150] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:06:58,151] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 12:06:58,157] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 12:06:58,192] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 12:06:58,197] [NORMAL] Inspection Tack Time : 33
+[2023-03-28 12:06:58,209] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 12:06:58,315] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 12:07:01,135] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 12:07:01,638] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 12:07:01,756] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:07:01,758] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 12:07:01,765] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 12:07:01,837] [NORMAL] Inspection Tack Time : 72
+[2023-03-28 12:07:01,870] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 12:07:02,034] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 12:07:08,520] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 12:07:09,022] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 12:07:09,121] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:07:09,122] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 12:07:09,131] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 12:07:09,201] [NORMAL] Inspection Tack Time : 69
+[2023-03-28 12:07:09,230] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 12:07:09,345] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 12:07:18,444] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 12:07:18,948] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 12:07:19,029] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:07:19,031] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 12:07:19,040] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 12:07:19,090] [NORMAL] Inspection Tack Time : 49
+[2023-03-28 12:07:19,123] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 12:07:19,125] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 12:07:19,273] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 12:07:19,305] [NORMAL] [Sequence] STEP END
+[2023-03-28 12:07:43,133] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:07:50,772] [NORMAL] Check Start °Ë»ç¿ä±¸ On
+[2023-03-28 12:07:50,772] [NORMAL] °øÁ¤¹ÙÄÚµå : L32;940M3L1000;DN8 PE;202211220008
+[2023-03-28 12:07:50,777] [NORMAL] [Sequence] STEP READY BOLT
+[2023-03-28 12:07:51,280] [NORMAL] [Sequence] STEP GRAB BOLT, POS 1
+[2023-03-28 12:07:51,452] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:07:51,454] [NORMAL] [Sequence] STEP GRAB CMT, POS 1
+[2023-03-28 12:07:51,460] [NORMAL] [Sequence] STEP INSP BOLT, POS(1)
+[2023-03-28 12:07:51,497] [NORMAL] Inspection Tack Time : 36
+[2023-03-28 12:07:51,524] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 2
+[2023-03-28 12:07:51,630] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 2
+[2023-03-28 12:07:55,999] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 2
+[2023-03-28 12:07:56,501] [NORMAL] [Sequence] STEP GRAB BOLT, POS 2
+[2023-03-28 12:07:56,560] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:07:56,561] [NORMAL] [Sequence] STEP GRAB CMT, POS 2
+[2023-03-28 12:07:56,576] [NORMAL] [Sequence] STEP INSP BOLT, POS(2)
+[2023-03-28 12:07:56,658] [NORMAL] Inspection Tack Time : 58
+[2023-03-28 12:07:56,661] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 3
+[2023-03-28 12:07:56,834] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 3
+[2023-03-28 12:08:01,279] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 3
+[2023-03-28 12:08:01,782] [NORMAL] [Sequence] STEP GRAB BOLT, POS 3
+[2023-03-28 12:08:01,865] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:08:01,866] [NORMAL] [Sequence] STEP GRAB CMT, POS 3
+[2023-03-28 12:08:01,875] [NORMAL] [Sequence] STEP INSP BOLT, POS(3)
+[2023-03-28 12:08:01,916] [NORMAL] Inspection Tack Time : 40
+[2023-03-28 12:08:01,923] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+¿¡¼­ ÀÏ¹Ý ¿À·ù°¡ ¹ß»ýÇß½À´Ï´Ù.
+[2023-03-28 12:08:01,940] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 4
+[2023-03-28 12:08:02,105] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 4
+[2023-03-28 12:08:04,907] [NORMAL] [Sequence] STEP INSP BOLT WAIT, POS 4
+[2023-03-28 12:08:05,410] [NORMAL] [Sequence] STEP GRAB BOLT, POS 4
+[2023-03-28 12:08:05,767] [NORMAL] Grab Success : 1-Cam
+[2023-03-28 12:08:05,768] [NORMAL] [Sequence] STEP GRAB CMT, POS 4
+[2023-03-28 12:08:05,774] [NORMAL] [Sequence] STEP INSP BOLT, POS(4)
+[2023-03-28 12:08:05,827] [NORMAL] Inspection Tack Time : 52
+[2023-03-28 12:08:05,864] [NORMAL] [Sequence] STEP INSP BOLT CMT, POS 5
+[2023-03-28 12:08:05,964] [NORMAL] [Sequence] STEP INSP BOLT CHECK, POS 5
+[2023-03-28 12:08:12,495] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 5
+[2023-03-28 12:08:12,999] [NORMAL] [Sequence] STEP GRAB PIN, POS 5
+[2023-03-28 12:08:13,279] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:08:13,280] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 5
+[2023-03-28 12:08:13,295] [NORMAL] [Sequence] STEP INSP PIN, POS 5
+[2023-03-28 12:08:13,393] [NORMAL] Inspection Tack Time : 98
+[2023-03-28 12:08:13,419] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 6
+[2023-03-28 12:08:13,592] [NORMAL] [Sequence] STEP INSP PIN WAIT, POS 6
+[2023-03-28 12:08:22,550] [NORMAL] [Sequence] STEP GRAB PIN READY, POS 6
+[2023-03-28 12:08:23,052] [NORMAL] [Sequence] STEP GRAB PIN, POS 6
+[2023-03-28 12:08:23,136] [NORMAL] Grab Success : 2-Cam
+[2023-03-28 12:08:23,138] [NORMAL] [Sequence] STEP GRAB PIN CMT, POS 6
+[2023-03-28 12:08:23,149] [NORMAL] [Sequence] STEP INSP PIN, POS 6
+[2023-03-28 12:08:23,205] [NORMAL] Inspection Tack Time : 56
+[2023-03-28 12:08:23,236] [NORMAL] [Sequence] STEP INSP PIN CMT, POS 7
+[2023-03-28 12:08:23,238] [NORMAL] [Sequence] STEP INSP CHECK
+[2023-03-28 12:08:23,361] [NORMAL] [Sequence] STEP INSP CMT
+[2023-03-28 12:08:23,402] [NORMAL] [Sequence] STEP END
+[2023-03-28 12:28:24,903] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 13:30:21,583] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation
+[2023-03-28 14:55:47,057] [NORMAL] [OK] {0}==>{1}FormWorkDataOnClickOperation

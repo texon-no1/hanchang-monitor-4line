@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<CPropertyMatching xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <NAME>Bolt_tightened-1-Matching</NAME>
+  <SCORE_MIN>0.6</SCORE_MIN>
+  <MAGNIFIATION>4</MAGNIFIATION>
+  <NumMatch>1</NumMatch>
+  <MatchMode>CCoeffNormed</MatchMode>
+  <Find_Angle>0.1</Find_Angle>
+  <Find_Angle_Max>1</Find_Angle_Max>
+  <Find_Angle_Min>-1</Find_Angle_Min>
+  <TrainROI>
+    <X>20</X>
+    <Y>661</Y>
+    <Width>1203</Width>
+    <Height>741</Height>
+    <Top>661</Top>
+    <Left>20</Left>
+    <Location>
+      <X>20</X>
+      <Y>661</Y>
+    </Location>
+    <Size>
+      <Width>1203</Width>
+      <Height>741</Height>
+    </Size>
+  </TrainROI>
+  <PATTERN_PATH>C:\Ktem_80\Parameter\RECIPE\005 SX2 940M3 BE000Z LHD 필름O\PATTERN\20230407_090841.bmp</PATTERN_PATH>
+  <THRESHOLD>128</THRESHOLD>
+  <USE_THRESHOLD>false</USE_THRESHOLD>
+  <THRESHOLD_TYPES>Binary</THRESHOLD_TYPES>
+  <USE_CANNY>false</USE_CANNY>
+  <CANNY_HIGH>60</CANNY_HIGH>
+  <CANNY_LOW>30</CANNY_LOW>
+  <USE_PADDING_COLOR_WHITE>false</USE_PADDING_COLOR_WHITE>
+</CPropertyMatching>

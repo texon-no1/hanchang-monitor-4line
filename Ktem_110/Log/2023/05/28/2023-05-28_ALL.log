@@ -1,0 +1,2 @@
+[2023-05-28 08:48:55,580] [DEVICE] PLC Word Read Fail : 원격 프로시저를 호출하지 못했습니다. (예외가 발생한 HRESULT: 0x800706BE)
+[2023-05-28 08:48:55,580] [DEVICE] PLC Bit Read Fail : 원격 프로시저를 호출하지 못했습니다. (예외가 발생한 HRESULT: 0x800706BE)

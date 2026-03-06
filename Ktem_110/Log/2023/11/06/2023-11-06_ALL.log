@@ -1,0 +1,644 @@
+[2023-11-06 08:42:35,101] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 08:42:37,085] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-11-06 08:43:23,871] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-11-06 08:43:24,527] [NORMAL] [Sequence] STEP READY
+[2023-11-06 08:43:24,527] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-11-06 08:43:24,949] [NORMAL] [{0}] ==> {1}공정바코드 입력임의의 공정바코드를 입력하시겠습니까?
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-11-06 08:43:25,480] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-11-06 08:43:25,480] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-11-06 08:43:26,230] [NORMAL] [Sequence] STEP BCR READ
+[2023-11-06 08:43:26,246] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-11-06 08:43:26,730] [NORMAL] [Sequence] STEP WORK START
+[2023-11-06 08:43:27,980] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-11-06 08:43:28,542] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-11-06 08:43:28,542] [NORMAL] 검사 소요 시간 : 0
+[2023-11-06 08:43:28,917] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-11-06 08:43:30,057] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-11-06 08:43:30,370] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 08:43:30,385] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-11-06 08:43:30,401] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-11-06 08:43:30,495] [NORMAL] 검사 소요 시간 : 90
+[2023-11-06 08:43:30,510] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-11-06 08:43:30,792] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-11-06 08:43:31,932] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-11-06 08:43:32,260] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 08:43:32,276] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-11-06 08:43:32,291] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-11-06 08:43:32,354] [NORMAL] 검사 소요 시간 : 46
+[2023-11-06 08:43:32,354] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-11-06 08:43:32,666] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-11-06 08:43:33,806] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-11-06 08:43:34,150] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 08:43:34,166] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-11-06 08:43:34,181] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-11-06 08:43:34,353] [NORMAL] 검사 소요 시간 : 169
+[2023-11-06 08:43:34,369] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-11-06 08:43:34,853] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-11-06 08:43:35,993] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-11-06 08:43:36,353] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 08:43:36,368] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-11-06 08:43:36,384] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-11-06 08:43:36,696] [NORMAL] 검사 소요 시간 : 302
+[2023-11-06 08:43:36,712] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-11-06 08:43:37,071] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-11-06 08:43:38,524] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-11-06 08:43:38,587] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 08:43:38,602] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-11-06 08:43:38,618] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-11-06 08:43:38,727] [NORMAL] 검사 소요 시간 : 94
+[2023-11-06 08:43:38,727] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 08:43:42,976] [NORMAL] 검사 소요 시간 : 43
+[2023-11-06 08:43:43,023] [NORMAL] 검사 소요 시간 : 49
+[2023-11-06 08:43:43,148] [NORMAL] 검사 소요 시간 : 126
+[2023-11-06 08:43:43,429] [NORMAL] 검사 소요 시간 : 267
+[2023-11-06 08:43:43,539] [NORMAL] 검사 소요 시간 : 96
+[2023-11-06 08:43:43,585] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 08:43:43,992] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-11-06 08:43:44,007] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-11-06 08:43:45,554] [NORMAL] [Sequence] STEP READY POS
+[2023-11-06 08:43:45,569] [NORMAL] [Sequence] STEP END
+[2023-11-06 08:43:45,585] [NORMAL] [Sequence] STEP READY
+[2023-11-06 08:44:56,396] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-11-06 08:44:56,506] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-11-06 08:44:57,381] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-11-06 08:44:57,927] [NORMAL] [Sequence] STEP READY
+[2023-11-06 08:44:57,927] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-11-06 08:44:58,583] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-11-06 08:44:58,693] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-11-06 08:44:59,130] [NORMAL] [{0}] ==> {1}생산 갯수 초기화생산 갯수를 초기화 하시겠습니까?
+[2023-11-06 08:45:00,770] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-11-06 09:05:54,804] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 09:06:08,567] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 09:54:50,740] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-11-06 09:54:51,678] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-11-06 09:54:51,834] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-11-06 09:54:52,990] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-11-06 09:54:53,005] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-11-06 09:54:54,224] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-11-06 09:54:54,536] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-11-06 09:54:55,021] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-11-06 09:54:55,114] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-11-06 09:56:38,293] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-11-06 09:56:38,293] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-11-06 09:56:38,308] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-11-06 09:56:38,308] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-11-06 09:56:38,293] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-11-06 09:56:38,496] [NORMAL] Initialize the Config
+[2023-11-06 09:56:38,496] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-11-06 09:56:38,496] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-11-06 09:56:38,496] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-11-06 09:56:38,511] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-11-06 09:56:38,527] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-11-06 09:56:38,527] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-11-06 09:56:38,527] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-11-06 09:56:40,917] [DEVICE] CAMERA_0 CONNECTED
+[2023-11-06 09:56:41,995] [DEVICE] CAMERA_1 CONNECTED
+[2023-11-06 09:56:42,010] [DEVICE] MES 연결 완료
+[2023-11-06 09:56:42,026] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-11-06 09:56:42,026] [NORMAL] Device Connected Thread Start
+[2023-11-06 09:56:42,026] [NORMAL] Vision Inspection
+[2023-11-06 09:56:42,026] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-11-06 09:56:42,042] [NORMAL] Save Image Thread Start
+[2023-11-06 09:56:43,401] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-11-06 09:56:43,416] [NORMAL] Initialize The Init Camera
+[2023-11-06 09:56:43,432] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-11-06 09:56:44,775] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 09:56:44,775] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 09:56:46,775] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-11-06 12:09:58,413] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-11-06 12:09:59,615] [NORMAL] [Sequence] STEP READY
+[2023-11-06 12:09:59,615] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-11-06 12:10:08,957] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:10:11,206] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-11-06 12:10:14,768] [DEVICE] BCR  OK: MST;940M3GO100;ME1;202311010006
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-11-06 12:10:14,815] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-11-06 12:10:14,815] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-11-06 12:10:15,580] [NORMAL] [Sequence] STEP BCR READ
+[2023-11-06 12:10:15,596] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-11-06 12:10:17,658] [NORMAL] [Sequence] STEP WORK START
+[2023-11-06 12:10:18,908] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-11-06 12:10:19,470] [NORMAL] 검사 소요 시간 : 0
+[2023-11-06 12:10:19,486] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-11-06 12:10:19,533] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-11-06 12:10:20,985] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-11-06 12:10:21,157] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 12:10:21,173] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-11-06 12:10:21,188] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-11-06 12:10:21,282] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-11-06 12:10:21,282] [NORMAL] 검사 소요 시간 : 83
+[2023-11-06 12:10:21,407] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-11-06 12:10:22,548] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-11-06 12:10:22,626] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 12:10:22,641] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-11-06 12:10:22,657] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-11-06 12:10:22,704] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-11-06 12:10:22,704] [NORMAL] 검사 소요 시간 : 41
+[2023-11-06 12:10:22,969] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-11-06 12:10:24,110] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-11-06 12:10:24,188] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 12:10:24,203] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-11-06 12:10:24,219] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-11-06 12:10:24,328] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-11-06 12:10:24,328] [NORMAL] 검사 소요 시간 : 105
+[2023-11-06 12:10:24,531] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-11-06 12:10:25,984] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-11-06 12:10:26,390] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 12:10:26,406] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-11-06 12:10:26,422] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-11-06 12:10:26,843] [NORMAL] 검사 소요 시간 : 409
+[2023-11-06 12:10:26,859] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-11-06 12:10:27,031] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-11-06 12:10:28,796] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-11-06 12:10:28,905] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 12:10:28,921] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-11-06 12:10:28,937] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-11-06 12:10:29,140] [NORMAL] 검사 소요 시간 : 191
+[2023-11-06 12:10:29,140] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 12:10:33,279] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 12:10:33,592] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-11-06 12:10:33,607] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-11-06 12:10:35,154] [NORMAL] [Sequence] STEP READY POS
+[2023-11-06 12:10:35,170] [NORMAL] [Sequence] STEP END
+[2023-11-06 12:10:35,185] [NORMAL] [Sequence] STEP READY
+[2023-11-06 12:11:08,490] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 12:11:13,161] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 12:11:19,800] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 12:11:58,869] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 12:12:21,317] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 12:13:09,618] [NORMAL] 검사 소요 시간 : 102
+[2023-11-06 12:13:10,633] [NORMAL] 검사 소요 시간 : 111
+[2023-11-06 12:13:10,883] [NORMAL] 검사 소요 시간 : 118
+[2023-11-06 12:13:13,695] [NORMAL] 검사 소요 시간 : 98
+[2023-11-06 12:13:15,929] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-11-06 12:13:18,272] [NORMAL] 검사 소요 시간 : 95
+[2023-11-06 12:13:19,084] [NORMAL] 검사 소요 시간 : 105
+[2023-11-06 12:13:19,287] [NORMAL] 검사 소요 시간 : 118
+[2023-11-06 12:13:19,475] [NORMAL] 검사 소요 시간 : 111
+[2023-11-06 12:13:19,662] [NORMAL] 검사 소요 시간 : 125
+[2023-11-06 12:13:19,787] [NORMAL] 검사 소요 시간 : 96
+[2023-11-06 12:13:19,928] [NORMAL] 검사 소요 시간 : 95
+[2023-11-06 12:13:20,100] [NORMAL] 검사 소요 시간 : 96
+[2023-11-06 12:13:20,303] [NORMAL] 검사 소요 시간 : 125
+[2023-11-06 12:13:20,475] [NORMAL] 검사 소요 시간 : 118
+[2023-11-06 12:13:26,254] [NORMAL] 검사 소요 시간 : 104
+[2023-11-06 12:13:27,317] [NORMAL] 검사 소요 시간 : 106
+[2023-11-06 12:13:27,879] [NORMAL] 검사 소요 시간 : 116
+[2023-11-06 12:13:29,098] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-11-06 12:13:31,909] [NORMAL] 검사 소요 시간 : 109
+[2023-11-06 12:13:32,659] [NORMAL] [{0}] ==> {1}기준점 적용해당 기준점 데이터를 저장하시겠습니까?
+[2023-11-06 12:13:34,253] [NORMAL] [{0}] ==> {1}기준점 적용설정하신 기준점 파라미터가 적용되었습니다.
+[2023-11-06 12:13:43,610] [NORMAL] 검사 소요 시간 : 102
+[2023-11-06 12:13:44,438] [NORMAL] 검사 소요 시간 : 111
+[2023-11-06 12:13:44,672] [NORMAL] 검사 소요 시간 : 108
+[2023-11-06 12:13:44,844] [NORMAL] 검사 소요 시간 : 90
+[2023-11-06 12:13:45,125] [NORMAL] 검사 소요 시간 : 101
+[2023-11-06 12:13:45,625] [NORMAL] 검사 소요 시간 : 104
+[2023-11-06 12:13:45,812] [NORMAL] 검사 소요 시간 : 105
+[2023-11-06 12:13:46,062] [NORMAL] 검사 소요 시간 : 110
+[2023-11-06 12:13:46,265] [NORMAL] 검사 소요 시간 : 110
+[2023-11-06 12:13:46,500] [NORMAL] 검사 소요 시간 : 112
+[2023-11-06 12:13:46,672] [NORMAL] 검사 소요 시간 : 92
+[2023-11-06 12:13:46,828] [NORMAL] 검사 소요 시간 : 97
+[2023-11-06 12:13:47,062] [NORMAL] 검사 소요 시간 : 115
+[2023-11-06 12:13:47,265] [NORMAL] 검사 소요 시간 : 119
+[2023-11-06 12:13:51,374] [NORMAL] 검사 소요 시간 : 91
+[2023-11-06 12:13:52,186] [NORMAL] 검사 소요 시간 : 110
+[2023-11-06 12:13:52,623] [NORMAL] 검사 소요 시간 : 113
+[2023-11-06 12:13:52,811] [NORMAL] 검사 소요 시간 : 97
+[2023-11-06 12:13:52,983] [NORMAL] 검사 소요 시간 : 97
+[2023-11-06 12:13:53,217] [NORMAL] 검사 소요 시간 : 125
+[2023-11-06 12:13:53,404] [NORMAL] 검사 소요 시간 : 117
+[2023-11-06 12:13:53,561] [NORMAL] 검사 소요 시간 : 108
+[2023-11-06 12:14:25,272] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:15:48,123] [NORMAL] 검사 소요 시간 : 103
+[2023-11-06 12:15:53,200] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 12:15:56,074] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-11-06 12:15:56,199] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-11-06 12:15:58,167] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 12:16:15,569] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:16:36,283] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:16:43,266] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:16:51,436] [NORMAL] [{0}] ==> {1}검사 영역 상대 좌표 설정검사 영역 상대 좌표를 설정 하시겠습니까?
+[2023-11-06 12:17:12,540] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:17:17,102] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:18:07,794] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 12:18:07,966] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-11-06 12:18:18,901] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 12:18:22,728] [NORMAL] [FormAutoMain][ChangeOP] MES 사용으로 변경
+[2023-11-06 12:18:25,134] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:29:45,942] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:29:49,706] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-11-06 13:30:23,542] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:31:21,013] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 13:32:01,444] [NORMAL] [OK] {0}==>{1}FormKeyboardFormKeyboard_Load
+[2023-11-06 13:32:06,662] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:32:50,636] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:32:51,401] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:32:51,870] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:32:52,042] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:32:52,245] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:01,321] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:02,555] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:02,774] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:15,708] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 13:33:17,770] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:18,504] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:18,692] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:18,895] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:19,082] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:33:19,285] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2} 위치: {3}CSeqVisionInspectionrowStart >= rowEnd   위치: OpenCvSharp.Mat.SubMat(Int32 rowStart, Int32 rowEnd, Int32 colStart, Int32 colEnd)
+   위치: OpenCvSharp.Mat.SubMat(Rect roi)
+   위치: KtemVisionSystem.CSeqVision.RunInspBolt(Graphics g, Mat ImageCVSource, CGrabBuffer GrabBuffer, List`1 Matching_Results, List`1 calculRoi, RESULT& rESULT) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 1698
+   위치: KtemVisionSystem.CSeqVision.Inspection(CGrabBuffer GrabBuffer) 파일 C:\Users\user\Desktop\윤대로\00 Program\Program_2.0.0\1. Core\07 Sequence\CSeqVision.cs:줄 2384
+[2023-11-06 13:34:31,579] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:34:34,515] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-11-06 13:34:35,171] [NORMAL] [Sequence] STEP READY
+[2023-11-06 13:34:35,171] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-11-06 13:34:45,278] [DEVICE] BCR  OK: MST;940M3GO100;ME1;202311010006
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-11-06 13:34:45,310] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-11-06 13:34:45,310] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-11-06 13:34:46,060] [NORMAL] [Sequence] STEP BCR READ
+[2023-11-06 13:34:46,075] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-11-06 13:34:48,653] [NORMAL] [Sequence] STEP WORK START
+[2023-11-06 13:34:49,902] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-11-06 13:34:50,449] [NORMAL] 검사 소요 시간 : 0
+[2023-11-06 13:34:50,465] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-11-06 13:34:50,840] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-11-06 13:34:51,980] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-11-06 13:34:52,292] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:34:52,308] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-11-06 13:34:52,324] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-11-06 13:34:52,371] [NORMAL] 검사 소요 시간 : 44
+[2023-11-06 13:34:52,386] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-11-06 13:34:52,730] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-11-06 13:34:53,558] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-11-06 13:34:53,605] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:34:53,620] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-11-06 13:34:53,636] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-11-06 13:34:53,683] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-11-06 13:34:54,292] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-11-06 13:34:55,432] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-11-06 13:34:55,792] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:34:55,807] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-11-06 13:34:55,823] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-11-06 13:34:55,917] [NORMAL] 검사 소요 시간 : 93
+[2023-11-06 13:34:55,932] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CSaveImagesThreadSaveImagesGDI+에서 일반 오류가 발생했습니다.
+[2023-11-06 13:34:55,932] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-11-06 13:34:56,198] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-11-06 13:34:57,651] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-11-06 13:34:57,713] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 13:34:57,729] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-11-06 13:34:57,744] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-11-06 13:34:58,088] [NORMAL] 검사 소요 시간 : 349
+[2023-11-06 13:34:58,104] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-11-06 13:34:58,416] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-11-06 13:35:00,181] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-11-06 13:35:00,525] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 13:35:00,540] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-11-06 13:35:00,556] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-11-06 13:35:00,744] [NORMAL] 검사 소요 시간 : 191
+[2023-11-06 13:35:00,759] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 13:35:02,649] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 13:35:02,790] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-11-06 13:35:02,806] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-11-06 13:35:04,352] [NORMAL] [Sequence] STEP READY POS
+[2023-11-06 13:35:04,368] [NORMAL] [Sequence] STEP END
+[2023-11-06 13:35:04,383] [NORMAL] [Sequence] STEP READY
+[2023-11-06 13:35:12,366] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-11-06 13:35:12,475] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-11-06 13:35:13,741] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:35:19,099] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:35:22,817] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:35:56,564] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:38:08,315] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:38:08,455] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-11-06 13:38:10,689] [NORMAL] [{0}] ==> {1}종료프로그램을 종료 하시겠습니까?
+[2023-11-06 13:38:12,314] [NORMAL] [FormMetroFrame][btnExit_Click] 프로그램 종료
+[2023-11-06 13:38:12,494] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-11-06 13:38:13,670] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-11-06 13:38:13,680] [NORMAL] [OK] {0}==>{1}CCameraHikVisionLive
+[2023-11-06 13:38:14,860] [NORMAL] [OK] {0}==>{1}CCameraHikVisionDisconnect
+[2023-11-06 13:38:15,219] [DEVICE] MES Receive Catch : 삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'System.Net.Sockets.Socket'
+[2023-11-06 13:38:15,697] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-11-06 13:38:15,791] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-11-06 13:38:17,052] [NORMAL] CONFIG [{0}] ==> {1}SYSTEM
+[2023-11-06 13:38:17,052] [NORMAL] CONFIG [{0}] ==> {1}LastRecipe
+[2023-11-06 13:38:17,052] [NORMAL] CONFIG [{0}] ==> {1}LastRecipeUpdateTime
+[2023-11-06 13:38:17,052] [NORMAL] [OK] {0}==>{1}CSystemLoadConfigFromXML
+[2023-11-06 13:38:17,052] [NORMAL] VERSION : 2.0.0 - 2023.09.10
+[2023-11-06 13:38:17,302] [NORMAL] Initialize the Config
+[2023-11-06 13:38:17,302] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateConfig
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}RECIPE
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}ModelNo
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}CarType
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}PartNo
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}HDType
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}FilmUse
+[2023-11-06 13:38:17,302] [NORMAL] CONFIG [{0}] ==> {1}HudUse
+[2023-11-06 13:38:17,302] [NORMAL] [OK] {0}==>{1}CRecipeLoadConfigFromXML
+[2023-11-06 13:38:17,380] [NORMAL] [OK] {0}==>{1}CRecipeLoadParamAxisFromXML
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}DEVICE
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}BCRPort
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}PLCSN
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}MESIP
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}MESPort
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}MESOper
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}LightPort
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}LightRate
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Speed00
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Speed01
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Speed02
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Speed03
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Accel00
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Accel01
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Accel02
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Accel03
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Decel00
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Decel01
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Decel02
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Decel03
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Torque00
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Torque01
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Torque02
+[2023-11-06 13:38:17,396] [NORMAL] CONFIG [{0}] ==> {1}Torque03
+[2023-11-06 13:38:17,396] [NORMAL] [OK] {0}==>{1}CDeviceLoad
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-11-06 13:38:17,411] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-11-06 13:38:17,411] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-11-06 13:38:19,786] [DEVICE] CAMERA_0 CONNECTED
+[2023-11-06 13:38:20,864] [DEVICE] CAMERA_1 CONNECTED
+[2023-11-06 13:38:20,879] [DEVICE] MES 연결 완료
+[2023-11-06 13:38:20,911] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateDevice
+[2023-11-06 13:38:20,911] [NORMAL] Device Connected Thread Start
+[2023-11-06 13:38:20,911] [NORMAL] Vision Inspection
+[2023-11-06 13:38:20,911] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateThread
+[2023-11-06 13:38:20,911] [NORMAL] Save Image Thread Start
+[2023-11-06 13:38:22,207] [NORMAL] [Void CreateUI()][CreateUI] Complete
+[2023-11-06 13:38:22,223] [NORMAL] Initialize The Init Camera
+[2023-11-06 13:38:22,238] [NORMAL] [OK] {0}==>{1}FormMetroFrameCreateCamera
+[2023-11-06 13:38:23,519] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:38:23,519] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 13:38:25,535] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비
+[2023-11-06 13:38:38,563] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:38:40,640] [NORMAL] [FormAutoMain][ChangeOP] MES 미사용으로 변경
+[2023-11-06 13:38:42,265] [NORMAL] [FormAutoMain][timerOP_Tick] 자동 모드
+[2023-11-06 13:38:42,593] [NORMAL] [Sequence] STEP READY
+[2023-11-06 13:38:42,593] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 시작
+[2023-11-06 13:38:44,952] [DEVICE] BCR  OK: MST;940M3GO100;ME1;202311010006
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}LIGHT
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value1
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value2
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value3
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value4
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value5
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value6
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value7
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value8
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value9
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value10
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value11
+[2023-11-06 13:38:44,999] [NORMAL] CONFIG [{0}] ==> {1}Value12
+[2023-11-06 13:38:44,999] [NORMAL] [OK] {0}==>{1}H_LightLoad
+[2023-11-06 13:38:45,749] [NORMAL] [Sequence] STEP BCR READ
+[2023-11-06 13:38:45,764] [NORMAL] [Sequence] STEP BCR MES OK
+[2023-11-06 13:38:46,858] [NORMAL] [Sequence] STEP WORK START
+[2023-11-06 13:38:48,107] [NORMAL] [Sequence] STEP GRAB BOLT / POS 1
+[2023-11-06 13:38:48,670] [NORMAL] 검사 소요 시간 : 0
+[2023-11-06 13:38:48,685] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 1
+[2023-11-06 13:38:49,045] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 1
+[2023-11-06 13:38:50,185] [NORMAL] [Sequence] STEP GRAB BOLT / POS 2
+[2023-11-06 13:38:50,247] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:38:50,263] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 2
+[2023-11-06 13:38:50,279] [NORMAL] [Sequence] STEP INSP BOLT / POS(2)
+[2023-11-06 13:38:50,357] [NORMAL] 검사 소요 시간 : 71
+[2023-11-06 13:38:50,372] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 2
+[2023-11-06 13:38:50,919] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 2
+[2023-11-06 13:38:52,060] [NORMAL] [Sequence] STEP GRAB BOLT / POS 3
+[2023-11-06 13:38:52,434] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:38:52,450] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 3
+[2023-11-06 13:38:52,466] [NORMAL] [Sequence] STEP INSP BOLT / POS(3)
+[2023-11-06 13:38:52,513] [NORMAL] 검사 소요 시간 : 39
+[2023-11-06 13:38:52,528] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 3
+[2023-11-06 13:38:53,106] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 3
+[2023-11-06 13:38:54,247] [NORMAL] [Sequence] STEP GRAB BOLT / POS 4
+[2023-11-06 13:38:54,637] [NORMAL] Grab Success : 1-Cam
+[2023-11-06 13:38:54,653] [NORMAL] [Sequence] STEP GRAB BOLT CMT / POS 4
+[2023-11-06 13:38:54,668] [NORMAL] [Sequence] STEP INSP BOLT / POS(4)
+[2023-11-06 13:38:54,778] [NORMAL] 검사 소요 시간 : 102
+[2023-11-06 13:38:54,778] [NORMAL] [Sequence] STEP INSP BOLT CMT / POS 4
+[2023-11-06 13:38:55,293] [NORMAL] [Sequence] STEP INSP BOLT CHECK / POS 4
+[2023-11-06 13:38:56,434] [NORMAL] [Sequence] STEP GRAB PIN / POS 5
+[2023-11-06 13:38:56,480] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 13:38:56,496] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 5
+[2023-11-06 13:38:56,512] [NORMAL] [Sequence] STEP INSP PIN / POS(5)
+[2023-11-06 13:38:56,949] [NORMAL] 검사 소요 시간 : 426
+[2023-11-06 13:38:56,965] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 5
+[2023-11-06 13:38:57,496] [NORMAL] [Sequence] STEP INSP PIN WAIT / POS 6
+[2023-11-06 13:38:58,949] [NORMAL] [Sequence] STEP GRAB PIN / POS 6
+[2023-11-06 13:38:59,292] [NORMAL] Grab Success : 2-Cam
+[2023-11-06 13:38:59,308] [NORMAL] [Sequence] STEP GRAB PIN CMT / POS 6
+[2023-11-06 13:38:59,323] [NORMAL] [Sequence] STEP INSP PIN / POS(6)
+[2023-11-06 13:38:59,527] [NORMAL] 검사 소요 시간 : 191
+[2023-11-06 13:38:59,527] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 13:39:01,214] [NORMAL] [Sequence] STEP INSP PIN CMT / POS 6
+[2023-11-06 13:39:01,557] [NORMAL] [Sequence] STEP INSP PIN CMT ACK
+[2023-11-06 13:39:01,573] [NORMAL] [Sequence] STEP WORK CMT MES OK
+[2023-11-06 13:39:03,119] [NORMAL] [Sequence] STEP READY POS
+[2023-11-06 13:39:03,135] [NORMAL] [Sequence] STEP END
+[2023-11-06 13:39:03,151] [NORMAL] [Sequence] STEP READY
+[2023-11-06 13:39:08,056] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:39:33,965] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:39:34,215] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:39:46,619] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:40:16,612] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 13:40:36,669] [NORMAL] 검사 소요 시간 : 90
+[2023-11-06 13:40:40,028] [NORMAL] 검사 소요 시간 : 93
+[2023-11-06 13:40:41,528] [NORMAL] 검사 소요 시간 : 99
+[2023-11-06 13:40:42,449] [NORMAL] 검사 소요 시간 : 91
+[2023-11-06 13:41:14,754] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:41:21,706] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:42:26,550] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:42:37,000] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:43:00,358] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 13:43:25,180] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:43:34,740] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 13:43:41,270] [NORMAL] 검사 소요 시간 : 441
+[2023-11-06 13:43:41,942] [NORMAL] 검사 소요 시간 : 345
+[2023-11-06 13:43:43,254] [NORMAL] 검사 소요 시간 : 402
+[2023-11-06 13:43:43,660] [NORMAL] 검사 소요 시간 : 361
+[2023-11-06 13:44:23,588] [NORMAL] 검사 소요 시간 : 340
+[2023-11-06 13:44:25,713] [NORMAL] 검사 소요 시간 : 364
+[2023-11-06 13:44:40,428] [NORMAL] 검사 소요 시간 : 307
+[2023-11-06 13:44:41,818] [NORMAL] 검사 소요 시간 : 404
+[2023-11-06 13:44:42,068] [NORMAL] 검사 소요 시간 : 419
+[2023-11-06 13:44:42,349] [NORMAL] 검사 소요 시간 : 490
+[2023-11-06 13:44:42,459] [NORMAL] 검사 소요 시간 : 371
+[2023-11-06 13:44:57,549] [NORMAL] 검사 소요 시간 : 293
+[2023-11-06 13:44:59,689] [NORMAL] 검사 소요 시간 : 434
+[2023-11-06 13:44:59,955] [NORMAL] 검사 소요 시간 : 436
+[2023-11-06 13:45:00,111] [NORMAL] 검사 소요 시간 : 412
+[2023-11-06 13:45:00,423] [NORMAL] 검사 소요 시간 : 389
+[2023-11-06 13:45:00,611] [NORMAL] 검사 소요 시간 : 365
+[2023-11-06 13:46:02,174] [NORMAL] 검사 소요 시간 : 329
+[2023-11-06 13:46:02,549] [NORMAL] 검사 소요 시간 : 415
+[2023-11-06 13:46:02,706] [NORMAL] 검사 소요 시간 : 361
+[2023-11-06 13:46:12,969] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:47:22,843] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:47:55,611] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 13:48:16,137] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 13:48:19,340] [NORMAL] 검사 소요 시간 : 64
+[2023-11-06 13:50:15,484] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 13:50:49,820] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 13:50:51,648] [NORMAL] [FormAutoMain][ChangeOP] MES 사용으로 변경
+[2023-11-06 15:20:21,354] [NORMAL] [FormAutoMain][timerOP_Tick] 작업 정지
+[2023-11-06 15:20:21,464] [NORMAL] [FormAutoMain][timerOP_Tick] 수동 모드
+[2023-11-06 15:20:21,761] [NORMAL] [FormMetroFrame][btnTeaching_Click]
+[2023-11-06 15:20:27,665] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 15:20:30,509] [NORMAL] [OK] {0}==>{1}FormNumberPadFormNumberPad_Load
+[2023-11-06 15:20:46,146] [NORMAL] [OK] {0}==>{1}CUtilLoadImage
+[2023-11-06 15:20:47,426] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,426] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,442] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,458] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,473] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,489] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,505] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,520] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,536] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,551] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,567] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,583] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:47,598] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-11-06 15:20:49,395] [NORMAL] [FormMetroFrame][btnAuto_Click]
+[2023-11-06 15:20:49,567] [NORMAL] [FormAutoMain][timerOP_Tick] 운전 준비

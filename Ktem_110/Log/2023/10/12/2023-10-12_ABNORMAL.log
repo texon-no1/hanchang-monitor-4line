@@ -1,0 +1,707 @@
+[2023-10-12 09:34:10,427] [ABNORMAL] Image Size Empty
+[2023-10-12 09:34:14,755] [ABNORMAL] Image Size Empty
+[2023-10-12 09:38:28,382] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:38:28,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:38:28,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:38:28,414] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:41:28,902] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:12,195] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:12,226] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:12,241] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:12,257] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,966] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:46,986] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,006] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,050] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,011] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,081] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:47,121] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,436] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,467] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,546] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,546] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,514] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:48,561] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,670] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,686] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,686] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,686] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,717] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,733] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,764] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,748] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,826] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,858] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,780] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,936] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,936] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:49,889] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,014] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,061] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate_img.size().height <= _templ.size().height && _img.size().width <= _templ.size().width
+[2023-10-12 09:46:50,076] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 13:15:49,926] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeaching'
+[2023-10-12 13:15:49,926] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer삭제된 개체에 액세스할 수 없습니다.
+개체 이름: 'FormTeaching'
+[2023-10-12 13:19:45,260] [ABNORMAL] Image Size Empty
+[2023-10-12 13:19:53,055] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 13:19:53,227] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 13:19:53,398] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 13:19:53,586] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingImagePyramidsRunEmpty list
+[2023-10-12 13:23:25,384] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-12 13:23:55,388] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-12 13:28:11,944] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,182] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,198] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,213] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,229] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,244] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,260] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:21:42,276] [ABNORMAL] [ERROR] {0}==>{1}   Ex ==> {2}CIVT_CVMatchingFindTemplate인덱스가 배열 범위를 벗어났습니다.
+[2023-10-12 16:22:54,321] [ABNORMAL] Image Size Empty
+[2023-10-12 16:24:41,608] [ABNORMAL] Image Size Empty
+[2023-10-12 16:25:52,408] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-12 16:25:52,612] [ABNORMAL] [FAILED] {0}==>{1}   Execption ==> {2}CCameraHikVisionThreadReceiveBuffer메서드를 호출하는 동안 오류가 발생했습니다. 대상 스레드가 더 이상 존재하지 않습니다.
+[2023-10-12 16:28:20,464] [ABNORMAL] Image Size Empty
